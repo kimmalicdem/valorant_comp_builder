@@ -1,292 +1,481 @@
 {
-  "generated": "2026-06-12",
-  "event_window": "VALORANT Masters London 2026 — Swiss Stage (Jun 6–10)",
+  "generated": "2026-06-22",
+  "event_window": "Valorant Masters London 2026 — Playoffs (Jun 12–21)",
   "patch": "12.10",
-  "note": "Best-winrate 5-agent comps per map, compiled from all 27 Swiss-stage maps on vlr.gg. W-L counts identical agent sets per team across the event. VOD timestamps jump to the start of that map.",
+  "note": "Best-winrate 5-agent comps per map, compiled from all 38 maps of the Masters London 2026 playoff bracket on vlr.gg (Jun 12-21). W-L counts identical agent sets run by a team across the playoffs. LEVIATÁN won the event, beating Paper Rex 3-2 in the grand final. VOD links jump to the start of that map.",
   "comps": {
     "Ascent": [
       {
-        "team": "LEVIATÁN",
-        "region": "Americas",
-        "agents": ["Chamber", "Neon", "Omen", "Phoenix", "Sova"],
-        "wins": 1,
-        "losses": 0,
-        "winrate": 100,
-        "event": "Masters London 2026",
-        "note": "Chamber holds mid on an Operator while Neon/Phoenix hit fast off Sova recon — beat NRG 13-7. Only Ascent played in the Swiss stage, so treat the record as thin.",
-        "vods": [
-          { "label": "LEV vs NRG — Map 1 Ascent (YouTube)", "url": "https://youtu.be/q-wuLNx0d5k?t=133" }
-        ],
-        "twitch": "https://www.twitch.tv/valorant",
-        "source_url": "https://www.vlr.gg/684615/nrg-vs-leviat-n-valorant-masters-london-2026-r2-1-0"
-      }
-    ],
-    "Breeze": [
-      {
-        "team": "Team Vitality",
-        "region": "EMEA",
-        "agents": ["Harbor", "Jett", "KAY/O", "Sova", "Viper"],
-        "wins": 1,
-        "losses": 0,
-        "winrate": 100,
-        "event": "Masters London 2026",
-        "note": "Double-controller wall comp: Viper+Harbor split the huge sites while KAY/O suppress clears space for Jett — crushed Dragon Ranger 13-3.",
-        "vods": [
-          { "label": "VIT vs DRG — Map 2 Breeze (YouTube)", "url": "https://youtu.be/Xo1sU79Fvas?t=2799" }
-        ],
-        "twitch": "https://www.twitch.tv/valorant",
-        "source_url": "https://www.vlr.gg/684610/team-vitality-vs-dragon-ranger-gaming-valorant-masters-london-2026-r1"
-      },
-      {
         "team": "Xi Lai Gaming",
         "region": "China",
-        "agents": ["Jett", "Omen", "Phoenix", "Sova", "Viper"],
+        "agents": [
+          "Cypher",
+          "Jett",
+          "Omen",
+          "Phoenix",
+          "Sova"
+        ],
         "wins": 1,
         "losses": 0,
         "winrate": 100,
         "event": "Masters London 2026",
-        "note": "Classic Breeze double-smoke (Viper+Omen) with Phoenix flashes opening A-main for Jett; closed out Global Esports 13-10 in the decider.",
+        "note": "Standard Ascent setup — Cypher locks a site while Jett takes mid off Sova recon and Phoenix flashes the entry; ran over G2 13-4 in the upper quarterfinal.",
         "vods": [
-          { "label": "GE vs XLG — Map 3 Breeze (YouTube)", "url": "https://youtu.be/nBjwduhpzmM?t=6045" }
+          {
+            "label": "G2 vs XLG (UBQF) — Map 2 Ascent (YouTube)",
+            "url": "https://youtu.be/z2p_eCxcIAI?t=3098"
+          }
         ],
-        "twitch": "https://www.twitch.tv/valorant",
-        "source_url": "https://www.vlr.gg/684618/global-esports-vs-xi-lai-gaming-valorant-masters-london-2026-r3-1-1"
+        "twitch": "https://www.twitch.tv/videos/2795675925?t=3h30m26s",
+        "source_url": "https://www.vlr.gg/670464/g2-esports-vs-xi-lai-gaming-valorant-masters-london-2026-ubqf"
       },
-      {
-        "team": "Global Esports",
-        "region": "Pacific",
-        "agents": ["Chamber", "Neon", "Sage", "Sova", "Viper"],
-        "wins": 1,
-        "losses": 1,
-        "winrate": 50,
-        "event": "Masters London 2026",
-        "note": "Sage wall + Chamber holds anchor the sites; Neon takes mid control off Sova darts. The only comp run twice on Breeze in the Swiss stage (beat FULL SENSE, lost to Xi Lai).",
-        "vods": [
-          { "label": "GE vs FS — Map 2 Breeze (YouTube)", "url": "https://youtu.be/rXGUHJMRiK8?t=3090" }
-        ],
-        "twitch": "https://www.twitch.tv/valorant",
-        "source_url": "https://www.vlr.gg/684617/global-esports-vs-full-sense-valorant-masters-london-2026-r2-0-1"
-      }
-    ],
-    "Fracture": [
       {
         "team": "Team Vitality",
         "region": "EMEA",
-        "agents": ["Brimstone", "Cypher", "Fade", "Phoenix", "Raze"],
+        "agents": [
+          "Jett",
+          "Omen",
+          "Phoenix",
+          "Sova",
+          "Vyse"
+        ],
         "wins": 1,
         "losses": 0,
         "winrate": 100,
         "event": "Masters London 2026",
-        "note": "Brim/Raze Fracture standard with Fade haunts covering both pinches; took the decider 13-10 off FUT's own comp mirror.",
-        "vods": [],
-        "twitch": "https://www.twitch.tv/valorant",
-        "source_url": "https://www.vlr.gg/684614/team-vitality-vs-fut-esports-valorant-masters-london-2026-r2-1-0"
+        "note": "Vyse sentinel trips both flanks while Jett and Phoenix hit fast behind Omen smokes — dismantled FUT 13-2, the most lopsided Ascent of the playoffs.",
+        "vods": [
+          {
+            "label": "VIT vs FUT (LR2) — Map 2 Ascent (YouTube)",
+            "url": "https://youtu.be/FpGHDFsnKJM?t=2970"
+          }
+        ],
+        "twitch": "https://www.twitch.tv/videos/2798009738?t=2h33m33s",
+        "source_url": "https://www.vlr.gg/670474/team-vitality-vs-fut-esports-valorant-masters-london-2026-lr2"
       },
       {
         "team": "LEVIATÁN",
         "region": "Americas",
-        "agents": ["Breach", "Brimstone", "Neon", "Tejo", "Waylay"],
-        "wins": 1,
-        "losses": 0,
-        "winrate": 100,
-        "event": "Masters London 2026",
-        "note": "Util-heavy double initiator: Breach+Tejo stun/missile both sides of the site before Waylay and Neon dive in — edged Global Esports 13-11.",
-        "vods": [
-          { "label": "LEV vs GE — Map 2 Fracture (YouTube)", "url": "https://youtu.be/opiaS8K3ZIM?t=2518" }
+        "agents": [
+          "Chamber",
+          "Neon",
+          "Omen",
+          "Phoenix",
+          "Sova"
         ],
-        "twitch": "https://www.twitch.tv/valorant",
-        "source_url": "https://www.vlr.gg/684612/leviat-n-vs-global-esports-valorant-masters-london-2026-r1"
-      },
-      {
-        "team": "FUT Esports",
-        "region": "EMEA",
-        "agents": ["Brimstone", "Cypher", "Fade", "Jett", "Raze"],
         "wins": 2,
         "losses": 1,
         "winrate": 67,
         "event": "Masters London 2026",
-        "note": "Most-played Fracture comp of the Swiss stage (3 maps): Jett+Raze double duelist hits behind Brim smokes, Cypher locking flanks. Beat FULL SENSE 13-3 and NRG 13-11.",
+        "note": "Chamber holds an Operator angle and Neon provides the fast entry off Sova darts; the eventual champions went 2-1 with it (13-6 vs Team Heretics, 13-10 vs Paper Rex in the grand final).",
         "vods": [
-          { "label": "FS vs FUT — Map 1 Fracture (YouTube)", "url": "https://youtu.be/TVOx7WKAu_A?t=273" },
-          { "label": "FUT vs NRG — Map 3 Fracture (YouTube)", "url": "https://youtu.be/ep-ofVqg81s?t=7142" }
+          {
+            "label": "LEV vs TH (LR1) — Map 3 Ascent (YouTube)",
+            "url": "https://youtu.be/vaEwNmGq364?t=5213"
+          },
+          {
+            "label": "PRX vs LEV (GF) — Map 4 Ascent (YouTube)",
+            "url": "https://youtu.be/yWqPVOvSJPg?t=7250"
+          }
         ],
-        "twitch": "https://www.twitch.tv/valorant",
-        "source_url": "https://www.vlr.gg/684619/fut-esports-vs-nrg-valorant-masters-london-2026-r3-1-1"
+        "twitch": "https://www.twitch.tv/videos/2796477176?t=0h38m53s",
+        "source_url": "https://www.vlr.gg/670473/leviat-n-vs-team-heretics-valorant-masters-london-2026-lr1"
+      }
+    ],
+    "Breeze": [
+      {
+        "team": "Xi Lai Gaming",
+        "region": "China",
+        "agents": [
+          "Jett",
+          "Omen",
+          "Phoenix",
+          "Sova",
+          "Viper"
+        ],
+        "wins": 1,
+        "losses": 0,
+        "winrate": 100,
+        "event": "Masters London 2026",
+        "note": "Viper+Omen double-smoke the open angles while Phoenix flashes A-main for Jett; edged EDward Gaming 13-10 in the upper semifinal.",
+        "vods": [
+          {
+            "label": "XLG vs EDG (UBSF) — Map 2 Breeze (YouTube)",
+            "url": "https://youtu.be/9PwEfkFweiE?t=3308"
+          }
+        ],
+        "twitch": "https://www.twitch.tv/videos/2797238143?t=0h37m24s",
+        "source_url": "https://www.vlr.gg/670468/xi-lai-gaming-vs-edward-gaming-valorant-masters-london-2026-ubsf"
+      },
+      {
+        "team": "Paper Rex",
+        "region": "Pacific",
+        "agents": [
+          "Jett",
+          "Neon",
+          "Omen",
+          "Sova",
+          "Viper"
+        ],
+        "wins": 2,
+        "losses": 1,
+        "winrate": 67,
+        "event": "Masters London 2026",
+        "note": "Double-duelist tempo — Jett and Neon hit fast behind a Viper wall and Omen smokes; 2-1 on Breeze including 13-3 over Vitality (dropped only the grand-final rematch to LEVIATÁN).",
+        "vods": [
+          {
+            "label": "PRX vs VIT (UBSF) — Map 1 Breeze (YouTube)",
+            "url": "https://youtu.be/1VqGWzbVVL8?t=148"
+          },
+          {
+            "label": "PRX vs LEV (GF) — Map 3 Breeze (YouTube)",
+            "url": "https://youtu.be/yWqPVOvSJPg?t=4283"
+          }
+        ],
+        "twitch": "https://www.twitch.tv/videos/2797238143?t=3h46m25s",
+        "source_url": "https://www.vlr.gg/670469/paper-rex-vs-team-vitality-valorant-masters-london-2026-ubsf"
+      },
+      {
+        "team": "Team Vitality",
+        "region": "EMEA",
+        "agents": [
+          "Harbor",
+          "Jett",
+          "KAY/O",
+          "Sova",
+          "Viper"
+        ],
+        "wins": 1,
+        "losses": 1,
+        "winrate": 50,
+        "event": "Masters London 2026",
+        "note": "Double-controller wall comp (Viper+Harbor) with KAY/O suppress clearing retake util; beat Team Heretics 13-6.",
+        "vods": [
+          {
+            "label": "TH vs VIT (UBQF) — Map 1 Breeze (YouTube)",
+            "url": "https://youtu.be/pMYvVg8VjWE?t=141"
+          }
+        ],
+        "twitch": "https://www.twitch.tv/videos/2794854448?t=2h33m42s",
+        "source_url": "https://www.vlr.gg/670467/team-heretics-vs-team-vitality-valorant-masters-london-2026-ubqf"
+      }
+    ],
+    "Fracture": [
+      {
+        "team": "Paper Rex",
+        "region": "Pacific",
+        "agents": [
+          "Breach",
+          "Brimstone",
+          "Killjoy",
+          "Raze",
+          "Skye"
+        ],
+        "wins": 3,
+        "losses": 0,
+        "winrate": 100,
+        "event": "Masters London 2026",
+        "note": "The defining Fracture comp of the event — a perfect 3-0. Triple-info Breach/Skye/Killjoy floods both pinches before Raze clears tight angles behind Brim smokes (13-6 Vitality, 14-12 EDG, 13-2 LEV in the grand final).",
+        "vods": [
+          {
+            "label": "PRX vs VIT (UBSF) — Map 3 Fracture (YouTube)",
+            "url": "https://youtu.be/1VqGWzbVVL8?t=4683"
+          },
+          {
+            "label": "EDG vs PRX (UBF) — Map 2 Fracture (YouTube)",
+            "url": "https://youtu.be/-nfe8xeT-ao?t=3431"
+          }
+        ],
+        "twitch": "https://www.twitch.tv/videos/2797238143?t=3h46m25s",
+        "source_url": "https://www.vlr.gg/670469/paper-rex-vs-team-vitality-valorant-masters-london-2026-ubsf"
+      },
+      {
+        "team": "EDward Gaming",
+        "region": "China",
+        "agents": [
+          "Brimstone",
+          "Cypher",
+          "Fade",
+          "Neon",
+          "Phoenix"
+        ],
+        "wins": 1,
+        "losses": 1,
+        "winrate": 50,
+        "event": "Masters London 2026",
+        "note": "Cypher anchors flanks while Fade haunts and Neon dives off Brimstone smokes; took down FUT 13-5.",
+        "vods": [
+          {
+            "label": "EDG vs FUT (UBQF) — Map 3 Fracture (YouTube)",
+            "url": "https://youtu.be/vFmM51y2IEk?t=5537"
+          }
+        ],
+        "twitch": "https://www.twitch.tv/videos/2795675925?t=0h37m31s",
+        "source_url": "https://www.vlr.gg/670465/edward-gaming-vs-fut-esports-valorant-masters-london-2026-ubqf"
       }
     ],
     "Haven": [
       {
+        "team": "LEVIATÁN",
+        "region": "Americas",
+        "agents": [
+          "Astra",
+          "Chamber",
+          "Neon",
+          "Phoenix",
+          "Sova"
+        ],
+        "wins": 2,
+        "losses": 0,
+        "winrate": 100,
+        "event": "Masters London 2026",
+        "note": "Astra global smokes and Chamber picks set up Neon/Phoenix site hits off Sova recon; the champions went 2-0 (13-7 Xi Lai, 13-5 EDG in the lower final).",
+        "vods": [
+          {
+            "label": "XLG vs LEV (LR2) — Map 1 Haven (YouTube)",
+            "url": "https://youtu.be/yuN_-2pPxAQ?t=107"
+          },
+          {
+            "label": "EDG vs LEV (LBF) — Map 1 Haven (YouTube)",
+            "url": "https://youtu.be/n4jX567C_hw?t=104"
+          }
+        ],
+        "twitch": "https://www.twitch.tv/videos/2798009738?t=0h38m4s",
+        "source_url": "https://www.vlr.gg/670475/xi-lai-gaming-vs-leviat-n-valorant-masters-london-2026-lr2"
+      },
+      {
         "team": "FUT Esports",
         "region": "EMEA",
-        "agents": ["Cypher", "Jett", "Omen", "Sova", "Waylay"],
-        "wins": 3,
-        "losses": 0,
-        "winrate": 100,
-        "event": "Masters London 2026",
-        "note": "Best Haven comp of the Swiss stage — 3-0. Waylay+Jett double-dash entries off Sova recon and Omen smokes; beat NRG 14-12, Vitality 13-2 and FULL SENSE 13-2.",
-        "vods": [
-          { "label": "FUT vs NRG — Map 2 Haven (YouTube)", "url": "https://youtu.be/ep-ofVqg81s?t=3626" },
-          { "label": "FS vs FUT — Map 2 Haven (YouTube)", "url": "https://youtu.be/TVOx7WKAu_A?t=2324" }
+        "agents": [
+          "Cypher",
+          "Jett",
+          "Omen",
+          "Sova",
+          "Waylay"
         ],
-        "twitch": "https://www.twitch.tv/valorant",
-        "source_url": "https://www.vlr.gg/684619/fut-esports-vs-nrg-valorant-masters-london-2026-r3-1-1"
-      },
-      {
-        "team": "Dragon Ranger Gaming",
-        "region": "China",
-        "agents": ["Cypher", "Neon", "Omen", "Skye", "Waylay"],
         "wins": 1,
         "losses": 0,
         "winrate": 100,
         "event": "Masters London 2026",
-        "note": "Skye flash + Waylay/Neon speed comp that ran over Xi Lai 13-4 — the most one-sided Haven map of the stage.",
+        "note": "Waylay+Jett double-dash entries off Sova recon and Omen smokes, with Cypher locking flanks; crushed EDward Gaming 13-4.",
         "vods": [
-          { "label": "DRG vs XLG — Map 1 Haven (YouTube)", "url": "https://youtu.be/9h3r8pTV618?t=116" }
+          {
+            "label": "EDG vs FUT (UBQF) — Map 1 Haven (YouTube)",
+            "url": "https://youtu.be/vFmM51y2IEk?t=139"
+          }
         ],
-        "twitch": "https://www.twitch.tv/valorant",
-        "source_url": "https://www.vlr.gg/684616/dragon-ranger-gaming-vs-xi-lai-gaming-valorant-masters-london-2026-r2-0-1"
-      },
-      {
-        "team": "Global Esports",
-        "region": "Pacific",
-        "agents": ["Cypher", "Deadlock", "Neon", "Omen", "Sova"],
-        "wins": 1,
-        "losses": 0,
-        "winrate": 100,
-        "event": "Masters London 2026",
-        "note": "Double sentinel (Cypher+Deadlock) garage/back-site lockdown with Neon as the lone duelist — held off Xi Lai 13-10.",
-        "vods": [
-          { "label": "GE vs XLG — Map 1 Haven (YouTube)", "url": "https://youtu.be/nBjwduhpzmM?t=119" }
-        ],
-        "twitch": "https://www.twitch.tv/valorant",
-        "source_url": "https://www.vlr.gg/684618/global-esports-vs-xi-lai-gaming-valorant-masters-london-2026-r3-1-1"
+        "twitch": "https://www.twitch.tv/videos/2795675925?t=0h37m31s",
+        "source_url": "https://www.vlr.gg/670465/edward-gaming-vs-fut-esports-valorant-masters-london-2026-ubqf"
       }
     ],
     "Lotus": [
       {
-        "team": "NRG",
-        "region": "Americas",
-        "agents": ["Fade", "Omen", "Raze", "Viper", "Vyse"],
-        "wins": 3,
-        "losses": 0,
-        "winrate": 100,
-        "event": "Masters London 2026",
-        "note": "The Lotus comp of the event — 3-0 for NRG (13-11 FUT, 13-5 LEV, 11-7 XLG), and Vitality won with the same five. Viper/Omen double smoke, Fade info, Raze clears the tight doors.",
-        "vods": [
-          { "label": "FUT vs NRG — Map 1 Lotus (YouTube)", "url": "https://youtu.be/ep-ofVqg81s?t=238" },
-          { "label": "NRG vs LEV — Map 2 Lotus (YouTube)", "url": "https://youtu.be/q-wuLNx0d5k?t=2976" },
-          { "label": "XLG vs NRG — Map 2 Lotus (YouTube)", "url": "https://youtu.be/jD3cGBf_Vw4?t=2871" }
-        ],
-        "twitch": "https://www.twitch.tv/valorant",
-        "source_url": "https://www.vlr.gg/684619/fut-esports-vs-nrg-valorant-masters-london-2026-r3-1-1"
-      },
-      {
-        "team": "Xi Lai Gaming",
+        "team": "EDward Gaming",
         "region": "China",
-        "agents": ["Cypher", "Deadlock", "Omen", "Phoenix", "Sova"],
+        "agents": [
+          "Jett",
+          "Omen",
+          "Raze",
+          "Skye",
+          "Vyse"
+        ],
         "wins": 1,
         "losses": 0,
         "winrate": 100,
         "event": "Masters London 2026",
-        "note": "Sentinel-heavy defensive shell with Phoenix flashes for site hits; took down Global Esports 13-9.",
+        "note": "Raze+Jett double duelist clears the tight doors with Skye flashes and Vyse traps; beat Xi Lai 13-10.",
         "vods": [
-          { "label": "GE vs XLG — Map 2 Lotus (YouTube)", "url": "https://youtu.be/nBjwduhpzmM?t=2879" }
+          {
+            "label": "XLG vs EDG (UBSF) — Map 1 Lotus (YouTube)",
+            "url": "https://youtu.be/9PwEfkFweiE?t=129"
+          }
         ],
-        "twitch": "https://www.twitch.tv/valorant",
-        "source_url": "https://www.vlr.gg/684618/global-esports-vs-xi-lai-gaming-valorant-masters-london-2026-r3-1-1"
+        "twitch": "https://www.twitch.tv/videos/2797238143?t=0h37m24s",
+        "source_url": "https://www.vlr.gg/670468/xi-lai-gaming-vs-edward-gaming-valorant-masters-london-2026-ubsf"
+      },
+      {
+        "team": "Team Vitality",
+        "region": "EMEA",
+        "agents": [
+          "Fade",
+          "Omen",
+          "Raze",
+          "Viper",
+          "Vyse"
+        ],
+        "wins": 2,
+        "losses": 1,
+        "winrate": 67,
+        "event": "Masters London 2026",
+        "note": "Viper+Omen double smoke with Fade info and Vyse lockdown; 2-1 on Lotus, winning 13-7 over both Team Heretics and FUT.",
+        "vods": [
+          {
+            "label": "TH vs VIT (UBQF) — Map 2 Lotus (YouTube)",
+            "url": "https://youtu.be/pMYvVg8VjWE?t=2654"
+          },
+          {
+            "label": "VIT vs FUT (LR2) — Map 1 Lotus (YouTube)",
+            "url": "https://youtu.be/FpGHDFsnKJM?t=137"
+          }
+        ],
+        "twitch": "https://www.twitch.tv/videos/2794854448?t=2h33m42s",
+        "source_url": "https://www.vlr.gg/670467/team-heretics-vs-team-vitality-valorant-masters-london-2026-ubqf"
+      },
+      {
+        "team": "LEVIATÁN",
+        "region": "Americas",
+        "agents": [
+          "Jett",
+          "Omen",
+          "Raze",
+          "Skye",
+          "Vyse"
+        ],
+        "wins": 3,
+        "losses": 2,
+        "winrate": 60,
+        "event": "Masters London 2026",
+        "note": "Most-played Lotus comp of the playoffs — the champions went 3-2 with this Jett/Raze double-duelist build (13-3 Xi Lai, 13-4 Vitality, 13-5 Paper Rex in the GF).",
+        "vods": [
+          {
+            "label": "XLG vs LEV (LR2) — Map 2 Lotus (YouTube)",
+            "url": "https://youtu.be/yuN_-2pPxAQ?t=2610"
+          },
+          {
+            "label": "VIT vs LEV (LR3) — Map 1 Lotus (YouTube)",
+            "url": "https://youtu.be/Zxy9lFlO8Jc?t=149"
+          }
+        ],
+        "twitch": "https://www.twitch.tv/videos/2798009738?t=0h38m4s",
+        "source_url": "https://www.vlr.gg/670475/xi-lai-gaming-vs-leviat-n-valorant-masters-london-2026-lr2"
       }
     ],
     "Pearl": [
       {
         "team": "LEVIATÁN",
         "region": "Americas",
-        "agents": ["Astra", "Chamber", "Neon", "Phoenix", "Sova"],
-        "wins": 2,
-        "losses": 0,
-        "winrate": 100,
-        "event": "Masters London 2026",
-        "note": "2-0 on Pearl: Astra global smokes + Chamber mid picks, Neon/Phoenix hitting B long. Beat Global Esports 13-9 and NRG 13-8.",
-        "vods": [
-          { "label": "LEV vs GE — Map 1 Pearl (YouTube)", "url": "https://youtu.be/opiaS8K3ZIM?t=230" },
-          { "label": "NRG vs LEV — Map 3 Pearl (YouTube)", "url": "https://youtu.be/q-wuLNx0d5k?t=5269" }
+        "agents": [
+          "Astra",
+          "Chamber",
+          "Neon",
+          "Phoenix",
+          "Sova"
         ],
-        "twitch": "https://www.twitch.tv/valorant",
-        "source_url": "https://www.vlr.gg/684612/leviat-n-vs-global-esports-valorant-masters-london-2026-r1"
-      },
-      {
-        "team": "Team Vitality",
-        "region": "EMEA",
-        "agents": ["Astra", "Chamber", "KAY/O", "Neon", "Sova"],
         "wins": 1,
         "losses": 0,
         "winrate": 100,
         "event": "Masters London 2026",
-        "note": "KAY/O suppress instead of a second flash — shuts down retake util on B before Neon commits. Edged FUT 13-11.",
-        "vods": [],
-        "twitch": "https://www.twitch.tv/valorant",
-        "source_url": "https://www.vlr.gg/684614/team-vitality-vs-fut-esports-valorant-masters-london-2026-r2-1-0"
+        "note": "The same Astra/Chamber core as their Haven — global smokes and mid picks with Neon/Phoenix hitting B long; beat EDward Gaming 13-9 in the lower final.",
+        "vods": [
+          {
+            "label": "EDG vs LEV (LBF) — Map 2 Pearl (YouTube)",
+            "url": "https://youtu.be/n4jX567C_hw?t=2192"
+          }
+        ],
+        "twitch": "https://www.twitch.tv/videos/2801151952?t=0h38m10s",
+        "source_url": "https://www.vlr.gg/670477/edward-gaming-vs-leviat-n-valorant-masters-london-2026-lbf"
       },
       {
-        "team": "Global Esports",
-        "region": "Pacific",
-        "agents": ["Astra", "Fade", "Killjoy", "Neon", "Phoenix"],
+        "team": "EDward Gaming",
+        "region": "China",
+        "agents": [
+          "Astra",
+          "Fade",
+          "Jett",
+          "Phoenix",
+          "Vyse"
+        ],
         "wins": 1,
         "losses": 1,
         "winrate": 50,
         "event": "Masters London 2026",
-        "note": "Killjoy site anchor with Fade haunts for mid control; beat FULL SENSE 13-8, then dropped the rematch pick to LEVIATÁN.",
+        "note": "Vyse sentinel anchors a site while Fade and Phoenix open space for Jett; survived FUT 14-12 in overtime.",
         "vods": [
-          { "label": "GE vs FS — Map 3 Pearl (YouTube)", "url": "https://youtu.be/rXGUHJMRiK8?t=5524" }
+          {
+            "label": "EDG vs FUT (UBQF) — Map 2 Pearl (YouTube)",
+            "url": "https://youtu.be/vFmM51y2IEk?t=2288"
+          }
         ],
-        "twitch": "https://www.twitch.tv/valorant",
-        "source_url": "https://www.vlr.gg/684617/global-esports-vs-full-sense-valorant-masters-london-2026-r2-0-1"
+        "twitch": "https://www.twitch.tv/videos/2795675925?t=0h37m31s",
+        "source_url": "https://www.vlr.gg/670465/edward-gaming-vs-fut-esports-valorant-masters-london-2026-ubqf"
       }
     ],
     "Split": [
       {
         "team": "LEVIATÁN",
         "region": "Americas",
-        "agents": ["Fade", "Neon", "Omen", "Phoenix", "Viper"],
-        "wins": 1,
+        "agents": [
+          "Fade",
+          "Neon",
+          "Omen",
+          "Phoenix",
+          "Viper"
+        ],
+        "wins": 4,
         "losses": 0,
         "winrate": 100,
         "event": "Masters London 2026",
-        "note": "Viper+Omen choke control with Fade prowlers clearing heaven; Neon ropes B fast. Closed the series vs Global Esports 13-9.",
+        "note": "The champions' best map — a flawless 4-0. Viper+Omen choke control with Fade prowlers clearing heaven and Neon racing B ropes (13-3 Team Heretics, 13-4 Vitality, 13-11 EDG, 13-6 Paper Rex in the grand final).",
         "vods": [
-          { "label": "LEV vs GE — Map 3 Split (YouTube)", "url": "https://youtu.be/opiaS8K3ZIM?t=5666" }
+          {
+            "label": "LEV vs TH (LR1) — Map 1 Split (YouTube)",
+            "url": "https://youtu.be/vaEwNmGq364?t=261"
+          },
+          {
+            "label": "VIT vs LEV (LR3) — Map 2 Split (YouTube)",
+            "url": "https://youtu.be/Zxy9lFlO8Jc?t=2673"
+          }
         ],
-        "twitch": "https://www.twitch.tv/valorant",
-        "source_url": "https://www.vlr.gg/684612/leviat-n-vs-global-esports-valorant-masters-london-2026-r1"
+        "twitch": "https://www.twitch.tv/videos/2796477176?t=0h38m53s",
+        "source_url": "https://www.vlr.gg/670473/leviat-n-vs-team-heretics-valorant-masters-london-2026-lr1"
       },
       {
         "team": "Xi Lai Gaming",
         "region": "China",
-        "agents": ["Omen", "Raze", "Skye", "Viper", "Waylay"],
-        "wins": 1,
-        "losses": 0,
-        "winrate": 100,
-        "event": "Masters London 2026",
-        "note": "Raze+Waylay double duelist mid hits behind Viper wall; won the decider vs Dragon Ranger 13-11.",
-        "vods": [
-          { "label": "DRG vs XLG — Map 3 Split (YouTube)", "url": "https://youtu.be/9h3r8pTV618?t=5268" }
+        "agents": [
+          "Omen",
+          "Raze",
+          "Skye",
+          "Viper",
+          "Waylay"
         ],
-        "twitch": "https://www.twitch.tv/valorant",
-        "source_url": "https://www.vlr.gg/684616/dragon-ranger-gaming-vs-xi-lai-gaming-valorant-masters-london-2026-r2-0-1"
+        "wins": 1,
+        "losses": 1,
+        "winrate": 50,
+        "event": "Masters London 2026",
+        "note": "Raze+Waylay double duelist hits mid behind a Viper wall with Skye flashes; took down G2 13-9.",
+        "vods": [
+          {
+            "label": "G2 vs XLG (UBQF) — Map 3 Split (YouTube)",
+            "url": "https://youtu.be/z2p_eCxcIAI?t=5621"
+          }
+        ],
+        "twitch": "https://www.twitch.tv/videos/2795675925?t=3h30m26s",
+        "source_url": "https://www.vlr.gg/670464/g2-esports-vs-xi-lai-gaming-valorant-masters-london-2026-ubqf"
       },
       {
-        "team": "FULL SENSE",
-        "region": "Pacific",
-        "agents": ["Fade", "Jett", "Omen", "Sage", "Viper"],
-        "wins": 1,
-        "losses": 0,
-        "winrate": 100,
-        "event": "Masters London 2026",
-        "note": "Sage wall denies B push while Jett takes mid top off Fade info — FULL SENSE's lone map win of the stage, 13-9 over Global Esports.",
-        "vods": [
-          { "label": "GE vs FS — Map 1 Split (YouTube)", "url": "https://youtu.be/rXGUHJMRiK8?t=71" }
+        "team": "Team Vitality",
+        "region": "EMEA",
+        "agents": [
+          "Jett",
+          "Omen",
+          "Raze",
+          "Skye",
+          "Viper"
         ],
-        "twitch": "https://www.twitch.tv/valorant",
-        "source_url": "https://www.vlr.gg/684617/global-esports-vs-full-sense-valorant-masters-london-2026-r2-0-1"
+        "wins": 1,
+        "losses": 1,
+        "winrate": 50,
+        "event": "Masters London 2026",
+        "note": "Jett+Raze entry duo behind Viper/Omen smokes and Skye flashes; beat Paper Rex 13-6.",
+        "vods": [
+          {
+            "label": "PRX vs VIT (UBSF) — Map 2 Split (YouTube)",
+            "url": "https://youtu.be/1VqGWzbVVL8?t=2085"
+          }
+        ],
+        "twitch": "https://www.twitch.tv/videos/2797238143?t=3h46m25s",
+        "source_url": "https://www.vlr.gg/670469/paper-rex-vs-team-vitality-valorant-masters-london-2026-ubsf"
       }
     ]
   }
