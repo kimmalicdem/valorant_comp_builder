@@ -1,5 +1,5 @@
 {
-  "generated": "2026-06-22",
+  "generated": "2026-06-29",
   "event_window": "Valorant Masters London 2026 — Playoffs (Jun 12–21)",
   "patch": "12.10",
   "note": "Best-winrate 5-agent comps per map, compiled from all 38 maps of the Masters London 2026 playoff bracket on vlr.gg (Jun 12-21). W-L counts identical agent sets run by a team across the playoffs. LEVIATÁN won the event, beating Paper Rex 3-2 in the grand final. VOD links jump to the start of that map.",
@@ -80,6 +80,30 @@
         ],
         "twitch": "https://www.twitch.tv/videos/2796477176?t=0h38m53s",
         "source_url": "https://www.vlr.gg/670473/leviat-n-vs-team-heretics-valorant-masters-london-2026-lr1"
+      },
+      {
+        "team": "Paper Rex",
+        "region": "Pacific",
+        "agents": [
+          "Omen",
+          "Sage",
+          "Sova",
+          "Vyse",
+          "Yoru"
+        ],
+        "wins": 1,
+        "losses": 1,
+        "winrate": 50,
+        "event": "Masters London 2026",
+        "note": "Unconventional Yoru flex to fake splits and disrupt LEV's Sova-led mid control with clone teleports; Vyse anchors B with trap setups; Sage wall locks A Main. Won on Ascent vs LEV in UBQF, lost 10-13 in GF rematch.",
+        "vods": [
+          {
+            "label": "PRX vs LEV (GF) — Map 4 Ascent | Masters London Highlights (YouTube)",
+            "url": "https://www.youtube.com/watch?v=hoamk1HOLTQ"
+          }
+        ],
+        "twitch": "",
+        "source_url": "https://www.vlr.gg/670471/paper-rex-vs-leviat-n-valorant-masters-london-2026-gf"
       }
     ],
     "Breeze": [
@@ -158,6 +182,30 @@
         ],
         "twitch": "https://www.twitch.tv/videos/2794854448?t=2h33m42s",
         "source_url": "https://www.vlr.gg/670467/team-heretics-vs-team-vitality-valorant-masters-london-2026-ubqf"
+      },
+      {
+        "team": "LEVIATÁN",
+        "region": "Americas",
+        "agents": [
+          "Harbor",
+          "Jett",
+          "Neon",
+          "Omen",
+          "Sova"
+        ],
+        "wins": 0,
+        "losses": 1,
+        "winrate": 0,
+        "event": "Masters London 2026",
+        "note": "Harbor replaces Viper to use moving walls for aggressive A-Long and Mid pushes; Jett runs mid entries off Sova recon; Neon provides B-side vertical speed pressure. Lost 11-13 to PRX in a close GF map 3.",
+        "vods": [
+          {
+            "label": "PRX vs LEV (GF) — Map 3 Breeze | Masters London Highlights (YouTube)",
+            "url": "https://www.youtube.com/watch?v=hoamk1HOLTQ"
+          }
+        ],
+        "twitch": "",
+        "source_url": "https://www.vlr.gg/670471/paper-rex-vs-leviat-n-valorant-masters-london-2026-gf"
       }
     ],
     "Fracture": [
@@ -348,6 +396,30 @@
         ],
         "twitch": "https://www.twitch.tv/videos/2798009738?t=0h38m4s",
         "source_url": "https://www.vlr.gg/670475/xi-lai-gaming-vs-leviat-n-valorant-masters-london-2026-lr2"
+      },
+      {
+        "team": "Paper Rex",
+        "region": "Pacific",
+        "agents": [
+          "Jett",
+          "Omen",
+          "Raze",
+          "Skye",
+          "Vyse"
+        ],
+        "wins": 1,
+        "losses": 1,
+        "winrate": 50,
+        "event": "Masters London 2026",
+        "note": "Double duelist (Jett/Raze) fast-execute comp with Skye scouting all three sites and Vyse sentinel anchoring rotating doors; Omen smokes for B and C control. Won UBQF Lotus vs LEV, lost 5-13 in GF as LEV heavily outrotated them.",
+        "vods": [
+          {
+            "label": "PRX vs LEV (GF) — Map 5 Lotus | Masters London Highlights (YouTube)",
+            "url": "https://www.youtube.com/watch?v=hoamk1HOLTQ"
+          }
+        ],
+        "twitch": "",
+        "source_url": "https://www.vlr.gg/670471/paper-rex-vs-leviat-n-valorant-masters-london-2026-gf"
       }
     ],
     "Pearl": [
@@ -476,6 +548,30 @@
         ],
         "twitch": "https://www.twitch.tv/videos/2797238143?t=3h46m25s",
         "source_url": "https://www.vlr.gg/670469/paper-rex-vs-team-vitality-valorant-masters-london-2026-ubsf"
+      },
+      {
+        "team": "Paper Rex",
+        "region": "Pacific",
+        "agents": [
+          "Jett",
+          "Omen",
+          "Raze",
+          "Skye",
+          "Viper"
+        ],
+        "wins": 1,
+        "losses": 1,
+        "winrate": 50,
+        "event": "Masters London 2026",
+        "note": "High-pressure double duelist with Viper smokes — Jett entries Mid/HM while Raze clears A Main with boombot; Skye flashes and heals; Omen handles B smokes and post-plant mollies. Won Split earlier in the UB run, lost 6-13 to LEV’s dominant Split in GF.",
+        "vods": [
+          {
+            "label": "PRX vs LEV (GF) — Map 2 Split | Masters London Highlights (YouTube)",
+            "url": "https://www.youtube.com/watch?v=hoamk1HOLTQ"
+          }
+        ],
+        "twitch": "",
+        "source_url": "https://www.vlr.gg/670471/paper-rex-vs-leviat-n-valorant-masters-london-2026-gf"
       }
     ]
   }
