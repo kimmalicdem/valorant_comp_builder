@@ -1,20 +1,19 @@
 {
-  "last_updated": "2026-06-12",
-  "series": "MetaBot.GG · 2026 Ranked (Masters London pool)",
+  "last_updated": "2026-06-29",
+  "series": "MetaBot.GG · 2026 Ranked (V26 Act 4 pool)",
   "note": "Win/pick rates auto-scraped from MetaBot ranked data. Recently-rotated maps may show limited data.",
   "active_maps": [
     "Ascent",
     "Breeze",
-    "Fracture",
     "Haven",
     "Lotus",
-    "Pearl",
-    "Split"
+    "Split",
+    "Summit",
+    "Sunset"
   ],
   "thin_maps": [
-    "Ascent",
-    "Fracture",
-    "Lotus"
+    "Summit",
+    "Sunset"
   ],
   "meta_by_map": {
     "Ascent": {
