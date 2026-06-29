@@ -58,7 +58,7 @@
       "Initiator"
     ],
     "notes": "Strong attack-sided map. Mobile agents and flank-aware sentinels are key. Door splits the map.",
-    "active_2026": true
+    "active_2026": false
   },
   {
     "name": "Haven",
@@ -121,7 +121,7 @@
       "Initiator"
     ],
     "notes": "Mid control is dominant. Strong sentinel presence helps defend the long mid.",
-    "active_2026": true
+    "active_2026": false
   },
   {
     "name": "Split",
@@ -205,7 +205,28 @@
       "Sentinel"
     ],
     "notes": "Mid control via B-link is crucial. Door mechanic on B site adds strategic depth like Ascent.",
-    "active_2026": false
+    "active_2026": true
+  },
+  {
+    "name": "Summit",
+    "icon": "⛰️",
+    "description": "Large 3-lane map set in a mountain monastery in China. Reactive droppable walls permanently alter sightlines each round.",
+    "attack_sided": false,
+    "defense_sided": false,
+    "balanced": true,
+    "key_features": [
+      "reactive-walls",
+      "large-mid",
+      "3-lanes",
+      "rotation-heavy"
+    ],
+    "preferred_roles": [
+      "Sentinel",
+      "Initiator",
+      "Controller"
+    ],
+    "notes": "Mid control is king — losing mid gives attackers free split pressure on either site. Reactive walls permanently close sightlines, rewarding teams that take space before triggering them. Sage and Cypher excel at chokepoints; Sova and Skye dominate info-gathering through vents and mid.",
+    "active_2026": true
   },
   {
     "name": "Abyss",

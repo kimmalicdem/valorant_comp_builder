@@ -983,6 +983,43 @@
     ]
   },
   {
+    "name": "Veto",
+    "role": "Sentinel",
+    "icon": "🚫",
+    "strengths": [
+      "Utility denial (Interceptor destroys bouncing abilities)",
+      "Chokepoint trapping with Chokehold",
+      "Teleport repositioning via Crosscut",
+      "Self-sustain and regeneration with Evolution"
+    ],
+    "weaknesses": [
+      "D-tier meta pick (49.2% win rate)",
+      "Weaker site-anchoring than Killjoy or Cypher",
+      "Niche — low player rate (0.8% PR)",
+      "Kit value requires predictable enemy paths"
+    ],
+    "good_maps": [
+      "Lotus",
+      "Abyss",
+      "Split",
+      "Ascent",
+      "Haven",
+      "Summit"
+    ],
+    "synergy_tags": [
+      "flank-control",
+      "utility-denial",
+      "area-denial",
+      "anchor"
+    ],
+    "utility": [
+      "chokehold",
+      "interceptor",
+      "crosscut",
+      "evolution"
+    ]
+  },
+  {
     "name": "Miks",
     "role": "Controller",
     "icon": "🌫️",

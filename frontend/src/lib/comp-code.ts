@@ -48,6 +48,7 @@ const MAP_CODES: Record<string, string> = {
   Lotus: "LT",
   Pearl: "PL",
   Split: "SP",
+  Summit: "SM",
   Sunset: "SN",
 };
 
