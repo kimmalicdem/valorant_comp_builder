@@ -1,211 +1,100 @@
-import { AGENTS, AGENTS_BY_NAME, engine, MAPS, MAPS_BY_NAME, META, SNAPSHOT, TEAM_COMPS } from "@/lib/data";
-import { builderHref } from "@/lib/paths";
-import { BREAKDOWN_MAX } from "@/lib/types";
-import { Icon } from "@/components/icon";
-import { ScoreBlock } from "@/components/builder/comp-sheet";
-import { AgentIcon, ButtonLink, ROLE_SHORT, roleColor } from "@/components/ui";
-import Link from "next/link";
+import { NeonButtonLink } from "@/components/ui/neon-button";
 
-/** The best-performing pro lineup on an active-pool map, scored by the engine at build time. */
-function sampleComp() {
-  const candidates = Object.entries(TEAM_COMPS.comps)
-    .filter(([map]) => MAPS_BY_NAME[map]?.in_active_pool)
-    .flatMap(([map, comps]) => comps.map((comp) => ({ map, comp })))
-    .sort((a, b) => b.comp.winrate - a.comp.winrate || b.comp.wins - a.comp.wins);
-  const pick = candidates[0];
-  if (!pick) return null;
-  const agents = pick.comp.agents.map((n) => AGENTS_BY_NAME[n]).filter(Boolean);
-  return { ...pick, agents, score: engine.scoreComp(agents, pick.map) };
-}
+const HERO_BG =
+  "https://media.valorant-api.com/maps/7eaecc1b-4337-bbf6-6ab9-04b8f06b3319/splash.png";
 
-const SCORING_ROWS: { category: string; earns: string }[] = [
-  { category: "Role Balance", earns: "Controller 8, Initiator 6, Sentinel 6, one or two Duelists 5 (none: 2)" },
-  { category: "Map Fit", earns: "4 per agent whose map pool includes the map, or who is S/A tier on it" },
-  { category: "Agent Synergy", earns: "Entry + flash 5, smokes + entry 5, recon + entry 4, anchor + flank 3, post-plant + zone 3" },
-  { category: "Utility Coverage", earns: "Smokes 5, recon 4, flashes 3, post-plant utility 3" },
-  { category: "Attack Strength", earns: "Entry threat 5, aggressive playstyle 3, flash support 2" },
-  { category: "Defense Strength", earns: "Site anchor 4, zone control 3, flank control 3" },
+const FEATURES = [
+  {
+    icon: "🎯",
+    name: "BUILD",
+    description:
+      "Pick 5 agents and get an instant comp score with grade and breakdown.",
+  },
+  {
+    icon: "📊",
+    name: "META",
+    description:
+      "Live tier lists per map — win rates and pick rates from real data.",
+  },
+  {
+    icon: "💾",
+    name: "SAVE",
+    description:
+      "Keep your best comps in your account and revisit them anytime.",
+  },
+  {
+    icon: "🔍",
+    name: "ANALYZE",
+    description:
+      "Strengths, weaknesses, warnings, and suggested picks for every comp.",
+  },
 ];
 
 export default function Home() {
-  const sample = sampleComp();
-  const activeMaps = MAPS.filter((m) => m.in_active_pool).map((m) => m.name);
-  const proCount = Object.values(TEAM_COMPS.comps).reduce((n, list) => n + list.length, 0);
-  const proMaps = Object.values(TEAM_COMPS.comps).filter((list) => list.length > 0).length;
-  const unprofiled = AGENTS.filter((a) => !a.curated).map((a) => a.name);
-
   return (
-    <div className="mx-auto max-w-[1440px] px-4 sm:px-6">
-      {/* Hero: the claim, and the product doing it */}
-      <section className="grid gap-10 pt-12 pb-16 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:items-center lg:gap-16 lg:pt-20 lg:pb-24">
-        <div>
-          <h1 className="font-display text-[56px] leading-[0.92] font-bold tracking-[0.005em] uppercase sm:text-[84px]">
-            Draft five.
-            <br />
-            <span className="text-fg-3">See why it works.</span>
-          </h1>
-          <p className="mt-6 max-w-[36rem] text-[17px] leading-relaxed text-fg-2">
-            Pick a map and five agents. The comp sheet scores the lineup on role balance, map fit, synergy,
-            utility, attack and defense, names what is missing, and suggests the next pick.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <ButtonLink href="/builder/" variant="primary" size="lg">
-              Open the builder
-              <Icon name="arrowRight" size={18} />
-            </ButtonLink>
-            <ButtonLink href="/meta/" size="lg">
-              Meta tiers
-            </ButtonLink>
-          </div>
-          <p className="mt-8 flex flex-wrap items-center gap-x-2 gap-y-1.5 text-[13px] text-fg-3">
-            Keyboard-first:
-            <span className="kbd">/</span> search
-            <span className="kbd ml-1.5">Enter</span> add
-            <span className="kbd ml-1.5">⌫</span> undo
-          </p>
+    <main>
+      {/* Hero */}
+      <section
+        className="relative flex min-h-[88vh] flex-col items-center justify-center px-6 py-16 text-center"
+        style={{
+          backgroundImage: `linear-gradient(135deg, rgba(15,25,35,0.90) 0%, rgba(26,35,50,0.84) 50%, rgba(45,27,61,0.90) 100%), url('${HERO_BG}')`,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+        }}
+      >
+        <h1 className="animate-float">
+          <span className="sr-only">Gyd&apos;s VLR Comp Builder</span>
+          <span className="relative mx-auto block h-[80px] w-[340px] overflow-hidden sm:h-[110px] sm:w-[500px]">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/gydrenzin-logo.png"
+              alt="GYDRENZIN"
+              className="absolute top-1/2 left-0 w-full -translate-y-1/2 mix-blend-screen drop-shadow-[0_4px_24px_rgba(255,255,255,0.25)]"
+            />
+          </span>
+          <span className="mt-2 block font-display text-3xl font-bold tracking-[0.25em] text-vorange drop-shadow-[0_4px_24px_rgba(255,140,66,0.35)] sm:text-5xl">
+            VLR COMP BUILDER
+          </span>
+        </h1>
+        <p className="mt-6 max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg">
+          Create winning team compositions with VCT meta insights. Analyze
+          agent picks and build the perfect team.
+        </p>
+        <div className="mt-7 rounded-full border border-sentinel px-5 py-1.5 font-display text-xs font-bold tracking-[0.25em] text-sentinel">
+          🔓 NO LOGIN REQUIRED
         </div>
-
-        {sample && (
-          <figure className="frame cut-lg bg-ink-900">
-            <div className="relative h-24 overflow-hidden border-b border-line">
-              {MAPS_BY_NAME[sample.map]?.list_view_icon && (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img
-                  src={MAPS_BY_NAME[sample.map].list_view_icon!}
-                  alt=""
-                  crossOrigin="anonymous"
-                  className="absolute inset-0 size-full object-cover opacity-45"
-                />
-              )}
-              <div className="absolute inset-0 bg-gradient-to-r from-ink-900 via-ink-900/70 to-transparent" />
-              <figcaption className="relative flex h-full flex-col justify-center px-5">
-                <span className="font-display text-[30px] leading-none font-bold uppercase">{sample.map}</span>
-                <span className="num mt-1.5 text-[12px] text-fg-2">
-                  {sample.comp.team} · {sample.comp.wins}–{sample.comp.losses} · {sample.comp.event}
-                </span>
-              </figcaption>
-            </div>
-            <ol className="grid grid-cols-5 gap-2 px-5 pt-5">
-              {sample.agents.map((agent) => (
-                <li key={agent.name} className="flex min-w-0 flex-col items-center">
-                  <AgentIcon agent={agent} size={56} />
-                  <span className="mt-1.5 w-full truncate text-center text-[13px] font-semibold">{agent.name}</span>
-                  <span className="num text-[10px]" style={{ color: roleColor(agent.role) }}>
-                    {ROLE_SHORT[agent.role]}
-                  </span>
-                </li>
-              ))}
-            </ol>
-            <div className="mt-4 border-t border-line px-5 py-5">
-              <ScoreBlock score={sample.score} partial={false} />
-            </div>
-            <div className="border-t border-line px-5 py-3">
-              <Link
-                href={builderHref(sample.map, sample.comp.agents)}
-                className="inline-flex items-center gap-1.5 text-[14px] font-medium text-fg-2 hover:text-fg"
-              >
-                Open this lineup in the builder
-                <Icon name="arrowRight" size={15} />
-              </Link>
-            </div>
-          </figure>
-        )}
+        <div className="mt-14 flex flex-col items-center gap-1 text-xs uppercase tracking-[0.3em] text-slate-400">
+          <span>Scroll down</span>
+          <span className="animate-bounce-down text-2xl leading-none text-vred">
+            ⌄
+          </span>
+        </div>
       </section>
 
-      {/* Reference: how the number is made, and what data is in this build */}
-      <div className="grid gap-12 border-t border-line py-14 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:gap-16">
-        <section aria-labelledby="scoring">
-          <h2 id="scoring" className="font-display text-[32px] leading-none font-bold uppercase">
-            How the score adds up
-          </h2>
-          <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-fg-2">
-            Six categories, 100 points. Soft penalties for gaps subtract up to 20. Grades: S from 85, A from 70,
-            B from 55, C from 40, D below.
-          </p>
-          <table className="mt-6 w-full border-collapse text-left">
-            <thead>
-              <tr className="border-b border-line-strong">
-                <th scope="col" className="label py-2 pr-4 font-semibold">Category</th>
-                <th scope="col" className="label py-2 pr-4 text-right font-semibold">Max</th>
-                <th scope="col" className="label py-2 font-semibold">Earned by</th>
-              </tr>
-            </thead>
-            <tbody>
-              {SCORING_ROWS.map((row) => (
-                <tr key={row.category} className="border-b border-line align-baseline">
-                  <th scope="row" className="py-3 pr-4 text-[15px] font-semibold whitespace-nowrap">{row.category}</th>
-                  <td className="num py-3 pr-4 text-right text-[14px]">{BREAKDOWN_MAX[row.category]}</td>
-                  <td className="py-3 text-[14px] leading-snug text-fg-2">{row.earns}</td>
-                </tr>
-              ))}
-              <tr className="border-b border-line align-baseline">
-                <th scope="row" className="py-3 pr-4 text-[15px] font-semibold text-accent-strong">Penalties</th>
-                <td className="num py-3 pr-4 text-right text-[14px] text-accent-strong">−20</td>
-                <td className="py-3 text-[14px] leading-snug text-fg-2">
-                  No Controller −10, no Initiator −6, no Sentinel −6, three Duelists −4 (four+ −8), no smokes −6,
-                  no recon −4, no flashes −3, no entry −3
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </section>
+      {/* Features */}
+      <section className="mx-auto grid max-w-6xl gap-4 px-6 py-14 sm:grid-cols-2 lg:grid-cols-4">
+        {FEATURES.map((feature) => (
+          <div
+            key={feature.name}
+            className="rounded-xl border border-vred/20 bg-white/[0.025] p-6 transition-all hover:-translate-y-1.5 hover:border-vred hover:shadow-[0_12px_28px_rgba(255,70,85,0.12)]"
+          >
+            <div className="text-3xl">{feature.icon}</div>
+            <div className="mt-3 mb-2 font-display text-lg font-bold tracking-[0.15em] text-vred">
+              {feature.name}
+            </div>
+            <p className="text-sm leading-relaxed text-slate-400">
+              {feature.description}
+            </p>
+          </div>
+        ))}
+      </section>
 
-        <section aria-labelledby="data">
-          <h2 id="data" className="font-display text-[32px] leading-none font-bold uppercase">
-            In this build
-          </h2>
-          <dl className="mt-6 border-t border-line text-[14px]">
-            {[
-              {
-                term: "Ranked stats",
-                detail: (
-                  <>
-                    {META.series}, updated <span className="num text-[13px]">{META.last_updated}</span>
-                  </>
-                ),
-              },
-              {
-                term: "Pro lineups",
-                detail: (
-                  <>
-                    {TEAM_COMPS.event_window}, patch <span className="num text-[13px]">{TEAM_COMPS.patch}</span>:{" "}
-                    {proCount} lineups across {proMaps} maps
-                  </>
-                ),
-              },
-              { term: "Map pool", detail: activeMaps.join(", ") },
-              {
-                term: "Roster",
-                detail: (
-                  <>
-                    {AGENTS.length} agents
-                    {unprofiled.length > 0 && (
-                      <>
-                        . {unprofiled.join(", ")} {unprofiled.length === 1 ? "has" : "have"} no synergy profile yet
-                        and {unprofiled.length === 1 ? "is" : "are"} scored on role defaults
-                      </>
-                    )}
-                  </>
-                ),
-              },
-              {
-                term: "Snapshot",
-                detail: (
-                  <>
-                    Built <span className="num text-[13px]">{SNAPSHOT.generated}</span>. Everything runs in your
-                    browser; saved comps stay on this device.
-                  </>
-                ),
-              },
-            ].map((row) => (
-              <div key={row.term} className="grid grid-cols-[112px_1fr] gap-3 border-b border-line py-3">
-                <dt className="font-semibold text-fg">{row.term}</dt>
-                <dd className="leading-snug text-fg-2">{row.detail}</dd>
-              </div>
-            ))}
-          </dl>
-        </section>
-      </div>
-    </div>
+      {/* CTA */}
+      <section className="flex justify-center px-6 pb-16">
+        <NeonButtonLink href="/builder">
+          🎮 LET&apos;S BUILD A COMP!
+        </NeonButtonLink>
+      </section>
+    </main>
   );
 }

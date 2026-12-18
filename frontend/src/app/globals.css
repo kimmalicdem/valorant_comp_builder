@@ -1,195 +1,85 @@
 @import "tailwindcss";
 
 /*
- * VLR Comp Builder: "scouting sheet" design system.
- *
- * - Graphite surfaces, hairline structure, no glows.
- * - One signal color (--color-accent, brand red): selection, primary actions,
- *   weak spots. Nothing decorative is red.
- * - Role hues code agent roles only. Tiers and grades are coded by emphasis
- *   (solid > outlined > faint), so they never compete with role colors.
- * - Numbers, codes and stats are set in mono; everything else in Barlow.
- * - Chamfered corners (top-left + bottom-right), echoing the GYDRENZIN cuts.
+ * Valorant Comp Builder design tokens.
+ * Palette carried over from the Streamlit app's landing/builder pages:
+ * navy base #0f1923, brand red #ff4655, accent orange #ff8c42,
+ * role colors used across every page.
  */
 @theme {
-  --color-ink-950: #0a0b0d;
-  --color-ink-900: #0f1114;
-  --color-ink-850: #14171b;
-  --color-ink-800: #1a1d22;
-  --color-ink-700: #22262c;
-  --color-line: #262a31;
-  --color-line-strong: #383d46;
+  /* Brand */
+  --color-vred: #ff4655;
+  --color-vorange: #ff8c42;
 
-  --color-fg: #eceef1;
-  --color-fg-2: #a9afb9;
-  --color-fg-3: #7a818c;
+  /* Surfaces */
+  --color-navy-950: #0a111a;
+  --color-navy-900: #0f1923;
+  --color-navy-800: #1a2332;
+  --color-navy-700: #233040;
 
-  --color-accent: #ff4655;
-  --color-accent-strong: #ff5d6b;
+  /* Roles */
+  --color-duelist: #ff4d6d;
+  --color-controller: #7c3aed;
+  --color-initiator: #0ea5e9;
+  --color-sentinel: #10b981;
 
-  --color-duelist: #f2a65a;
-  --color-initiator: #5ab4f2;
-  --color-controller: #a68af2;
-  --color-sentinel: #4fd1a0;
+  /* Type */
+  --font-display: var(--font-rajdhani), "Segoe UI", sans-serif;
+  --font-sans: var(--font-geist-sans), Arial, sans-serif;
 
-  --font-display: var(--font-barlow-condensed), "Arial Narrow", sans-serif;
-  --font-sans: var(--font-barlow), "Segoe UI", sans-serif;
-  --font-mono: var(--font-jetbrains-mono), ui-monospace, "Cascadia Mono", monospace;
-}
+  /* Motion */
+  --animate-float: float 3.5s ease-in-out infinite;
+  --animate-bounce-down: bounce-down 1.6s ease-in-out infinite;
 
-@layer base {
-  :root {
-    color-scheme: dark;
-    --cut: 10px;
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-9px);
+    }
   }
 
-  html {
-    background: var(--color-ink-950);
-    -webkit-text-size-adjust: 100%;
-  }
-
-  body {
-    background: var(--color-ink-950);
-    color: var(--color-fg);
-    font-family: var(--font-sans);
-    font-feature-settings: "tnum" 0;
-  }
-
-  ::selection {
-    background: color-mix(in srgb, var(--color-accent) 40%, transparent);
-    color: #fff;
-  }
-
-  :focus-visible {
-    outline: 2px solid var(--color-accent-strong);
-    outline-offset: 2px;
-  }
-
-  /* Native scrollbars, tuned to the surface */
-  * {
-    scrollbar-color: var(--color-line-strong) transparent;
-    scrollbar-width: thin;
+  @keyframes bounce-down {
+    0%,
+    100% {
+      transform: translateY(0);
+      opacity: 0.6;
+    }
+    50% {
+      transform: translateY(7px);
+      opacity: 1;
+    }
   }
 }
 
-/* Chamfer: top-left + bottom-right corner cut. Size via --cut. */
-@utility chamfer {
-  clip-path: polygon(
-    var(--cut) 0,
-    100% 0,
-    100% calc(100% - var(--cut)),
-    calc(100% - var(--cut)) 100%,
-    0 100%,
-    0 var(--cut)
-  );
-}
-
-@utility cut-sm {
-  --cut: 6px;
-}
-
-@utility cut-lg {
-  --cut: 14px;
+body {
+  background: var(--color-navy-900);
+  color: var(--color-slate-200);
 }
 
 /*
- * Framed panel: hairline border that follows the chamfer, including the
- * diagonals (clip-path alone would cut the border off at the corners).
+ * Spotlight glow for card groups (agent grid, map strip).
+ * A container with .spotlight-group + the useSpotlight hook feeds
+ * card-local --glow-x/--glow-y vars to each [data-glow] card; the glow
+ * is a vred-tinted radial that follows the pointer while hovering the group.
  */
-@utility frame {
-  position: relative;
-  border: 1px solid var(--frame-line, var(--color-line));
-  clip-path: polygon(
-    var(--cut) 0,
-    100% 0,
-    100% calc(100% - var(--cut)),
-    calc(100% - var(--cut)) 100%,
-    0 100%,
-    0 var(--cut)
+[data-glow]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s;
+  background: radial-gradient(
+    180px circle at var(--glow-x, 50%) var(--glow-y, 50%),
+    rgba(255, 70, 85, 0.16),
+    transparent 70%
   );
-
-  &::before,
-  &::after {
-    content: "";
-    position: absolute;
-    width: calc(var(--cut) * 1.4142);
-    height: 1px;
-    background: var(--frame-line, var(--color-line));
-    pointer-events: none;
-  }
-
-  &::before {
-    top: calc(var(--cut) - 1.5px);
-    left: -1px;
-    transform-origin: 0 0;
-    transform: rotate(-45deg);
-  }
-
-  &::after {
-    bottom: calc(var(--cut) - 1.5px);
-    right: -1px;
-    transform-origin: 100% 100%;
-    transform: rotate(-45deg);
-  }
 }
 
-/* Mono figures for any stat */
-@utility num {
-  font-family: var(--font-mono);
-  font-variant-numeric: tabular-nums;
-  letter-spacing: -0.01em;
-}
-
-/* Small uppercase section label: used once per region, not above every heading */
-@utility label {
-  font-family: var(--font-display);
-  font-size: 0.8125rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--color-fg-3);
-}
-
-/* Keyboard key hint */
-@utility kbd {
-  display: inline-flex;
-  min-width: 1.25rem;
-  height: 1.25rem;
-  align-items: center;
-  justify-content: center;
-  padding: 0 0.3rem;
-  border: 1px solid var(--color-line-strong);
-  border-bottom-width: 2px;
-  border-radius: 3px;
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  line-height: 1;
-  color: var(--color-fg-2);
-  background: var(--color-ink-850);
-}
-
-/* Breakdown gauge track with a tick every 5 points (--ticks = max / 5) */
-@utility gauge {
-  position: relative;
-  height: 6px;
-  background:
-    repeating-linear-gradient(
-      90deg,
-      transparent 0,
-      transparent calc(100% / var(--ticks, 4) - 2px),
-      var(--color-ink-950) calc(100% / var(--ticks, 4) - 2px),
-      var(--color-ink-950) calc(100% / var(--ticks, 4))
-    ),
-    var(--color-ink-700);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
+.spotlight-group:hover [data-glow]::after {
+  opacity: 1;
 }

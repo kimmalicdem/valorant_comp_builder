@@ -15,7 +15,6 @@ const AGENT_CODES: Record<string, string> = {
   Fade: "FD",
   Gekko: "GK",
   Harbor: "HB",
-  Hush: "HS",
   Iso: "IS",
   Jett: "JT",
   "KAY/O": "KO",
