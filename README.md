@@ -2,9 +2,9 @@
 
 A Valorant team-composition builder: pick a map and five agents, and a comp sheet scores the lineup as you draft, explains what is missing, and suggests the next pick. Includes per-map meta tiers from ranked stats, pro team comps from VCT Masters London 2026, shareable comp codes, and PNG export. Branded **GYDRENZIN**.
 
-**Live site:** https://kimmalicdem.github.io/valorant_comp_builder/
+**Live site: [kimmalicdem.github.io/valorant_comp_builder](https://kimmalicdem.github.io/valorant_comp_builder/)**
 
-The site is fully static and hosted on **GitHub Pages**: no server, no accounts, no third-party hosting. Game data is baked in at build time, the scoring engine runs in the browser, and saved comps live in the browser's local storage.
+The site is fully static and hosted on **GitHub Pages**, deployed from this repo by GitHub Actions. There is no server to run and no account to create: game data is baked in at build time, the scoring engine runs in the browser, and saved comps live in the browser's local storage.
 
 ---
 
@@ -17,7 +17,7 @@ The site is fully static and hosted on **GitHub Pages**: no server, no accounts,
 5. [Deployment (GitHub Pages)](#deployment-github-pages)
 6. [Comp code format](#comp-code-format)
 7. [Design system](#design-system)
-8. [Python backend and legacy apps](#python-backend-and-legacy-apps)
+8. [Repository layout](#repository-layout)
 
 ---
 
@@ -69,7 +69,7 @@ valorant-api ─┘    (Python: merges art + curated data,            │
 |---|---|---|
 | Data snapshot | `frontend/src/data/snapshot.json` | Written by `tools/export_static_data.py`. Agents (valorant-api.com portraits + `data/agents.json` overlay), maps (+ art), per-map meta tiers, presets, pro comps. |
 | Comp engine | `frontend/src/lib/engine.ts` | TypeScript port of `app/services/scoring.py` (engine V4) and `suggestion_service.py`. Checked against the Python engine on 3,000 random comps across all maps with zero mismatches. Also itemizes the penalties. |
-| Meta tiers | precomputed | Same `app/services/meta_service.py` logic the old API served: win rate + up to 8 pts normalized pick rate + 3 pts if the map is in the agent's curated pool; S ≥ 56, A ≥ 52, B ≥ 49. |
+| Meta tiers | precomputed | Computed by `app/services/meta_service.py` during the export: win rate + up to 8 pts normalized pick rate + 3 pts if the map is in the agent's curated pool; S ≥ 56, A ≥ 52, B ≥ 49. |
 | Saved comps | `frontend/src/lib/saved-store.ts` | `localStorage`, with JSON export/import. |
 | Pages | `frontend/src/app/` | `/`, `/builder/`, `/meta/`, `/saved/`, all prerendered. URL state is read client-side. |
 
@@ -130,17 +130,20 @@ $env:NEXT_PUBLIC_BASE_PATH = "/valorant_comp_builder"; npm run build; Remove-Ite
 
 ## Updating data
 
-1. Edit the files in `data/` (or regenerate them with the scripts in `tools/`, e.g. `update_meta_from_metabot.py`, then `generate_presets.py`).
-2. Rebuild the snapshot:
+Python 3.13+ is used only for these data scripts.
 
-   ```powershell
-   python -m venv .venv
-   .venv\Scripts\pip install requests
-   .venv\Scripts\python tools\export_static_data.py
-   ```
+```powershell
+python -m venv .venv
+.venv\Scripts\pip install requests beautifulsoup4
 
-   It fails if valorant-api.com is unreachable (portraits would be missing); `--allow-offline` writes a snapshot without art.
-3. Commit `data/` and `frontend/src/data/snapshot.json` and push to `main`.
+.venv\Scripts\python tools\update_meta_from_metabot.py   # optional: pull fresh ranked stats into data/vct_meta.json
+.venv\Scripts\python tools\generate_presets.py           # optional: rebuild data/presets.json from those stats
+.venv\Scripts\python tools\export_static_data.py         # rebuild the site snapshot from data/ + valorant-api.com
+```
+
+Hand-curated files (`data/agents.json`, `data/team_comps.json`) are edited directly. `export_static_data.py` fails if valorant-api.com is unreachable (portraits would be missing); `--allow-offline` writes a snapshot without art.
+
+Then commit `data/` and `frontend/src/data/snapshot.json` and push to `main`.
 
 The deploy workflow also re-runs the export on every build, so a push that only changes `data/` still goes live with fresh data. If the export fails in CI, it deploys the committed snapshot and leaves a warning on the run.
 
@@ -168,7 +171,7 @@ VAL-2-<MAP>-<A1>-<A2>-<A3>-<A4>-<A5>
 e.g. VAL-2-AC-JT-OM-SV-KJ-KO   (Ascent: Jett, Omen, Sova, Killjoy, KAY/O)
 ```
 
-Implemented in [frontend/src/lib/comp-code.ts](frontend/src/lib/comp-code.ts) (`encodeComp` / `decodeComp`). Backward compatible with codes from the legacy Streamlit app; the roster table includes the 2025–26 agents (Miks `MK`, Veto `VT`, Hush `HS`, …). Codes load from the sheet's **Load a code** field or from `/builder/?code=…` links.
+Implemented in [frontend/src/lib/comp-code.ts](frontend/src/lib/comp-code.ts) (`encodeComp` / `decodeComp`). Codes made with earlier versions of the builder still load; the roster table includes the 2025–26 agents (Miks `MK`, Veto `VT`, Hush `HS`, …). Codes load from the sheet's **Load a code** field or from `/builder/?code=…` links.
 
 ---
 
@@ -187,15 +190,20 @@ The visual direction draws on the design skills in `skills/` (corner diagonals, 
 
 ---
 
-## Python backend and legacy apps
+## Repository layout
 
-The frontend no longer talks to a server. What remains in Python:
-
-- `app/services/`: the reference scoring, suggestion and meta logic. `tools/export_static_data.py` uses it to precompute tiers, and `engine.ts` mirrors it.
-- `backend/`: the former FastAPI API (`uvicorn backend.main:app`). It still runs and is handy for poking at the data (`/docs`), but the site does not need it. `railway.json` is its old Railway config.
-- `app.py`: the original Streamlit app (`streamlit run app.py`), kept as a legacy fallback.
-
-The older docs in the repo root (`DEPLOYMENT.md`, `GOOGLE_OAUTH_SETUP.md`, `README_PRODUCTION.md`, `COMPLETE_OVERHAUL.md`, `UPDATE_GUIDE_V3.md`) describe earlier deployments and are superseded by this file.
+```
+frontend/                  The site: Next.js static export
+  src/app/                 Pages: home, /builder, /meta, /saved
+  src/components/          UI (builder, map strip, shared primitives, icons)
+  src/lib/                 Scoring engine, data access, comp codes, saved-comps store
+  src/data/snapshot.json   Generated data snapshot (do not edit by hand)
+data/                      Source data: agents, ranked meta, pro comps, presets
+tools/                     Data scripts: export_static_data, update_meta_from_metabot, generate_presets
+app/services/              Python reference scoring + meta tiers + MetaBot scraper, used by the data scripts
+backend/                   catalog.py (roster/map merge) and valorant_api.py (API client), used by the data scripts
+.github/workflows/         GitHub Pages deploy
+```
 
 ---
 
