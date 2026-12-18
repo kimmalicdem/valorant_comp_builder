@@ -1052,5 +1052,38 @@
       "wall",
       "vision-denial"
     ]
+  },
+  {
+    "name": "Hush",
+    "role": "Duelist",
+    "icon": "",
+    "strengths": [
+      "Flashbulb: self-flash that can be redirected mid-air",
+      "Displacement: pull plus concuss that breaks held angles",
+      "Flow: anchor-and-propel repositioning mid-fight",
+      "Displacement resets every two kills"
+    ],
+    "weaknesses": [
+      "No smokes, recon or heals",
+      "Displacement value depends on refreshing it through kills"
+    ],
+    "good_maps": [
+      "Abyss",
+      "Bind",
+      "Haven"
+    ],
+    "synergy_tags": [
+      "entry",
+      "aggressive",
+      "flash",
+      "crowd-control",
+      "vertical"
+    ],
+    "utility": [
+      "flash",
+      "pull",
+      "stun",
+      "dash"
+    ]
   }
 ]

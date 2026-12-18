@@ -248,5 +248,20 @@
     ],
     "notes": "Edge pressure is unique — agents with mobility or ledge denial are powerful. Operator and long-range dominate.",
     "active_2026": false
+  },
+  {
+    "name": "Corrode",
+    "icon": "",
+    "description": "Two-site map. Reworked in Patch 13.08: shorter defender paths to the back of both sites for faster retakes.",
+    "attack_sided": false,
+    "defense_sided": false,
+    "balanced": true,
+    "key_features": [
+      "two-site",
+      "reworked-13.08"
+    ],
+    "preferred_roles": [],
+    "notes": "",
+    "active_2026": true
   }
 ]
