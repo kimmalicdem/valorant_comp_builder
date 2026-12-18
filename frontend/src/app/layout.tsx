@@ -1,31 +1,40 @@
-import type { Metadata } from "next";
-import { Geist, Rajdhani } from "next/font/google";
-import Link from "next/link";
-import { AuthStatus } from "@/components/auth-status";
+import type { Metadata, Viewport } from "next";
+import { Barlow, Barlow_Condensed, JetBrains_Mono } from "next/font/google";
+import { SiteHeader } from "@/components/site-header";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const barlow = Barlow({
+  variable: "--font-barlow",
   subsets: ["latin"],
+  weight: ["400", "500", "600"],
 });
 
-const rajdhani = Rajdhani({
-  variable: "--font-rajdhani",
+const barlowCondensed = Barlow_Condensed({
+  variable: "--font-barlow-condensed",
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: ["600", "700"],
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  variable: "--font-jetbrains-mono",
+  subsets: ["latin"],
+  weight: ["400", "500"],
 });
 
 export const metadata: Metadata = {
-  title: "Gyd's VLR Comp Builder",
+  title: {
+    default: "Gyd's VLR Comp Builder",
+    template: "%s · Gyd's VLR Comp Builder",
+  },
   description:
-    "Build winning Valorant team compositions with live meta insights — agent scoring, map tier lists, and pick suggestions.",
+    "Draft a Valorant five-stack for any map and see how it scores on role balance, map fit, synergy and utility, with ranked meta tiers and pro team comps.",
 };
 
-const NAV_LINKS = [
-  { href: "/builder", label: "Builder" },
-  { href: "/meta", label: "Meta" },
-  { href: "/saved", label: "Saved" },
-];
+export const viewport: Viewport = {
+  themeColor: "#0a0b0d",
+};
+
+const REPO_URL = "https://github.com/kimmalicdem/valorant_comp_builder";
 
 export default function RootLayout({
   children,
@@ -35,52 +44,35 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${rajdhani.variable} h-full antialiased`}
+      className={`${barlow.variable} ${barlowCondensed.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
-        <header className="sticky top-0 z-50 border-b border-navy-700 bg-navy-900/90 backdrop-blur">
-          <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-3">
-            <Link
-              href="/"
-              aria-label="Gyd's VLR Comp Builder — home"
-              className="flex items-center gap-3"
-            >
-              <span className="relative block h-9 w-40 overflow-hidden">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="/gydrenzin-logo.png"
-                  alt="GYDRENZIN"
-                  className="absolute top-1/2 left-0 w-full -translate-y-1/2 mix-blend-screen"
-                />
-              </span>
-              <span className="font-display text-sm font-bold tracking-[0.2em] text-vorange">
-                VLR COMP BUILDER
-              </span>
-            </Link>
-            <div className="flex items-center gap-6">
-              {NAV_LINKS.map((link) => (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className="font-display text-sm font-semibold tracking-widest text-slate-300 uppercase transition-colors hover:text-vred"
-                >
-                  {link.label}
-                </Link>
-              ))}
-              <AuthStatus />
-            </div>
-          </nav>
-        </header>
-        <div className="flex-1">{children}</div>
-        <footer className="border-t border-navy-700 bg-navy-950 px-6 py-6 text-center text-xs text-slate-500">
-          Gyd&apos;s VLR Comp Builder — community project. Game data from{" "}
-          <a
-            href="https://valorant-api.com"
-            className="text-slate-400 underline hover:text-vred"
-          >
-            valorant-api.com
-          </a>
-          . Not affiliated with Riot Games.
+        <a
+          href="#main"
+          className="sr-only z-50 bg-accent px-3 py-2 text-white focus:not-sr-only focus:fixed focus:top-2 focus:left-2"
+        >
+          Skip to content
+        </a>
+        <SiteHeader />
+        <main id="main" className="flex-1">
+          {children}
+        </main>
+        <footer className="border-t border-line">
+          <div className="mx-auto flex max-w-[1440px] flex-col gap-2 px-4 py-6 text-[13px] leading-relaxed text-fg-3 sm:px-6 lg:flex-row lg:justify-between">
+            <p>
+              Gyd&apos;s VLR Comp Builder. Fan-made, not affiliated with Riot Games.{" "}
+              <a href={REPO_URL} className="underline decoration-line-strong underline-offset-2 hover:text-fg">
+                Source on GitHub
+              </a>
+            </p>
+            <p>
+              Agent and map art from{" "}
+              <a href="https://valorant-api.com" className="underline decoration-line-strong underline-offset-2 hover:text-fg">
+                valorant-api.com
+              </a>
+              . Ranked stats from MetaBot.GG. Pro records from vlr.gg. Icons: Solar by 480 Design (CC BY 4.0).
+            </p>
+          </div>
         </footer>
       </body>
     </html>
