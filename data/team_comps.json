@@ -1,9 +1,9 @@
 {
   "generated": "2026-12-18",
-  "event_window": "Red Bull Home Ground 2026 (Dec 10–Dec 13), Radiant International Invitational 2026 (Dec 6–Dec 12), Project Blender 2026 (Oct 21–Oct 24), VCT 2026: China Threshold (Oct 21–Nov 1) + 7 earlier",
+  "event_window": "Red Bull Home Ground 2026 (Dec 10–Dec 13), Radiant International Invitational 2026 (Dec 6–Dec 12), Project Blender 2026 (Oct 21–Dec 18), VCT 2026: China Threshold (Oct 21–Nov 1) + 7 earlier",
   "window_days": 120,
-  "patch": "13.02–13.10",
-  "note": "Best-winrate five-agent comps per map from 444 maps played by VCT teams in the last 120 days (vlr.gg), across VCT and major offseason events. W–L merges identical agent sets run by the same team at the same event. VOD links jump to the start of that map. Refreshed automatically.",
+  "patch": "13.02–13.11",
+  "note": "Best-winrate five-agent comps per map from 446 maps played by VCT teams in the last 120 days (vlr.gg), across VCT and major offseason events. W–L merges identical agent sets run by the same team at the same event. VOD links jump to the start of that map. Refreshed automatically.",
   "comps": {
     "Abyss": [
       {
@@ -295,35 +295,22 @@
         "source_url": "https://www.vlr.gg/797971/team-vitality-vs-jd-gaming-radiant-international-invitational-2026-main-event-r3"
       },
       {
-        "team": "Sentinels",
-        "region": "Americas",
+        "team": "FUT Esports",
+        "region": "EMEA",
         "agents": [
-          "Fade",
-          "Harbor",
-          "Neon",
-          "Phoenix",
+          "Brimstone",
+          "Hush",
+          "Jett",
+          "Skye",
           "Viper"
         ],
-        "wins": 2,
-        "losses": 1,
-        "winrate": 67,
-        "event": "Red Bull Home Ground 2026",
-        "note": "2–1 at Red Bull Home Ground 2026: W 13–10 vs G2 Esports (Semifinals); W 13–11 vs 100 Thieves (Day 2); L 12–14 vs ZETA DIVISION (Day 1).",
-        "vods": [
-          {
-            "label": "Sentinels vs G2 Esports · Semifinals · Map 1 Bind (YouTube)",
-            "url": "https://youtu.be/BoxO-giXsSg?t=21708"
-          },
-          {
-            "label": "100 Thieves vs Sentinels · Day 2 · Map 2 Bind (YouTube)",
-            "url": "https://youtu.be/DO4lM5szHYk?t=12043"
-          },
-          {
-            "label": "ZETA DIVISION vs Sentinels · Day 1 · Map 1 Bind (YouTube)",
-            "url": "https://youtu.be/8w2yHCYPK6E?t=16796"
-          }
-        ],
-        "source_url": "https://www.vlr.gg/799378/sentinels-vs-g2-esports-red-bull-home-ground-2026-sf"
+        "wins": 1,
+        "losses": 0,
+        "winrate": 100,
+        "event": "Project Blender 2026",
+        "note": "1–0 at Project Blender 2026: W 13–8 vs Aurora Gaming (Quarterfinals).",
+        "vods": [],
+        "source_url": "https://www.vlr.gg/800255/fut-esports-vs-aurora-gaming-project-blender-2026-qf"
       }
     ],
     "Breeze": [

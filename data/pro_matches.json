@@ -20740,6 +20740,77 @@
    "tier": "offseason",
    "url": "https://www.vlr.gg/799379/fnatic-vs-g2-esports-red-bull-home-ground-2026-gf",
    "utc": "2026-12-13 20:00:00"
+  },
+  "800255": {
+   "event": "Project Blender 2026",
+   "event_id": "3122",
+   "maps": [
+    {
+     "agents": [
+      [
+       "Hush",
+       "Jett",
+       "Brimstone",
+       "Skye",
+       "Viper"
+      ],
+      [
+       "Raze",
+       "Yoru",
+       "Fade",
+       "Brimstone",
+       "Viper"
+      ]
+     ],
+     "map": "Bind",
+     "n": 1,
+     "scores": [
+      13,
+      8
+     ],
+     "teams": [
+      "FUT Esports",
+      "Aurora Gaming"
+     ],
+     "youtube": null,
+     "youtube_series": null
+    },
+    {
+     "agents": [
+      [
+       "Neon",
+       "Raze",
+       "Fade",
+       "Omen",
+       "Cypher"
+      ],
+      [
+       "Skye",
+       "Neon",
+       "Jett",
+       "Omen",
+       "Cypher"
+      ]
+     ],
+     "map": "Lotus",
+     "n": 2,
+     "scores": [
+      13,
+      6
+     ],
+     "teams": [
+      "FUT Esports",
+      "Aurora Gaming"
+     ],
+     "youtube": null,
+     "youtube_series": null
+    }
+   ],
+   "patch": "13.11",
+   "stage": "Quarterfinals",
+   "tier": "offseason",
+   "url": "https://www.vlr.gg/800255/fut-esports-vs-aurora-gaming-project-blender-2026-qf",
+   "utc": "2026-12-18 05:00:00"
   }
  },
  "teams": {
