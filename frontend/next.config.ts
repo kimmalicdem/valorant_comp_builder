@@ -1,20 +1,21 @@
 import type { NextConfig } from "next";
 
-const API_URL = process.env.API_URL ?? "http://localhost:8000";
+/**
+ * Fully static build for GitHub Pages: `next build` writes plain HTML/CSS/JS
+ * to out/. No server, no API: data comes from src/data/snapshot.json and the
+ * comp engine runs in the browser.
+ *
+ * NEXT_PUBLIC_BASE_PATH is the sub-path the site is served from. The Pages
+ * workflow sets it to "/<repo-name>"; leave it unset for local dev.
+ */
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 const nextConfig: NextConfig = {
-  async rewrites() {
-    return [
-      {
-        // Proxy the backend API, EXCLUDING /api/auth/* (NextAuth's dynamic
-        // route would lose to afterFiles rewrites) and /api/saved* (handled
-        // by session-checked Next route handlers; keeping them off the proxy
-        // also stops browsers reaching FastAPI's saved-comps directly).
-        source: "/api/:path((?!auth|saved).*)",
-        destination: `${API_URL}/api/:path`,
-      },
-    ];
-  },
+  output: "export",
+  basePath,
+  // /builder -> /builder/index.html, which GitHub Pages serves without redirects
+  trailingSlash: true,
+  images: { unoptimized: true },
 };
 
 export default nextConfig;
