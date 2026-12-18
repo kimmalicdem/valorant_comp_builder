@@ -32,7 +32,8 @@ export default function Home() {
   const activeMaps = MAPS.filter((m) => m.in_active_pool).map((m) => m.name);
   const proCount = Object.values(TEAM_COMPS.comps).reduce((n, list) => n + list.length, 0);
   const proMaps = Object.values(TEAM_COMPS.comps).filter((list) => list.length > 0).length;
-  const unprofiled = AGENTS.filter((a) => !a.curated).map((a) => a.name);
+  const provisional = AGENTS.filter((a) => a.auto || !a.curated).map((a) => a.name);
+  const game = SNAPSHOT.game;
 
   return (
     <div className="mx-auto max-w-[1440px] px-4 sm:px-6">
@@ -173,16 +174,29 @@ export default function Home() {
                   </>
                 ),
               },
+              {
+                term: "Game",
+                detail: (
+                  <>
+                    {game.act ?? "Current act"}
+                    {game.patch && (
+                      <>
+                        , patch <span className="num text-[13px]">{game.patch}</span>
+                      </>
+                    )}
+                  </>
+                ),
+              },
               { term: "Map pool", detail: activeMaps.join(", ") },
               {
                 term: "Roster",
                 detail: (
                   <>
                     {AGENTS.length} agents
-                    {unprofiled.length > 0 && (
+                    {provisional.length > 0 && (
                       <>
-                        . {unprofiled.join(", ")} {unprofiled.length === 1 ? "has" : "have"} no synergy profile yet
-                        and {unprofiled.length === 1 ? "is" : "are"} scored on role defaults
+                        . {provisional.join(", ")} {provisional.length === 1 ? "is" : "are"} new and scored on a
+                        profile generated from the ability kit
                       </>
                     )}
                   </>
@@ -192,8 +206,9 @@ export default function Home() {
                 term: "Snapshot",
                 detail: (
                   <>
-                    Built <span className="num text-[13px]">{SNAPSHOT.generated}</span>. Everything runs in your
-                    browser; saved comps stay on this device.
+                    Built <span className="num text-[13px]">{SNAPSHOT.generated}</span>. Stats, pro lineups, the
+                    map pool and new agents refresh automatically every day. Everything runs in your browser; saved
+                    comps stay on this device.
                   </>
                 ),
               },

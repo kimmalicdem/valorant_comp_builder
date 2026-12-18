@@ -1,8 +1,17 @@
-# Builds the static site (frontend/) and publishes it to GitHub Pages.
+# Builds the static site (frontend/) and publishes it to GitHub Pages, and
+# keeps its data current without anyone touching it.
+#
+#   push to main      -> rebuild and deploy (no data refresh)
+#   daily schedule    -> refresh data (tools/refresh_all.py), commit what changed
+#                        to data/, then rebuild and deploy if anything changed
+#   Run workflow      -> refresh, commit, rebuild and deploy
+#
+# The refresh picks up new tournaments and matches, ranked stats, map-pool
+# rotations, new agents and maps, and patch numbers. A source that is down
+# or changed layout keeps its previous data and leaves a warning on the run.
 #
 # One-time setup: repo Settings → Pages → Build and deployment → Source:
-# "GitHub Actions". After that every push to main that touches the site or
-# its data redeploys it, and "Run workflow" on the Actions tab redeploys on demand.
+# "GitHub Actions".
 name: Deploy site to GitHub Pages
 
 on:
@@ -14,16 +23,18 @@ on:
       - "app/services/**"
       - "backend/catalog.py"
       - "backend/valorant_api.py"
-      - "tools/export_static_data.py"
+      - "tools/**"
       - ".github/workflows/pages.yml"
+  schedule:
+    - cron: "23 7 * * *" # daily, 07:23 UTC
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write # the refresh commits updated data/ back to main
   pages: write
   id-token: write
 
-# One deployment at a time; never cancel one that is already publishing
+# One run at a time; never cancel one that is already publishing
 concurrency:
   group: pages
   cancel-in-progress: false
@@ -31,6 +42,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
+    outputs:
+      deploy: ${{ steps.decide.outputs.deploy }}
     steps:
       - uses: actions/checkout@v7
 
@@ -38,16 +52,53 @@ jobs:
         with:
           python-version-file: .python-version
 
-      # Rebuild the data snapshot from data/*.json + valorant-api.com art, so
-      # edits to data/ go live without re-running the export by hand. If that
-      # fails, deploy the snapshot committed in frontend/src/data/ instead.
+      - name: Install data tools
+        run: pip install --quiet requests beautifulsoup4
+
+      - name: Refresh data
+        if: github.event_name != 'push'
+        run: python tools/refresh_all.py
+
+      # Rebuild the snapshot from data/ + valorant-api.com art. If that fails,
+      # the committed frontend/src/data/snapshot.json is deployed instead.
       - name: Export data snapshot
         run: |
-          pip install --quiet requests
           python tools/export_static_data.py \
-            || echo "::warning title=Data snapshot::Export failed; deploying the committed frontend/src/data/snapshot.json"
+            || { git checkout -- frontend/src/data/snapshot.json; echo "::warning title=Data snapshot::Export failed; using the committed snapshot"; }
+
+      - name: Commit refreshed data
+        id: commit
+        if: github.event_name != 'push'
+        run: |
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No data changes."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git add frontend/src/data/snapshot.json
+          git diff --cached --stat
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898283+github-actions[bot]@users.noreply.github.com" \
+              commit --quiet -m "data: automatic refresh $(date -u +%F)"
+          if git pull --rebase --quiet origin main && git push --quiet origin HEAD:main; then
+            echo "Committed and pushed."
+          else
+            echo "::warning title=Data refresh::Could not push the refreshed data; this deploy still uses it"
+          fi
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Decide whether to deploy
+        id: decide
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ steps.commit.outputs.changed }}" != "true" ]; then
+            echo "deploy=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          fi
 
       - uses: actions/setup-node@v7
+        if: steps.decide.outputs.deploy == 'true'
         with:
           node-version: 24
           cache: npm
@@ -55,9 +106,11 @@ jobs:
 
       - name: Configure Pages
         id: pages
+        if: steps.decide.outputs.deploy == 'true'
         uses: actions/configure-pages@v6
 
       - name: Build static site
+        if: steps.decide.outputs.deploy == 'true'
         working-directory: frontend
         env:
           # "/<repo-name>" for a project site, "" with a custom domain
@@ -69,11 +122,13 @@ jobs:
           npm run build
 
       - uses: actions/upload-pages-artifact@v5
+        if: steps.decide.outputs.deploy == 'true'
         with:
           path: frontend/out
 
   deploy:
     needs: build
+    if: needs.build.outputs.deploy == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

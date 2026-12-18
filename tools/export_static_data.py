@@ -9,6 +9,8 @@ to serve is baked into one JSON file at build time:
   - meta:   per-map S/A/B/C/NR tiers, precomputed with app/services/meta_service
             (the exact logic behind the old GET /api/meta/{map})
   - presets, team_comps: data/presets.json and data/team_comps.json as-is
+  - codes:  data/comp_codes.json (share-code letters)
+  - game:   live patch and act from valorant-api.com
 
 Scoring and suggestions run in the browser (frontend/src/lib/engine.ts, a
 port of app/services/scoring.py and suggestion_service.py).
@@ -34,7 +36,7 @@ OUT_PATH = os.path.join(ROOT, "frontend", "src", "data", "snapshot.json")
 
 AGENT_FIELDS = (
     "name", "role", "display_icon", "strengths", "weaknesses",
-    "good_maps", "synergy_tags", "utility", "curated",
+    "good_maps", "synergy_tags", "utility", "curated", "auto",
 )
 MAP_FIELDS = (
     "name", "description", "attack_sided", "defense_sided", "balanced",
@@ -108,6 +110,8 @@ def main() -> int:
     maps = [{k: m.get(k) for k in MAP_FIELDS} for m in catalog.get_maps()]
 
     vct = meta_service.load_meta_data()
+    version = valorant_api.get_version() or {}
+    act = valorant_api.get_current_act() or {}
     meta_maps = {name: _map_meta(name, roster) for name in meta_service.get_all_maps()}
 
     snapshot = {
@@ -126,6 +130,12 @@ def main() -> int:
         },
         "presets": _read("presets.json"),
         "team_comps": _read("team_comps.json"),
+        "codes": {k: v for k, v in _read("comp_codes.json").items() if not k.startswith("_")},
+        "game": {
+            "patch": version.get("patch") or vct.get("patch"),
+            "act": act.get("name") or vct.get("act"),
+            "build_date": version.get("build_date"),
+        },
     }
 
     os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)

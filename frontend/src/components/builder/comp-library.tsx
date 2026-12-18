@@ -42,31 +42,30 @@ function LoadButton({ loaded, onClick }: { loaded: boolean; onClick: () => void 
 export function ProComps({
   comps,
   mapName,
-  eventWindow,
-  patch,
+  windowDays,
   selected,
   onLoad,
 }: {
   comps: TeamComp[];
   mapName: string;
-  eventWindow: string | null;
-  patch: string | null;
+  windowDays: number;
   selected: string[];
   onLoad: (agents: string[]) => void;
 }) {
   const [expanded, setExpanded] = useState<string | null>(null);
   const sorted = [...comps].sort((a, b) => b.winrate - a.winrate || b.wins - a.wins);
+  const events = [...new Set(sorted.map((c) => c.event))];
 
   return (
     <div>
       <p className="text-[14px] leading-relaxed text-fg-2">
-        Five-agent comps run on {mapName} at {eventWindow ?? "recent pro events"}
-        {patch && <> (patch <span className="num text-[13px]">{patch}</span>)</>}. Records are per team, from vlr.gg.
+        Best five-agent comps run on {mapName} by VCT teams in the last {windowDays} days
+        {events.length > 0 && <>, from {events.join(", ")}</>}. Records are per team and event, from vlr.gg.
       </p>
 
       {sorted.length === 0 ? (
         <p className="mt-4 border border-dashed border-line px-4 py-10 text-center text-[14px] text-fg-3">
-          No pro comps were recorded on {mapName} in this event window.
+          No VCT team has played {mapName} in the last {windowDays} days.
         </p>
       ) : (
         <ul className="mt-4 border-t border-line">

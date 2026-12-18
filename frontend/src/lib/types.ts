@@ -13,6 +13,8 @@ export type Agent = {
   utility: string[];
   /** false = in the live roster but not yet in data/agents.json (no synergy data). */
   curated: boolean;
+  /** Profile generated from the ability kit by tools/sync_game_data.py, not yet reviewed */
+  auto?: boolean;
 };
 
 export type MapInfo = {
@@ -93,9 +95,22 @@ export type TeamComp = {
 export type TeamCompsData = {
   generated: string | null;
   event_window: string | null;
+  /** Comps come from maps played in this many days */
+  window_days?: number;
   patch: string | null;
   note?: string;
   comps: Record<string, TeamComp[]>;
+};
+
+export type CompCodes = {
+  agents: Record<string, string>;
+  maps: Record<string, string>;
+};
+
+export type GameInfo = {
+  patch: string | null;
+  act: string | null;
+  build_date: string | null;
 };
 
 export type Snapshot = {
@@ -106,6 +121,8 @@ export type Snapshot = {
   meta: MetaInfo;
   presets: PresetsData;
   team_comps: TeamCompsData;
+  codes: CompCodes;
+  game: GameInfo;
 };
 
 /* ── Engine results ─────────────────────────────────────────────────────── */

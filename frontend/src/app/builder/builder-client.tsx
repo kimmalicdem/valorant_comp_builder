@@ -242,8 +242,7 @@ export function BuilderClient() {
                 <ProComps
                   comps={proComps}
                   mapName={mapName}
-                  eventWindow={TEAM_COMPS.event_window}
-                  patch={TEAM_COMPS.patch}
+                  windowDays={TEAM_COMPS.window_days ?? 120}
                   selected={selected}
                   onLoad={(names) => setSelected(resolveAgents(names))}
                 />

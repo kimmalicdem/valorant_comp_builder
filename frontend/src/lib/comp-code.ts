@@ -1,57 +1,13 @@
 /**
- * Comp share codes — TypeScript port of app/services/comp_encoder.py.
- * Format: VAL-2-<MAP>-<A1>-<A2>-<A3>-<A4>-<A5>, same letter codes as the
- * Streamlit app for backward compatibility, extended with the 2025-26 roster.
+ * Comp share codes. Format: VAL-2-<MAP>-<A1>-<A2>-<A3>-<A4>-<A5>.
+ * Codes made by earlier versions of the builder still decode.
  */
+import { SNAPSHOT } from "./data";
 
-const AGENT_CODES: Record<string, string> = {
-  Astra: "AT",
-  Breach: "BR",
-  Brimstone: "BM",
-  Chamber: "CH",
-  Clove: "CL",
-  Cypher: "CY",
-  Deadlock: "DL",
-  Fade: "FD",
-  Gekko: "GK",
-  Harbor: "HB",
-  Hush: "HS",
-  Iso: "IS",
-  Jett: "JT",
-  "KAY/O": "KO",
-  Killjoy: "KJ",
-  Miks: "MK",
-  Neon: "NE",
-  Omen: "OM",
-  Phoenix: "PX",
-  Raze: "RZ",
-  Reyna: "RN",
-  Sage: "SG",
-  Skye: "SK",
-  Sova: "SV",
-  Tejo: "TJ",
-  Veto: "VT",
-  Viper: "VP",
-  Vyse: "VY",
-  Waylay: "WL",
-  Yoru: "YR",
-};
-
-const MAP_CODES: Record<string, string> = {
-  Abyss: "AB",
-  Ascent: "AC",
-  Bind: "BD",
-  Breeze: "BZ",
-  Corrode: "CR",
-  Fracture: "FR",
-  Haven: "HV",
-  Icebox: "IB",
-  Lotus: "LT",
-  Pearl: "PL",
-  Split: "SP",
-  Summit: "SM",
-  Sunset: "SN",
-};
+// Letter codes live in data/comp_codes.json (via the snapshot), where
+// tools/sync_game_data.py gives new agents and maps a permanent code.
+const AGENT_CODES: Record<string, string> = SNAPSHOT.codes.agents;
+const MAP_CODES: Record<string, string> = SNAPSHOT.codes.maps;
 
 const CODE_TO_AGENT = Object.fromEntries(
   Object.entries(AGENT_CODES).map(([name, code]) => [code, name])

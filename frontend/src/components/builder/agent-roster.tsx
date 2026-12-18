@@ -223,9 +223,9 @@ function AgentTile({
       title={
         disabled
           ? "Lineup is full: remove an agent first"
-          : agent.curated
-            ? `${agent.name} · ${agent.role}`
-            : `${agent.name} · ${agent.role} · new agent, no synergy profile yet`
+          : agent.auto || !agent.curated
+            ? `${agent.name} · ${agent.role} · new agent, profile generated from the ability kit`
+            : `${agent.name} · ${agent.role}`
       }
       className={cn(
         "group frame cut-sm relative flex w-full flex-col items-center px-1.5 pt-2.5 pb-2 transition-colors",
@@ -240,7 +240,7 @@ function AgentTile({
           {slot + 1}
         </span>
       )}
-      {!agent.curated && (
+      {(agent.auto || !agent.curated) && (
         <span className="absolute top-1.5 left-1.5 font-display text-[10px] font-bold tracking-[0.04em] text-fg-3 uppercase">
           New
         </span>
