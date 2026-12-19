@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-18",
-  "event_window": "Red Bull Home Ground 2026 (Dec 10–Dec 13), Radiant International Invitational 2026 (Dec 6–Dec 12), Project Blender 2026 (Oct 21–Dec 18), VCT 2026: China Threshold (Oct 21–Nov 1) + 7 earlier",
+  "generated": "2026-12-19",
+  "event_window": "SEN City Classic 2026 (Dec 18–Dec 19), Red Bull Home Ground 2026 (Dec 10–Dec 13), Radiant International Invitational 2026 (Dec 6–Dec 12), Project Blender 2026 (Oct 21–Dec 18) + 8 earlier",
   "window_days": 120,
   "patch": "13.02–13.11",
-  "note": "Best-winrate five-agent comps per map from 446 maps played by VCT teams in the last 120 days (vlr.gg), across VCT and major offseason events. W–L merges identical agent sets run by the same team at the same event. VOD links jump to the start of that map. Refreshed automatically.",
+  "note": "Best-winrate five-agent comps per map from 437 maps played by VCT teams in the last 120 days (vlr.gg), across VCT and major offseason events. W–L merges identical agent sets run by the same team at the same event. VOD links jump to the start of that map. Refreshed automatically.",
   "comps": {
     "Abyss": [
       {
@@ -185,31 +185,27 @@
         "source_url": "https://www.vlr.gg/777950/titan-esports-club-vs-dragon-ranger-gaming-vct-2026-china-threshold-week-1-sf"
       },
       {
-        "team": "KRÜ Esports",
-        "region": "Americas",
+        "team": "Paper Rex",
+        "region": "Pacific",
         "agents": [
           "Chamber",
-          "Kayo",
-          "Neon",
           "Omen",
-          "Sova"
+          "Sage",
+          "Sova",
+          "Yoru"
         ],
-        "wins": 2,
+        "wins": 1,
         "losses": 0,
         "winrate": 100,
-        "event": "VCT 2026: Americas Stage 2",
-        "note": "2–0 at VCT 2026: Americas Stage 2: W 13–7 vs Sentinels (Lower Round 2); W 13–11 vs Fluxo W7M (Lower Round 1).",
+        "event": "VCT 2026: Pacific Stage 2",
+        "note": "1–0 at VCT 2026: Pacific Stage 2: W 13–5 vs ONSIDE GAMING (Lower Round 1).",
         "vods": [
           {
-            "label": "Sentinels vs KRÜ Esports · Lower Round 2 · Map 1 Ascent (YouTube)",
-            "url": "https://youtu.be/GZ1IZEPHgzs?t=380"
-          },
-          {
-            "label": "KRÜ Esports vs Fluxo W7M · Lower Round 1 · Map 2 Ascent (YouTube)",
-            "url": "https://youtu.be/zs1MJgQjtrU?t=3057"
+            "label": "Paper Rex vs ONSIDE GAMING · Lower Round 1 · Map 2 Ascent (YouTube)",
+            "url": "https://youtu.be/zUb4epIvN9s?t=7333"
           }
         ],
-        "source_url": "https://www.vlr.gg/729757/sentinels-vs-kr-esports-vct-2026-americas-stage-2-lr2"
+        "source_url": "https://www.vlr.gg/742482/paper-rex-vs-onside-gaming-vct-2026-pacific-stage-2-lr1"
       }
     ],
     "Bind": [
@@ -315,29 +311,6 @@
     ],
     "Breeze": [
       {
-        "team": "Nova Esports",
-        "region": "China",
-        "agents": [
-          "Harbor",
-          "Neon",
-          "Phoenix",
-          "Sova",
-          "Viper"
-        ],
-        "wins": 1,
-        "losses": 0,
-        "winrate": 100,
-        "event": "VCT 2026: China Stage 2",
-        "note": "1–0 at VCT 2026: China Stage 2: W 13–3 vs Xi Lai Gaming (Lower Round 2).",
-        "vods": [
-          {
-            "label": "Xi Lai Gaming vs Nova Esports · Lower Round 2 · Map 3 Breeze (YouTube)",
-            "url": "https://youtu.be/eT8ILJ3npJU?t=19980"
-          }
-        ],
-        "source_url": "https://www.vlr.gg/724648/xi-lai-gaming-vs-nova-esports-vct-2026-china-stage-2-lr2"
-      },
-      {
         "team": "FURIA",
         "region": "Americas",
         "agents": [
@@ -361,29 +334,6 @@
         "source_url": "https://www.vlr.gg/729751/furia-vs-evil-geniuses-vct-2026-americas-stage-2-ubsf"
       },
       {
-        "team": "DetonatioN FocusMe",
-        "region": "Pacific",
-        "agents": [
-          "Cypher",
-          "Harbor",
-          "Neon",
-          "Phoenix",
-          "Sova"
-        ],
-        "wins": 1,
-        "losses": 0,
-        "winrate": 100,
-        "event": "VCT 2026: Pacific Stage 2",
-        "note": "1–0 at VCT 2026: Pacific Stage 2: W 13–7 vs QT DIG∞ (Lower Round 1).",
-        "vods": [
-          {
-            "label": "DetonatioN FocusMe vs QT DIG∞ · Lower Round 1 · full series (YouTube)",
-            "url": "https://youtu.be/w694WoU7pMA"
-          }
-        ],
-        "source_url": "https://www.vlr.gg/730547/detonation-focusme-vs-qt-dig-vct-2026-pacific-stage-2-lr1"
-      },
-      {
         "team": "G2 Esports",
         "region": "Americas",
         "agents": [
@@ -405,6 +355,52 @@
           }
         ],
         "source_url": "https://www.vlr.gg/729756/bestia-vs-g2-esports-vct-2026-americas-stage-2-lr2"
+      },
+      {
+        "team": "TYLOO",
+        "region": "China",
+        "agents": [
+          "Harbor",
+          "Jett",
+          "Kayo",
+          "Sova",
+          "Viper"
+        ],
+        "wins": 1,
+        "losses": 0,
+        "winrate": 100,
+        "event": "VCT 2026: China Stage 2",
+        "note": "1–0 at VCT 2026: China Stage 2: W 13–10 vs JD Gaming (Grand Final).",
+        "vods": [
+          {
+            "label": "JD Gaming vs TYLOO · Grand Final · Map 3 Breeze (YouTube)",
+            "url": "https://youtu.be/WavNz2ct_SQ?t=12846"
+          }
+        ],
+        "source_url": "https://www.vlr.gg/724645/jd-gaming-vs-tyloo-vct-2026-china-stage-2-gf"
+      },
+      {
+        "team": "ONSIDE GAMING",
+        "region": "Pacific",
+        "agents": [
+          "Harbor",
+          "Kayo",
+          "Neon",
+          "Sova",
+          "Viper"
+        ],
+        "wins": 1,
+        "losses": 0,
+        "winrate": 100,
+        "event": "VCT 2026: Pacific Stage 2",
+        "note": "1–0 at VCT 2026: Pacific Stage 2: W 14–12 vs Sharper Esports (Lower Round 3).",
+        "vods": [
+          {
+            "label": "Sharper Esports vs ONSIDE GAMING · Lower Round 3 · Map 3 Breeze (YouTube)",
+            "url": "https://youtu.be/WbiXUb_WO1U?t=9541"
+          }
+        ],
+        "source_url": "https://www.vlr.gg/730551/sharper-esports-vs-onside-gaming-vct-2026-pacific-stage-2-lr3"
       }
     ],
     "Corrode": [
@@ -769,37 +765,6 @@
         "source_url": "https://www.vlr.gg/748633/keepbest-gaming-vs-funplus-phoenix-china-evolution-series-2026-act-3-gf"
       },
       {
-        "team": "TYLOO",
-        "region": "China",
-        "agents": [
-          "Jett",
-          "Omen",
-          "Raze",
-          "Skye",
-          "Viper"
-        ],
-        "wins": 3,
-        "losses": 0,
-        "winrate": 100,
-        "event": "VCT 2026: China Stage 2",
-        "note": "3–0 at VCT 2026: China Stage 2: W 13–7 vs JD Gaming (Grand Final); W 17–15 vs Bilibili Gaming (Lower Final); W 14–12 vs All Gamers (Lower Round 2).",
-        "vods": [
-          {
-            "label": "JD Gaming vs TYLOO · Grand Final · Map 2 Split (YouTube)",
-            "url": "https://youtu.be/WavNz2ct_SQ?t=9402"
-          },
-          {
-            "label": "Bilibili Gaming vs TYLOO · Lower Final · Map 3 Split (YouTube)",
-            "url": "https://youtu.be/l5vfspd_7DQ?t=19107"
-          },
-          {
-            "label": "TYLOO vs All Gamers · Lower Round 2 · full series (YouTube)",
-            "url": "https://youtu.be/eT8ILJ3npJU"
-          }
-        ],
-        "source_url": "https://www.vlr.gg/724645/jd-gaming-vs-tyloo-vct-2026-china-stage-2-gf"
-      },
-      {
         "team": "Team Liquid",
         "region": "EMEA",
         "agents": [
@@ -852,6 +817,33 @@
           }
         ],
         "source_url": "https://www.vlr.gg/777966/unsettled-resentment-vs-nova-esports-vct-2026-china-threshold-week-2-gf"
+      },
+      {
+        "team": "Nongshim RedForce",
+        "region": "Pacific",
+        "agents": [
+          "Fade",
+          "Neon",
+          "Omen",
+          "Viper",
+          "Yoru"
+        ],
+        "wins": 2,
+        "losses": 0,
+        "winrate": 100,
+        "event": "VCT 2026: Pacific Stage 2",
+        "note": "2–0 at VCT 2026: Pacific Stage 2: W 13–2 vs Global Esports (Grand Final); W 13–10 vs Paper Rex (Upper Round 1).",
+        "vods": [
+          {
+            "label": "Nongshim RedForce vs Global Esports · Grand Final · Map 2 Split (YouTube)",
+            "url": "https://youtu.be/pef7IBjqN1U?t=8129"
+          },
+          {
+            "label": "Paper Rex vs Nongshim RedForce · Upper Round 1 · Map 2 Split (YouTube)",
+            "url": "https://youtu.be/xiGdE6rVkKE?t=7420"
+          }
+        ],
+        "source_url": "https://www.vlr.gg/742481/nongshim-redforce-vs-global-esports-vct-2026-pacific-stage-2-gf"
       }
     ],
     "Summit": [

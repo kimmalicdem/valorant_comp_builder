@@ -545,6 +545,17 @@
     "EDward Gaming"
    ],
    "tier": "offseason"
+  },
+  "3258": {
+   "name": "Gwangju Esports Series Asia 2026",
+   "status": "ongoing",
+   "teams": [
+    "Nongshim RedForce",
+    "Gen.G",
+    "Rex Regum Qeon",
+    "QT DIG∞"
+   ],
+   "tier": "offseason"
   }
  },
  "matches": {
@@ -20741,6 +20752,219 @@
    "url": "https://www.vlr.gg/799379/fnatic-vs-g2-esports-red-bull-home-ground-2026-gf",
    "utc": "2026-12-13 20:00:00"
   },
+  "800252": {
+   "event": "Project Blender 2026",
+   "event_id": "3122",
+   "maps": [
+    {
+     "agents": [
+      [
+       "Fade",
+       "Brimstone",
+       "Hush",
+       "Yoru",
+       "Viper"
+      ],
+      [
+       "Yoru",
+       "Skye",
+       "Viper",
+       "Raze",
+       "Brimstone"
+      ]
+     ],
+     "map": "Bind",
+     "n": 1,
+     "scores": [
+      12,
+      14
+     ],
+     "teams": [
+      "CGN Esports",
+      "Team Liquid"
+     ],
+     "youtube": "https://youtu.be/-Y1Rs8yrwPk?t=20096",
+     "youtube_series": "https://youtu.be/-Y1Rs8yrwPk"
+    },
+    {
+     "agents": [
+      [
+       "Jett",
+       "Cypher",
+       "Neon",
+       "Omen",
+       "Skye"
+      ],
+      [
+       "Fade",
+       "Neon",
+       "Cypher",
+       "Omen",
+       "Waylay"
+      ]
+     ],
+     "map": "Lotus",
+     "n": 2,
+     "scores": [
+      11,
+      13
+     ],
+     "teams": [
+      "CGN Esports",
+      "Team Liquid"
+     ],
+     "youtube": "https://youtu.be/-Y1Rs8yrwPk?t=24304",
+     "youtube_series": "https://youtu.be/-Y1Rs8yrwPk"
+    }
+   ],
+   "patch": "13.11",
+   "stage": "Quarterfinals",
+   "tier": "offseason",
+   "url": "https://www.vlr.gg/800252/cgn-esports-vs-team-liquid-project-blender-2026-qf",
+   "utc": "2026-12-18 10:00:00"
+  },
+  "800253": {
+   "event": "Project Blender 2026",
+   "event_id": "3122",
+   "maps": [
+    {
+     "agents": [
+      [
+       "Brimstone",
+       "Yoru",
+       "Astra",
+       "Waylay",
+       "Tejo"
+      ],
+      [
+       "Harbor",
+       "Astra",
+       "Hush",
+       "Sova",
+       "Yoru"
+      ]
+     ],
+     "map": "Abyss",
+     "n": 1,
+     "scores": [
+      7,
+      13
+     ],
+     "teams": [
+      "BBL Esports",
+      "Gentle Mates"
+     ],
+     "youtube": "https://youtu.be/-Y1Rs8yrwPk?t=29272",
+     "youtube_series": "https://youtu.be/-Y1Rs8yrwPk"
+    },
+    {
+     "agents": [
+      [
+       "Cypher",
+       "Hush",
+       "Neon",
+       "Fade",
+       "Omen"
+      ],
+      [
+       "Raze",
+       "Omen",
+       "Fade",
+       "Viper",
+       "Vyse"
+      ]
+     ],
+     "map": "Lotus",
+     "n": 2,
+     "scores": [
+      7,
+      13
+     ],
+     "teams": [
+      "BBL Esports",
+      "Gentle Mates"
+     ],
+     "youtube": "https://youtu.be/-Y1Rs8yrwPk?t=32885",
+     "youtube_series": "https://youtu.be/-Y1Rs8yrwPk"
+    }
+   ],
+   "patch": "13.11",
+   "stage": "Quarterfinals",
+   "tier": "offseason",
+   "url": "https://www.vlr.gg/800253/bbl-esports-vs-gentle-mates-project-blender-2026-qf",
+   "utc": "2026-12-18 12:20:00"
+  },
+  "800254": {
+   "event": "Project Blender 2026",
+   "event_id": "3122",
+   "maps": [
+    {
+     "agents": [
+      [
+       "Jett",
+       "Clove",
+       "Phoenix",
+       "Cypher",
+       "Sova"
+      ],
+      [
+       "Jett",
+       "Phoenix",
+       "Chamber",
+       "Astra",
+       "Sova"
+      ]
+     ],
+     "map": "Haven",
+     "n": 1,
+     "scores": [
+      13,
+      10
+     ],
+     "teams": [
+      "Eintracht Frankfurt",
+      "Mandatory"
+     ],
+     "youtube": "https://youtu.be/-Y1Rs8yrwPk?t=11151",
+     "youtube_series": "https://youtu.be/-Y1Rs8yrwPk"
+    },
+    {
+     "agents": [
+      [
+       "Chamber",
+       "Omen",
+       "Sage",
+       "Neon",
+       "Fade"
+      ],
+      [
+       "Omen",
+       "Neon",
+       "KAY/O",
+       "Fade",
+       "Cypher"
+      ]
+     ],
+     "map": "Sunset",
+     "n": 2,
+     "scores": [
+      13,
+      7
+     ],
+     "teams": [
+      "Eintracht Frankfurt",
+      "Mandatory"
+     ],
+     "youtube": "https://youtu.be/-Y1Rs8yrwPk?t=15316",
+     "youtube_series": "https://youtu.be/-Y1Rs8yrwPk"
+    }
+   ],
+   "patch": "13.11",
+   "stage": "Quarterfinals",
+   "tier": "offseason",
+   "url": "https://www.vlr.gg/800254/eintracht-frankfurt-vs-mandatory-project-blender-2026-qf",
+   "utc": "2026-12-18 07:25:00"
+  },
   "800255": {
    "event": "Project Blender 2026",
    "event_id": "3122",
@@ -20811,6 +21035,178 @@
    "tier": "offseason",
    "url": "https://www.vlr.gg/800255/fut-esports-vs-aurora-gaming-project-blender-2026-qf",
    "utc": "2026-12-18 05:00:00"
+  },
+  "803550": {
+   "event": "SEN City Classic 2026",
+   "event_id": "3265",
+   "maps": [
+    {
+     "agents": [
+      [
+       "Neon",
+       "Fade",
+       "Harbor",
+       "Viper",
+       "Phoenix"
+      ],
+      [
+       "Skye",
+       "Waylay",
+       "Chamber",
+       "Brimstone",
+       "Viper"
+      ]
+     ],
+     "map": "Bind",
+     "n": 1,
+     "scores": [
+      10,
+      13
+     ],
+     "teams": [
+      "Sentinels",
+      "LOUD"
+     ],
+     "youtube": "https://youtu.be/DaBopZpIx8E?t=3823",
+     "youtube_series": "https://youtu.be/DaBopZpIx8E"
+    },
+    {
+     "agents": [
+      [
+       "Omen",
+       "Cypher",
+       "Neon",
+       "Phoenix",
+       "Sova"
+      ],
+      [
+       "Sova",
+       "Neon",
+       "Chamber",
+       "Phoenix",
+       "Omen"
+      ]
+     ],
+     "map": "Haven",
+     "n": 2,
+     "scores": [
+      13,
+      5
+     ],
+     "teams": [
+      "Sentinels",
+      "LOUD"
+     ],
+     "youtube": "https://youtu.be/DaBopZpIx8E?t=8584",
+     "youtube_series": "https://youtu.be/DaBopZpIx8E"
+    },
+    {
+     "agents": [
+      [
+       "Sova",
+       "Waylay",
+       "Hush",
+       "Harbor",
+       "Omen"
+      ],
+      [
+       "Harbor",
+       "Sova",
+       "Omen",
+       "Yoru",
+       "Waylay"
+      ]
+     ],
+     "map": "Abyss",
+     "n": 3,
+     "scores": [
+      13,
+      11
+     ],
+     "teams": [
+      "Sentinels",
+      "LOUD"
+     ],
+     "youtube": "https://youtu.be/DaBopZpIx8E?t=11546",
+     "youtube_series": "https://youtu.be/DaBopZpIx8E"
+    }
+   ],
+   "patch": "13.11",
+   "stage": "Day 1",
+   "tier": "vct",
+   "url": "https://www.vlr.gg/803550/sentinels-vs-loud-sen-city-classic-2026-d1",
+   "utc": "2026-12-18 20:00:00"
+  },
+  "803551": {
+   "event": "SEN City Classic 2026",
+   "event_id": "3265",
+   "maps": [
+    {
+     "agents": [
+      [
+       "Viper",
+       "Omen",
+       "Fade",
+       "Waylay",
+       "Phoenix"
+      ],
+      [
+       "Chamber",
+       "Omen",
+       "Fade",
+       "Neon",
+       "Sage"
+      ]
+     ],
+     "map": "Corrode",
+     "n": 1,
+     "scores": [
+      9,
+      13
+     ],
+     "teams": [
+      "FNATIC",
+      "100 Thieves"
+     ],
+     "youtube": "https://youtu.be/DaBopZpIx8E?t=17593",
+     "youtube_series": "https://youtu.be/DaBopZpIx8E"
+    },
+    {
+     "agents": [
+      [
+       "Astra",
+       "Hush",
+       "Harbor",
+       "Sova",
+       "Jett"
+      ],
+      [
+       "Jett",
+       "Harbor",
+       "Omen",
+       "Neon",
+       "Sova"
+      ]
+     ],
+     "map": "Abyss",
+     "n": 2,
+     "scores": [
+      17,
+      19
+     ],
+     "teams": [
+      "FNATIC",
+      "100 Thieves"
+     ],
+     "youtube": "https://youtu.be/DaBopZpIx8E?t=21017",
+     "youtube_series": "https://youtu.be/DaBopZpIx8E"
+    }
+   ],
+   "patch": "13.11",
+   "stage": "Day 1",
+   "tier": "vct",
+   "url": "https://www.vlr.gg/803551/fnatic-vs-100-thieves-sen-city-classic-2026-d1",
+   "utc": "2026-12-19 00:20:00"
   }
  },
  "teams": {
