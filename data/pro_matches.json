@@ -298,7 +298,7 @@
   },
   "3122": {
    "name": "Project Blender 2026",
-   "status": "ongoing",
+   "status": "completed",
    "teams": [
     "BBL Esports",
     "FUT Esports",
@@ -21208,6 +21208,137 @@
    "url": "https://www.vlr.gg/800257/eintracht-frankfurt-vs-fut-esports-project-blender-2026-sf",
    "utc": "2026-12-19 08:00:00"
   },
+  "800258": {
+   "event": "Project Blender 2026",
+   "event_id": "3122",
+   "maps": [
+    {
+     "agents": [
+      [
+       "Raze",
+       "Viper",
+       "Omen",
+       "Fade",
+       "Vyse"
+      ],
+      [
+       "Raze",
+       "Iso",
+       "Brimstone",
+       "Cypher",
+       "Skye"
+      ]
+     ],
+     "map": "Lotus",
+     "n": 1,
+     "scores": [
+      13,
+      3
+     ],
+     "teams": [
+      "Gentle Mates",
+      "Eintracht Frankfurt"
+     ],
+     "youtube": "https://youtu.be/4-Bc9oy7GuQ?t=2489",
+     "youtube_series": "https://youtu.be/4-Bc9oy7GuQ"
+    },
+    {
+     "agents": [
+      [
+       "Cypher",
+       "Brimstone",
+       "Sova",
+       "Neon",
+       "KAY/O"
+      ],
+      [
+       "Chamber",
+       "Omen",
+       "Fade",
+       "Neon",
+       "Sage"
+      ]
+     ],
+     "map": "Summit",
+     "n": 2,
+     "scores": [
+      7,
+      13
+     ],
+     "teams": [
+      "Gentle Mates",
+      "Eintracht Frankfurt"
+     ],
+     "youtube": "https://youtu.be/4-Bc9oy7GuQ?t=5133",
+     "youtube_series": "https://youtu.be/4-Bc9oy7GuQ"
+    },
+    {
+     "agents": [
+      [
+       "Neon",
+       "Chamber",
+       "Sova",
+       "Astra",
+       "Sage"
+      ],
+      [
+       "Waylay",
+       "Vyse",
+       "Phoenix",
+       "Sova",
+       "Astra"
+      ]
+     ],
+     "map": "Corrode",
+     "n": 3,
+     "scores": [
+      13,
+      8
+     ],
+     "teams": [
+      "Gentle Mates",
+      "Eintracht Frankfurt"
+     ],
+     "youtube": "https://youtu.be/4-Bc9oy7GuQ?t=8746",
+     "youtube_series": "https://youtu.be/4-Bc9oy7GuQ"
+    },
+    {
+     "agents": [
+      [
+       "Yoru",
+       "Hush",
+       "Brimstone",
+       "Viper",
+       "Fade"
+      ],
+      [
+       "Brimstone",
+       "Viper",
+       "Neon",
+       "Fade",
+       "Hush"
+      ]
+     ],
+     "map": "Bind",
+     "n": 4,
+     "scores": [
+      13,
+      4
+     ],
+     "teams": [
+      "Gentle Mates",
+      "Eintracht Frankfurt"
+     ],
+     "youtube": "https://youtu.be/4-Bc9oy7GuQ?t=12400",
+     "youtube_series": "https://youtu.be/4-Bc9oy7GuQ"
+    }
+   ],
+   "patch": "13.11",
+   "stage": "Grand Final",
+   "tier": "offseason",
+   "url": "https://www.vlr.gg/800258/gentle-mates-vs-eintracht-frankfurt-project-blender-2026-gf",
+   "utc": "2026-12-20 11:00:00"
+  },
   "803550": {
    "event": "SEN City Classic 2026",
    "event_id": "3265",
@@ -21723,6 +21854,178 @@
    "tier": "vct",
    "url": "https://www.vlr.gg/803555/sentinels-vs-100-thieves-sen-city-classic-2026-d2",
    "utc": "2026-12-20 01:05:00"
+  },
+  "803556": {
+   "event": "SEN City Classic 2026",
+   "event_id": "3265",
+   "maps": [
+    {
+     "agents": [
+      [
+       "Phoenix",
+       "Fade",
+       "Omen",
+       "Neon",
+       "Chamber"
+      ],
+      [
+       "Viper",
+       "Fade",
+       "Chamber",
+       "Omen",
+       "Neon"
+      ]
+     ],
+     "map": "Corrode",
+     "n": 1,
+     "scores": [
+      10,
+      13
+     ],
+     "teams": [
+      "Sentinels",
+      "FNATIC"
+     ],
+     "youtube": "https://youtu.be/V_jknLfov5s?t=2136",
+     "youtube_series": "https://youtu.be/V_jknLfov5s"
+    },
+    {
+     "agents": [
+      [
+       "Harbor",
+       "Sova",
+       "Omen",
+       "Waylay",
+       "Hush"
+      ],
+      [
+       "Harbor",
+       "Jett",
+       "Sova",
+       "Hush",
+       "Astra"
+      ]
+     ],
+     "map": "Abyss",
+     "n": 2,
+     "scores": [
+      15,
+      13
+     ],
+     "teams": [
+      "Sentinels",
+      "FNATIC"
+     ],
+     "youtube": "https://youtu.be/V_jknLfov5s?t=6408",
+     "youtube_series": "https://youtu.be/V_jknLfov5s"
+    },
+    {
+     "agents": [
+      [
+       "Sage",
+       "Sova",
+       "Astra",
+       "Chamber",
+       "Neon"
+      ],
+      [
+       "Phoenix",
+       "Astra",
+       "Fade",
+       "Neon",
+       "Cypher"
+      ]
+     ],
+     "map": "Pearl",
+     "n": 3,
+     "scores": [
+      5,
+      13
+     ],
+     "teams": [
+      "Sentinels",
+      "FNATIC"
+     ],
+     "youtube": "https://youtu.be/V_jknLfov5s?t=10922",
+     "youtube_series": "https://youtu.be/V_jknLfov5s"
+    }
+   ],
+   "patch": "13.11",
+   "stage": "Semifinals",
+   "tier": "vct",
+   "url": "https://www.vlr.gg/803556/sentinels-vs-fnatic-sen-city-classic-2026-sf",
+   "utc": "2026-12-20 15:00:00"
+  },
+  "803557": {
+   "event": "SEN City Classic 2026",
+   "event_id": "3265",
+   "maps": [
+    {
+     "agents": [
+      [
+       "Fade",
+       "Omen",
+       "Neon",
+       "Chamber",
+       "Viper"
+      ],
+      [
+       "Chamber",
+       "Hush",
+       "Viper",
+       "Fade",
+       "Omen"
+      ]
+     ],
+     "map": "Lotus",
+     "n": 1,
+     "scores": [
+      13,
+      5
+     ],
+     "teams": [
+      "100 Thieves",
+      "FNATIC"
+     ],
+     "youtube": "https://youtu.be/V_jknLfov5s?t=17078",
+     "youtube_series": "https://youtu.be/V_jknLfov5s"
+    },
+    {
+     "agents": [
+      [
+       "Sage",
+       "Omen",
+       "Fade",
+       "Chamber",
+       "Neon"
+      ],
+      [
+       "Viper",
+       "Neon",
+       "Chamber",
+       "Omen",
+       "Fade"
+      ]
+     ],
+     "map": "Corrode",
+     "n": 2,
+     "scores": [
+      13,
+      10
+     ],
+     "teams": [
+      "100 Thieves",
+      "FNATIC"
+     ],
+     "youtube": "https://youtu.be/V_jknLfov5s?t=20651",
+     "youtube_series": "https://youtu.be/V_jknLfov5s"
+    }
+   ],
+   "patch": "13.11",
+   "stage": "Grand Final",
+   "tier": "vct",
+   "url": "https://www.vlr.gg/803557/100-thieves-vs-fnatic-sen-city-classic-2026-gf",
+   "utc": "2026-12-20 18:30:00"
   }
  },
  "teams": {

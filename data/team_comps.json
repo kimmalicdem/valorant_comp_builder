@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-20",
-  "event_window": "SEN City Classic 2026 (Dec 18–Dec 20), Red Bull Home Ground 2026 (Dec 10–Dec 13), Radiant International Invitational 2026 (Dec 6–Dec 12), Project Blender 2026 (Oct 21–Dec 19) + 8 earlier",
+  "generated": "2026-12-21",
+  "event_window": "SEN City Classic 2026 (Dec 18–Dec 20), Red Bull Home Ground 2026 (Dec 10–Dec 13), Radiant International Invitational 2026 (Dec 6–Dec 12), Project Blender 2026 (Oct 21–Dec 20) + 8 earlier",
   "window_days": 120,
   "patch": "13.02–13.11",
-  "note": "Best-winrate five-agent comps per map from 431 maps played by VCT teams in the last 120 days (vlr.gg), across VCT and major offseason events. W–L merges identical agent sets run by the same team at the same event. VOD links jump to the start of that map. Refreshed automatically.",
+  "note": "Best-winrate five-agent comps per map from 423 maps played by VCT teams in the last 120 days (vlr.gg), across VCT and major offseason events. W–L merges identical agent sets run by the same team at the same event. VOD links jump to the start of that map. Refreshed automatically.",
   "comps": {
     "Abyss": [
       {
@@ -56,6 +56,33 @@
         "source_url": "https://www.vlr.gg/761985/eternal-fire-vs-pcific-esports-monsters-reloaded-2026-closed-qualifier-play-ins"
       },
       {
+        "team": "Sentinels",
+        "region": "Americas",
+        "agents": [
+          "Harbor",
+          "Hush",
+          "Omen",
+          "Sova",
+          "Waylay"
+        ],
+        "wins": 2,
+        "losses": 0,
+        "winrate": 100,
+        "event": "SEN City Classic 2026",
+        "note": "2–0 at SEN City Classic 2026: W 15–13 vs FNATIC (Semifinals); W 13–11 vs LOUD (Day 1).",
+        "vods": [
+          {
+            "label": "Sentinels vs FNATIC · Semifinals · Map 2 Abyss (YouTube)",
+            "url": "https://youtu.be/V_jknLfov5s?t=6408"
+          },
+          {
+            "label": "Sentinels vs LOUD · Day 1 · Map 3 Abyss (YouTube)",
+            "url": "https://youtu.be/DaBopZpIx8E?t=11546"
+          }
+        ],
+        "source_url": "https://www.vlr.gg/803556/sentinels-vs-fnatic-sen-city-classic-2026-sf"
+      },
+      {
         "team": "JD Gaming",
         "region": "China",
         "agents": [
@@ -77,29 +104,6 @@
           }
         ],
         "source_url": "https://www.vlr.gg/753447/t1-vs-jd-gaming-valorant-champions-2026-elim-a"
-      },
-      {
-        "team": "100 Thieves",
-        "region": "Americas",
-        "agents": [
-          "Cypher",
-          "Harbor",
-          "Jett",
-          "Phoenix",
-          "Sova"
-        ],
-        "wins": 1,
-        "losses": 0,
-        "winrate": 100,
-        "event": "VCT 2026: Americas Stage 2",
-        "note": "1–0 at VCT 2026: Americas Stage 2: W 13–3 vs NRG (Upper Final).",
-        "vods": [
-          {
-            "label": "NRG vs 100 Thieves · Upper Final · Map 1 Abyss (YouTube)",
-            "url": "https://youtu.be/TntlDvMFTX0?t=405"
-          }
-        ],
-        "source_url": "https://www.vlr.gg/734307/nrg-vs-100-thieves-vct-2026-americas-stage-2-ubf"
       }
     ],
     "Ascent": [
@@ -268,6 +272,29 @@
         "source_url": "https://www.vlr.gg/797963/jd-gaming-vs-all-gamers-radiant-international-invitational-2026-main-event-r2"
       },
       {
+        "team": "Gentle Mates",
+        "region": "EMEA",
+        "agents": [
+          "Brimstone",
+          "Fade",
+          "Hush",
+          "Viper",
+          "Yoru"
+        ],
+        "wins": 1,
+        "losses": 0,
+        "winrate": 100,
+        "event": "Project Blender 2026",
+        "note": "1–0 at Project Blender 2026: W 13–4 vs Eintracht Frankfurt (Grand Final).",
+        "vods": [
+          {
+            "label": "Gentle Mates vs Eintracht Frankfurt · Grand Final · Map 4 Bind (YouTube)",
+            "url": "https://youtu.be/4-Bc9oy7GuQ?t=12400"
+          }
+        ],
+        "source_url": "https://www.vlr.gg/800258/gentle-mates-vs-eintracht-frankfurt-project-blender-2026-gf"
+      },
+      {
         "team": "Team Vitality",
         "region": "EMEA",
         "agents": [
@@ -289,50 +316,9 @@
           }
         ],
         "source_url": "https://www.vlr.gg/797971/team-vitality-vs-jd-gaming-radiant-international-invitational-2026-main-event-r3"
-      },
-      {
-        "team": "FUT Esports",
-        "region": "EMEA",
-        "agents": [
-          "Brimstone",
-          "Hush",
-          "Jett",
-          "Skye",
-          "Viper"
-        ],
-        "wins": 1,
-        "losses": 0,
-        "winrate": 100,
-        "event": "Project Blender 2026",
-        "note": "1–0 at Project Blender 2026: W 13–8 vs Aurora Gaming (Quarterfinals).",
-        "vods": [],
-        "source_url": "https://www.vlr.gg/800255/fut-esports-vs-aurora-gaming-project-blender-2026-qf"
       }
     ],
     "Breeze": [
-      {
-        "team": "G2 Esports",
-        "region": "Americas",
-        "agents": [
-          "Chamber",
-          "Harbor",
-          "Neon",
-          "Sova",
-          "Viper"
-        ],
-        "wins": 1,
-        "losses": 0,
-        "winrate": 100,
-        "event": "VCT 2026: Americas Stage 2",
-        "note": "1–0 at VCT 2026: Americas Stage 2: W 13–8 vs BESTIA (Lower Round 2).",
-        "vods": [
-          {
-            "label": "BESTIA vs G2 Esports · Lower Round 2 · Map 1 Breeze (YouTube)",
-            "url": "https://youtu.be/R_zmu13Ca3E?t=308"
-          }
-        ],
-        "source_url": "https://www.vlr.gg/729756/bestia-vs-g2-esports-vct-2026-americas-stage-2-lr2"
-      },
       {
         "team": "TYLOO",
         "region": "China",
@@ -413,27 +399,58 @@
         "source_url": "https://www.vlr.gg/799372/shopify-rebellion-black-vs-sentinels-red-bull-home-ground-2026-d2"
       },
       {
-        "team": "Eintracht Frankfurt",
+        "team": "100 Thieves",
+        "region": "Americas",
+        "agents": [
+          "Chamber",
+          "Fade",
+          "Neon",
+          "Omen",
+          "Sage"
+        ],
+        "wins": 2,
+        "losses": 0,
+        "winrate": 100,
+        "event": "SEN City Classic 2026",
+        "note": "2–0 at SEN City Classic 2026: W 13–10 vs FNATIC (Grand Final); W 13–9 vs FNATIC (Day 1).",
+        "vods": [
+          {
+            "label": "100 Thieves vs FNATIC · Grand Final · Map 2 Corrode (YouTube)",
+            "url": "https://youtu.be/V_jknLfov5s?t=20651"
+          },
+          {
+            "label": "FNATIC vs 100 Thieves · Day 1 · Map 1 Corrode (YouTube)",
+            "url": "https://youtu.be/DaBopZpIx8E?t=17593"
+          }
+        ],
+        "source_url": "https://www.vlr.gg/803557/100-thieves-vs-fnatic-sen-city-classic-2026-gf"
+      },
+      {
+        "team": "Gentle Mates",
         "region": "EMEA",
         "agents": [
           "Astra",
-          "Phoenix",
-          "Sova",
-          "Vyse",
-          "Waylay"
+          "Chamber",
+          "Neon",
+          "Sage",
+          "Sova"
         ],
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
         "winrate": 100,
         "event": "Project Blender 2026",
-        "note": "1–0 at Project Blender 2026: W 13–4 vs FUT Esports (Semifinals).",
+        "note": "2–0 at Project Blender 2026: W 13–8 vs Eintracht Frankfurt (Grand Final); W 13–11 vs Team Liquid (Semifinals).",
         "vods": [
           {
-            "label": "Eintracht Frankfurt vs FUT Esports · Semifinals · Map 2 Corrode (YouTube)",
-            "url": "https://youtu.be/zTxRMLcW78Y?t=6280"
+            "label": "Gentle Mates vs Eintracht Frankfurt · Grand Final · Map 3 Corrode (YouTube)",
+            "url": "https://youtu.be/4-Bc9oy7GuQ?t=8746"
+          },
+          {
+            "label": "Team Liquid vs Gentle Mates · Semifinals · Map 3 Corrode (YouTube)",
+            "url": "https://youtu.be/zTxRMLcW78Y?t=17370"
           }
         ],
-        "source_url": "https://www.vlr.gg/800257/eintracht-frankfurt-vs-fut-esports-project-blender-2026-sf"
+        "source_url": "https://www.vlr.gg/800258/gentle-mates-vs-eintracht-frankfurt-project-blender-2026-gf"
       },
       {
         "team": "ENVY",
@@ -452,29 +469,6 @@
         "note": "1–0 at Red Bull Home Ground 2026: W 13–5 vs T1 (Day 1).",
         "vods": [],
         "source_url": "https://www.vlr.gg/799357/envy-vs-t1-red-bull-home-ground-2026-d1"
-      },
-      {
-        "team": "Fire Flux Esports",
-        "region": "EMEA",
-        "agents": [
-          "Fade",
-          "Jett",
-          "Omen",
-          "Viper",
-          "Waylay"
-        ],
-        "wins": 1,
-        "losses": 0,
-        "winrate": 100,
-        "event": "Monsters Reloaded 2026",
-        "note": "1–0 at Monsters Reloaded 2026: W 13–6 vs BBL Esports (Grand Final).",
-        "vods": [
-          {
-            "label": "Fire Flux Esports vs BBL Esports · Grand Final · Map 3 Corrode (YouTube)",
-            "url": "https://youtu.be/FZ9m6DDD5vY?t=10833"
-          }
-        ],
-        "source_url": "https://www.vlr.gg/772433/fire-flux-esports-vs-bbl-esports-monsters-reloaded-2026-main-event-gf"
       }
     ],
     "Haven": [
@@ -564,10 +558,10 @@
         "source_url": "https://www.vlr.gg/772433/fire-flux-esports-vs-bbl-esports-monsters-reloaded-2026-main-event-gf"
       },
       {
-        "team": "ONSIDE GAMING",
-        "region": "Pacific",
+        "team": "ENVY",
+        "region": "Americas",
         "agents": [
-          "Chamber",
+          "Cypher",
           "Neon",
           "Omen",
           "Phoenix",
@@ -576,22 +570,53 @@
         "wins": 2,
         "losses": 0,
         "winrate": 100,
-        "event": "VCT 2026: Pacific Stage 2",
-        "note": "2–0 at VCT 2026: Pacific Stage 2: W 13–5 vs Sharper Esports (Lower Round 3); W 13–10 vs FULL SENSE (Lower Round 2).",
+        "event": "Red Bull Home Ground 2026",
+        "note": "2–0 at Red Bull Home Ground 2026: W 13–5 vs YFP (Day 2); W 13–11 vs FNATIC (Day 1).",
         "vods": [
           {
-            "label": "Sharper Esports vs ONSIDE GAMING · Lower Round 3 · Map 2 Haven (YouTube)",
-            "url": "https://youtu.be/WbiXUb_WO1U?t=6640"
+            "label": "ENVY vs YFP · Day 2 · Map 3 Haven (YouTube)",
+            "url": "https://youtu.be/PqMsZPmaRCc?t=8572"
           },
           {
-            "label": "ONSIDE GAMING vs FULL SENSE · Lower Round 2 · Map 2 Haven (YouTube)",
-            "url": "https://youtu.be/wm7PO4IXfHs?t=7022"
+            "label": "ENVY vs FNATIC · Day 1 · Map 1 Haven (YouTube)",
+            "url": "https://youtu.be/vuAMo912m_w?t=12926"
           }
         ],
-        "source_url": "https://www.vlr.gg/730551/sharper-esports-vs-onside-gaming-vct-2026-pacific-stage-2-lr3"
+        "source_url": "https://www.vlr.gg/799365/envy-vs-yfp-red-bull-home-ground-2026-d2"
       }
     ],
     "Lotus": [
+      {
+        "team": "Team Liquid",
+        "region": "EMEA",
+        "agents": [
+          "Cypher",
+          "Fade",
+          "Jett",
+          "Omen",
+          "Raze"
+        ],
+        "wins": 4,
+        "losses": 0,
+        "winrate": 100,
+        "event": "VCT 2026: EMEA Stage 2",
+        "note": "4–0 at VCT 2026: EMEA Stage 2: W 13–7 vs Karmine Corp (Grand Final); W 13–10 vs FUT Esports (Lower Final); W 13–10 vs Fire Flux Esports (Lower Round 3); W 13–4 vs Enterprise Esports (Lower Round 2).",
+        "vods": [
+          {
+            "label": "Karmine Corp vs Team Liquid · Grand Final · Map 3 Lotus (YouTube)",
+            "url": "https://youtu.be/nGEeNT4zUeg?t=12198"
+          },
+          {
+            "label": "FUT Esports vs Team Liquid · Lower Final · Map 3 Lotus (YouTube)",
+            "url": "https://youtu.be/qWuLVxGLFoo?t=13900"
+          },
+          {
+            "label": "Team Liquid vs Fire Flux Esports · Lower Round 3 · Map 2 Lotus (YouTube)",
+            "url": "https://youtu.be/xz72AAu_Q5A?t=15752"
+          }
+        ],
+        "source_url": "https://www.vlr.gg/731401/karmine-corp-vs-team-liquid-vct-2026-emea-stage-2-gf"
+      },
       {
         "team": "T1",
         "region": "Pacific",
@@ -684,29 +709,31 @@
           }
         ],
         "source_url": "https://www.vlr.gg/777952/dragon-ranger-gaming-vs-nova-esports-vct-2026-china-threshold-week-1-gf"
-      },
+      }
+    ],
+    "Pearl": [
       {
-        "team": "BBL Esports",
+        "team": "FNATIC",
         "region": "EMEA",
         "agents": [
+          "Astra",
+          "Cypher",
           "Fade",
           "Neon",
-          "Omen",
-          "Raze",
-          "Vyse"
+          "Phoenix"
         ],
-        "wins": 2,
+        "wins": 1,
         "losses": 0,
         "winrate": 100,
-        "event": "Monsters Reloaded 2026",
-        "note": "2–0 at Monsters Reloaded 2026: W 13–10 vs GIANTX (Semifinals); W 13–3 vs PCIFIC Esports (Upper Semifinals).",
+        "event": "SEN City Classic 2026",
+        "note": "1–0 at SEN City Classic 2026: W 13–5 vs Sentinels (Semifinals).",
         "vods": [
           {
-            "label": "GIANTX vs BBL Esports · Semifinals · Map 2 Lotus (YouTube)",
-            "url": "https://youtu.be/iE9qWPGQwaw?t=9005"
+            "label": "Sentinels vs FNATIC · Semifinals · Map 3 Pearl (YouTube)",
+            "url": "https://youtu.be/V_jknLfov5s?t=10922"
           }
         ],
-        "source_url": "https://www.vlr.gg/772432/giantx-vs-bbl-esports-monsters-reloaded-2026-main-event-sf"
+        "source_url": "https://www.vlr.gg/803556/sentinels-vs-fnatic-sen-city-classic-2026-sf"
       }
     ],
     "Split": [
@@ -740,33 +767,6 @@
           }
         ],
         "source_url": "https://www.vlr.gg/748633/keepbest-gaming-vs-funplus-phoenix-china-evolution-series-2026-act-3-gf"
-      },
-      {
-        "team": "Team Liquid",
-        "region": "EMEA",
-        "agents": [
-          "Jett",
-          "Omen",
-          "Raze",
-          "Skye",
-          "Viper"
-        ],
-        "wins": 2,
-        "losses": 0,
-        "winrate": 100,
-        "event": "VCT 2026: EMEA Stage 2",
-        "note": "2–0 at VCT 2026: EMEA Stage 2: W 13–5 vs FUT Esports (Lower Final); W 13–1 vs Eintracht Frankfurt (Lower Round 1).",
-        "vods": [
-          {
-            "label": "FUT Esports vs Team Liquid · Lower Final · Map 1 Split (YouTube)",
-            "url": "https://youtu.be/qWuLVxGLFoo?t=7523"
-          },
-          {
-            "label": "Team Liquid vs Eintracht Frankfurt · Lower Round 1 · Map 2 Split (YouTube)",
-            "url": "https://youtu.be/GX2k1UPcyQo?t=5291"
-          }
-        ],
-        "source_url": "https://www.vlr.gg/731408/fut-esports-vs-team-liquid-vct-2026-emea-stage-2-lbf"
       },
       {
         "team": "Nova Esports",
@@ -821,6 +821,24 @@
           }
         ],
         "source_url": "https://www.vlr.gg/742481/nongshim-redforce-vs-global-esports-vct-2026-pacific-stage-2-gf"
+      },
+      {
+        "team": "Eternal Fire",
+        "region": "EMEA",
+        "agents": [
+          "Fade",
+          "Neon",
+          "Omen",
+          "Viper",
+          "Yoru"
+        ],
+        "wins": 2,
+        "losses": 0,
+        "winrate": 100,
+        "event": "Monsters Reloaded 2026",
+        "note": "2–0 at Monsters Reloaded 2026: W 13–3 vs PCIFIC Esports (Play-Ins); W 13–10 vs Trigon Titans (Opening Matches).",
+        "vods": [],
+        "source_url": "https://www.vlr.gg/761985/eternal-fire-vs-pcific-esports-monsters-reloaded-2026-closed-qualifier-play-ins"
       }
     ],
     "Summit": [
@@ -887,33 +905,6 @@
         "source_url": "https://www.vlr.gg/777952/dragon-ranger-gaming-vs-nova-esports-vct-2026-china-threshold-week-1-gf"
       },
       {
-        "team": "TYLOO",
-        "region": "China",
-        "agents": [
-          "Cypher",
-          "Fade",
-          "Omen",
-          "Phoenix",
-          "Waylay"
-        ],
-        "wins": 2,
-        "losses": 0,
-        "winrate": 100,
-        "event": "VCT 2026: China Stage 2",
-        "note": "2–0 at VCT 2026: China Stage 2: W 13–2 vs JD Gaming (Grand Final); W 13–6 vs Bilibili Gaming (Lower Final).",
-        "vods": [
-          {
-            "label": "JD Gaming vs TYLOO · Grand Final · Map 4 Summit (YouTube)",
-            "url": "https://youtu.be/WavNz2ct_SQ?t=16540"
-          },
-          {
-            "label": "Bilibili Gaming vs TYLOO · Lower Final · Map 2 Summit (YouTube)",
-            "url": "https://youtu.be/l5vfspd_7DQ?t=15746"
-          }
-        ],
-        "source_url": "https://www.vlr.gg/724645/jd-gaming-vs-tyloo-vct-2026-china-stage-2-gf"
-      },
-      {
         "team": "100 Thieves",
         "region": "Americas",
         "agents": [
@@ -939,6 +930,33 @@
           }
         ],
         "source_url": "https://www.vlr.gg/803555/sentinels-vs-100-thieves-sen-city-classic-2026-d2"
+      },
+      {
+        "team": "Eintracht Frankfurt",
+        "region": "EMEA",
+        "agents": [
+          "Chamber",
+          "Fade",
+          "Neon",
+          "Omen",
+          "Sage"
+        ],
+        "wins": 2,
+        "losses": 0,
+        "winrate": 100,
+        "event": "Project Blender 2026",
+        "note": "2–0 at Project Blender 2026: W 13–7 vs Gentle Mates (Grand Final); W 13–9 vs FUT Esports (Semifinals).",
+        "vods": [
+          {
+            "label": "Gentle Mates vs Eintracht Frankfurt · Grand Final · Map 2 Summit (YouTube)",
+            "url": "https://youtu.be/4-Bc9oy7GuQ?t=5133"
+          },
+          {
+            "label": "Eintracht Frankfurt vs FUT Esports · Semifinals · Map 1 Summit (YouTube)",
+            "url": "https://youtu.be/zTxRMLcW78Y?t=2373"
+          }
+        ],
+        "source_url": "https://www.vlr.gg/800258/gentle-mates-vs-eintracht-frankfurt-project-blender-2026-gf"
       }
     ],
     "Sunset": [
