@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "series": "MetaBot.GG · V26 Act 6 ranked (patch 13.11)",
   "presets": {
     "Bind": [
       {
         "name": "Meta Standard",
         "agents": [
+          "Brimstone",
           "Clove",
           "Cypher",
           "Gekko",
-          "Raze",
           "Yoru"
         ],
-        "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Gekko (60.9% WR on Bind).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
+        "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Gekko (61.7% WR on Bind).",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
         "score": 100,
         "grade": "S"
       },
@@ -26,9 +26,23 @@
           "Skye",
           "Yoru"
         ],
-        "description": "Info-heavy executes — two initiators clear space before the duelist commits. Led by Gekko (60.9% WR on Bind).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
+        "description": "Info-heavy executes — two initiators clear space before the duelist commits. Led by Gekko (61.7% WR on Bind).",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
         "score": 94,
+        "grade": "S"
+      },
+      {
+        "name": "Double Duelist Aggression",
+        "agents": [
+          "Clove",
+          "Cypher",
+          "Gekko",
+          "Raze",
+          "Yoru"
+        ],
+        "description": "Two opening threats for fast map control and snowball rounds. Led by Gekko (61.7% WR on Bind).",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+        "score": 100,
         "grade": "S"
       },
       {
@@ -40,23 +54,9 @@
           "Gekko",
           "Yoru"
         ],
-        "description": "Lockdown defense — double sentinel anchors sites and punishes flanks. Led by Gekko (60.9% WR on Bind).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
+        "description": "Lockdown defense — double sentinel anchors sites and punishes flanks. Led by Gekko (61.7% WR on Bind).",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
         "score": 94,
-        "grade": "S"
-      },
-      {
-        "name": "Slow Default",
-        "agents": [
-          "Brimstone",
-          "Clove",
-          "Cypher",
-          "Gekko",
-          "Yoru"
-        ],
-        "description": "Utility-rich double controller comp for methodical, late-round executes. Led by Gekko (60.9% WR on Bind).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
-        "score": 100,
         "grade": "S"
       }
     ],
@@ -67,13 +67,13 @@
           "Chamber",
           "Clove",
           "Jett",
-          "Sova",
-          "Vyse"
+          "Miks",
+          "Sova"
         ],
-        "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Chamber (51.4% WR on Abyss).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
-        "score": 87,
-        "grade": "S"
+        "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Jett (51.7% WR on Abyss).",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+        "score": 81,
+        "grade": "A"
       },
       {
         "name": "Double Duelist Aggression",
@@ -84,24 +84,24 @@
           "Jett",
           "Sova"
         ],
-        "description": "Two opening threats for fast map control and snowball rounds. Led by Chamber (51.4% WR on Abyss).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
+        "description": "Two opening threats for fast map control and snowball rounds. Led by Jett (51.7% WR on Abyss).",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
         "score": 88,
         "grade": "S"
       },
       {
-        "name": "Slow Default",
+        "name": "Double Sentinel Fortress",
         "agents": [
           "Chamber",
           "Clove",
           "Jett",
-          "Miks",
-          "Sova"
+          "Sova",
+          "Vyse"
         ],
-        "description": "Utility-rich double controller comp for methodical, late-round executes. Led by Chamber (51.4% WR on Abyss).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
-        "score": 81,
-        "grade": "A"
+        "description": "Lockdown defense — double sentinel anchors sites and punishes flanks. Led by Jett (51.7% WR on Abyss).",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+        "score": 87,
+        "grade": "S"
       }
     ],
     "Lotus": [
@@ -114,8 +114,8 @@
           "Fade",
           "Neon"
         ],
-        "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Clove (52.2% WR on Lotus).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
+        "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Clove (52.5% WR on Lotus).",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
         "score": 75,
         "grade": "A"
       },
@@ -128,8 +128,8 @@
           "Neon",
           "Sova"
         ],
-        "description": "Info-heavy executes — two initiators clear space before the duelist commits. Led by Clove (52.2% WR on Lotus).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
+        "description": "Info-heavy executes — two initiators clear space before the duelist commits. Led by Clove (52.5% WR on Lotus).",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
         "score": 81,
         "grade": "A"
       },
@@ -139,26 +139,26 @@
           "Chamber",
           "Clove",
           "Fade",
-          "Hush",
-          "Neon"
+          "Neon",
+          "Raze"
         ],
-        "description": "Two opening threats for fast map control and snowball rounds. Led by Clove (52.2% WR on Lotus).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
-        "score": 88,
-        "grade": "S"
+        "description": "Two opening threats for fast map control and snowball rounds. Led by Clove (52.5% WR on Lotus).",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+        "score": 81,
+        "grade": "A"
       },
       {
         "name": "Double Sentinel Fortress",
         "agents": [
           "Chamber",
           "Clove",
+          "Deadlock",
           "Fade",
-          "Neon",
-          "Sage"
+          "Neon"
         ],
-        "description": "Lockdown defense — double sentinel anchors sites and punishes flanks. Led by Clove (52.2% WR on Lotus).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
-        "score": 75,
+        "description": "Lockdown defense — double sentinel anchors sites and punishes flanks. Led by Clove (52.5% WR on Lotus).",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+        "score": 81,
         "grade": "A"
       }
     ],
@@ -173,7 +173,7 @@
           "Veto"
         ],
         "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Clove (52.2% WR on Sunset).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
         "score": 87,
         "grade": "S"
       },
@@ -187,7 +187,7 @@
           "Veto"
         ],
         "description": "Info-heavy executes — two initiators clear space before the duelist commits. Led by Clove (52.2% WR on Sunset).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
         "score": 87,
         "grade": "S"
       },
@@ -201,7 +201,7 @@
           "Veto"
         ],
         "description": "Two opening threats for fast map control and snowball rounds. Led by Clove (52.2% WR on Sunset).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
         "score": 87,
         "grade": "S"
       }
@@ -213,13 +213,13 @@
           "Clove",
           "Cypher",
           "Fade",
-          "Jett",
-          "Neon"
+          "Neon",
+          "Raze"
         ],
-        "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Cypher (57.8% WR on Summit).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
-        "score": 81,
-        "grade": "A"
+        "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Cypher (57.9% WR on Summit).",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+        "score": 87,
+        "grade": "S"
       },
       {
         "name": "Double Sentinel Fortress",
@@ -230,8 +230,8 @@
           "Fade",
           "Neon"
         ],
-        "description": "Lockdown defense — double sentinel anchors sites and punishes flanks. Led by Cypher (57.8% WR on Summit).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
+        "description": "Lockdown defense — double sentinel anchors sites and punishes flanks. Led by Cypher (57.9% WR on Summit).",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
         "score": 81,
         "grade": "A"
       },
@@ -244,8 +244,8 @@
           "Fade",
           "Neon"
         ],
-        "description": "Utility-rich double controller comp for methodical, late-round executes. Led by Cypher (57.8% WR on Summit).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
+        "description": "Utility-rich double controller comp for methodical, late-round executes. Led by Cypher (57.9% WR on Summit).",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
         "score": 87,
         "grade": "S"
       }
@@ -261,7 +261,7 @@
           "Vyse"
         ],
         "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Clove (51.8% WR on Corrode).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
         "score": 87,
         "grade": "S"
       },
@@ -275,7 +275,7 @@
           "Vyse"
         ],
         "description": "Two opening threats for fast map control and snowball rounds. Led by Clove (51.8% WR on Corrode).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
         "score": 93,
         "grade": "S"
       }
@@ -291,7 +291,7 @@
           "Viper"
         ],
         "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Viper (63.0% WR on Haven).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
         "score": 87,
         "grade": "S"
       },
@@ -305,7 +305,7 @@
           "Waylay"
         ],
         "description": "Two opening threats for fast map control and snowball rounds. Led by Viper (63.0% WR on Haven).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
         "score": 87,
         "grade": "S"
       },
@@ -319,7 +319,7 @@
           "Viper"
         ],
         "description": "Lockdown defense — double sentinel anchors sites and punishes flanks. Led by Viper (63.0% WR on Haven).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
         "score": 87,
         "grade": "S"
       },
@@ -333,7 +333,7 @@
           "Viper"
         ],
         "description": "Utility-rich double controller comp for methodical, late-round executes. Led by Viper (63.0% WR on Haven).",
-        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-21",
+        "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
         "score": 87,
         "grade": "S"
       }

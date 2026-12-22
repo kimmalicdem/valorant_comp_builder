@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-21",
-  "event_window": "SEN City Classic 2026 (Dec 18–Dec 20), Red Bull Home Ground 2026 (Dec 10–Dec 13), Radiant International Invitational 2026 (Dec 6–Dec 12), Project Blender 2026 (Oct 21–Dec 20) + 8 earlier",
+  "generated": "2026-12-22",
+  "event_window": "SEN City Classic 2026 (Dec 18–Dec 20), Red Bull Home Ground 2026 (Dec 10–Dec 13), Radiant International Invitational 2026 (Dec 6–Dec 12), Project Blender 2026 (Oct 21–Dec 20) + 7 earlier",
   "window_days": 120,
-  "patch": "13.02–13.11",
-  "note": "Best-winrate five-agent comps per map from 423 maps played by VCT teams in the last 120 days (vlr.gg), across VCT and major offseason events. W–L merges identical agent sets run by the same team at the same event. VOD links jump to the start of that map. Refreshed automatically.",
+  "patch": "13.04–13.11",
+  "note": "Best-winrate five-agent comps per map from 404 maps played by VCT teams in the last 120 days (vlr.gg), across VCT and major offseason events. W–L merges identical agent sets run by the same team at the same event. VOD links jump to the start of that map. Refreshed automatically.",
   "comps": {
     "Abyss": [
       {
@@ -318,54 +318,6 @@
         "source_url": "https://www.vlr.gg/797971/team-vitality-vs-jd-gaming-radiant-international-invitational-2026-main-event-r3"
       }
     ],
-    "Breeze": [
-      {
-        "team": "TYLOO",
-        "region": "China",
-        "agents": [
-          "Harbor",
-          "Jett",
-          "Kayo",
-          "Sova",
-          "Viper"
-        ],
-        "wins": 1,
-        "losses": 0,
-        "winrate": 100,
-        "event": "VCT 2026: China Stage 2",
-        "note": "1–0 at VCT 2026: China Stage 2: W 13–10 vs JD Gaming (Grand Final).",
-        "vods": [
-          {
-            "label": "JD Gaming vs TYLOO · Grand Final · Map 3 Breeze (YouTube)",
-            "url": "https://youtu.be/WavNz2ct_SQ?t=12846"
-          }
-        ],
-        "source_url": "https://www.vlr.gg/724645/jd-gaming-vs-tyloo-vct-2026-china-stage-2-gf"
-      },
-      {
-        "team": "ONSIDE GAMING",
-        "region": "Pacific",
-        "agents": [
-          "Harbor",
-          "Kayo",
-          "Neon",
-          "Sova",
-          "Viper"
-        ],
-        "wins": 1,
-        "losses": 0,
-        "winrate": 100,
-        "event": "VCT 2026: Pacific Stage 2",
-        "note": "1–0 at VCT 2026: Pacific Stage 2: W 14–12 vs Sharper Esports (Lower Round 3).",
-        "vods": [
-          {
-            "label": "Sharper Esports vs ONSIDE GAMING · Lower Round 3 · Map 3 Breeze (YouTube)",
-            "url": "https://youtu.be/WbiXUb_WO1U?t=9541"
-          }
-        ],
-        "source_url": "https://www.vlr.gg/730551/sharper-esports-vs-onside-gaming-vct-2026-pacific-stage-2-lr3"
-      }
-    ],
     "Corrode": [
       {
         "team": "Sentinels",
@@ -587,37 +539,6 @@
     ],
     "Lotus": [
       {
-        "team": "Team Liquid",
-        "region": "EMEA",
-        "agents": [
-          "Cypher",
-          "Fade",
-          "Jett",
-          "Omen",
-          "Raze"
-        ],
-        "wins": 4,
-        "losses": 0,
-        "winrate": 100,
-        "event": "VCT 2026: EMEA Stage 2",
-        "note": "4–0 at VCT 2026: EMEA Stage 2: W 13–7 vs Karmine Corp (Grand Final); W 13–10 vs FUT Esports (Lower Final); W 13–10 vs Fire Flux Esports (Lower Round 3); W 13–4 vs Enterprise Esports (Lower Round 2).",
-        "vods": [
-          {
-            "label": "Karmine Corp vs Team Liquid · Grand Final · Map 3 Lotus (YouTube)",
-            "url": "https://youtu.be/nGEeNT4zUeg?t=12198"
-          },
-          {
-            "label": "FUT Esports vs Team Liquid · Lower Final · Map 3 Lotus (YouTube)",
-            "url": "https://youtu.be/qWuLVxGLFoo?t=13900"
-          },
-          {
-            "label": "Team Liquid vs Fire Flux Esports · Lower Round 3 · Map 2 Lotus (YouTube)",
-            "url": "https://youtu.be/xz72AAu_Q5A?t=15752"
-          }
-        ],
-        "source_url": "https://www.vlr.gg/731401/karmine-corp-vs-team-liquid-vct-2026-emea-stage-2-gf"
-      },
-      {
         "team": "T1",
         "region": "Pacific",
         "agents": [
@@ -678,6 +599,37 @@
           }
         ],
         "source_url": "https://www.vlr.gg/754737/loud-vs-team-vitality-valorant-champions-2026-gf"
+      },
+      {
+        "team": "Team Liquid",
+        "region": "EMEA",
+        "agents": [
+          "Cypher",
+          "Fade",
+          "Jett",
+          "Omen",
+          "Raze"
+        ],
+        "wins": 3,
+        "losses": 0,
+        "winrate": 100,
+        "event": "VCT 2026: EMEA Stage 2",
+        "note": "3–0 at VCT 2026: EMEA Stage 2: W 13–7 vs Karmine Corp (Grand Final); W 13–10 vs FUT Esports (Lower Final); W 13–10 vs Fire Flux Esports (Lower Round 3).",
+        "vods": [
+          {
+            "label": "Karmine Corp vs Team Liquid · Grand Final · Map 3 Lotus (YouTube)",
+            "url": "https://youtu.be/nGEeNT4zUeg?t=12198"
+          },
+          {
+            "label": "FUT Esports vs Team Liquid · Lower Final · Map 3 Lotus (YouTube)",
+            "url": "https://youtu.be/qWuLVxGLFoo?t=13900"
+          },
+          {
+            "label": "Team Liquid vs Fire Flux Esports · Lower Round 3 · Map 2 Lotus (YouTube)",
+            "url": "https://youtu.be/xz72AAu_Q5A?t=15752"
+          }
+        ],
+        "source_url": "https://www.vlr.gg/731401/karmine-corp-vs-team-liquid-vct-2026-emea-stage-2-gf"
       },
       {
         "team": "Dragon Ranger Gaming",
