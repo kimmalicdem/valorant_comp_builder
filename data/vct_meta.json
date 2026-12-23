@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "series": "MetaBot.GG · V26 Act 6 ranked (patch 13.11)",
   "act": "V26 Act 6",
   "patch": "13.11",
@@ -15,119 +15,119 @@
   ],
   "thin_maps": [],
   "map_matches": {
-    "Bind": 17809,
-    "Abyss": 17724,
-    "Lotus": 17945,
-    "Sunset": 17531,
-    "Summit": 17946,
-    "Corrode": 18001,
-    "Haven": 17666
+    "Bind": 18213,
+    "Abyss": 18106,
+    "Lotus": 18138,
+    "Sunset": 18128,
+    "Summit": 18364,
+    "Corrode": 18436,
+    "Haven": 18050
   },
   "meta_by_map": {
     "Bind": {
-      "Brimstone": {
-        "win_rate": 54.3,
-        "pick_rate": 3.5
-      },
       "Yoru": {
         "win_rate": 54.0,
-        "pick_rate": 3.8
+        "pick_rate": 3.7
       },
-      "Neon": {
-        "win_rate": 53.1,
-        "pick_rate": 4.0
+      "Brimstone": {
+        "win_rate": 53.8,
+        "pick_rate": 3.5
       },
       "Cypher": {
-        "win_rate": 52.9,
+        "win_rate": 53.3,
         "pick_rate": 3.2
+      },
+      "Neon": {
+        "win_rate": 52.6,
+        "pick_rate": 4.0
       },
       "Fade": {
         "win_rate": 52.6,
         "pick_rate": 6.5
       },
-      "Sage": {
-        "win_rate": 52.3,
-        "pick_rate": 1.1
-      },
       "Clove": {
-        "win_rate": 52.2,
+        "win_rate": 52.3,
         "pick_rate": 14.7
       },
+      "Sage": {
+        "win_rate": 52.0,
+        "pick_rate": 1.1
+      },
       "Raze": {
-        "win_rate": 51.8,
+        "win_rate": 51.7,
         "pick_rate": 7.8
       },
       "Waylay": {
-        "win_rate": 51.2,
+        "win_rate": 51.5,
         "pick_rate": 2.8
       },
       "Phoenix": {
-        "win_rate": 51.2,
+        "win_rate": 51.4,
         "pick_rate": 2.3
       },
-      "Reyna": {
-        "win_rate": 51.2,
-        "pick_rate": 5.3
-      },
       "Deadlock": {
-        "win_rate": 51.0,
+        "win_rate": 51.2,
         "pick_rate": 1.2
       },
-      "Skye": {
-        "win_rate": 50.0,
-        "pick_rate": 8.5
+      "Reyna": {
+        "win_rate": 51.0,
+        "pick_rate": 5.3
       },
       "Viper": {
-        "win_rate": 49.7,
+        "win_rate": 50.3,
         "pick_rate": 1.6
       },
+      "Skye": {
+        "win_rate": 50.1,
+        "pick_rate": 8.5
+      },
       "Chamber": {
-        "win_rate": 49.2,
-        "pick_rate": 12.5
+        "win_rate": 49.3,
+        "pick_rate": 12.4
       },
       "Hush": {
-        "win_rate": 48.6,
+        "win_rate": 48.5,
         "pick_rate": 8.5
       },
       "Jett": {
-        "win_rate": 48.1,
-        "pick_rate": 7.6
+        "win_rate": 47.9,
+        "pick_rate": 7.7
       },
       "Gekko": {
-        "win_rate": 61.7,
+        "win_rate": 60.0,
         "pick_rate": 0.3
       },
       "Sova": {
-        "win_rate": 50.6,
+        "win_rate": 50.3,
         "pick_rate": 0.9
+      },
+      "Vyse": {
+        "win_rate": 50.0,
+        "pick_rate": 0.3
       },
       "Harbor": {
         "win_rate": 50.0,
         "pick_rate": 0.2
       },
       "Miks": {
-        "win_rate": 49.0,
+        "win_rate": 49.5,
         "pick_rate": 0.5
       },
-      "Vyse": {
-        "win_rate": 48.9,
-        "pick_rate": 0.3
-      },
       "Veto": {
-        "win_rate": 48.1,
-        "pick_rate": 0.4
+        "win_rate": 47.6,
+        "pick_rate": 0.5
       },
       "Iso": {
         "win_rate": 46.2,
         "pick_rate": 0.6
       },
       "Omen": {
-        "win_rate": 43.4,
+        "win_rate": 43.6,
         "pick_rate": 0.6
       },
       "Astra": {
         "win_rate": 40.7,
-        "pick_rate": 0.2
+        "pick_rate": 0.1
       },
       "KAY/O": {
         "win_rate": 40.4,
@@ -138,73 +138,77 @@
         "pick_rate": 0.3
       },
       "Breach": {
-        "win_rate": 38.5,
+        "win_rate": 39.0,
         "pick_rate": 0.2
       },
       "Killjoy": {
-        "win_rate": 37.7,
+        "win_rate": 38.9,
         "pick_rate": 0.3
       }
     },
     "Abyss": {
       "Vyse": {
-        "win_rate": 52.5,
+        "win_rate": 52.7,
         "pick_rate": 1.2
       },
       "Sova": {
-        "win_rate": 52.3,
+        "win_rate": 52.4,
         "pick_rate": 15.6
-      },
-      "Jett": {
-        "win_rate": 51.7,
-        "pick_rate": 13.5
       },
       "Clove": {
         "win_rate": 51.6,
         "pick_rate": 12.7
       },
+      "Jett": {
+        "win_rate": 51.6,
+        "pick_rate": 13.5
+      },
       "Chamber": {
-        "win_rate": 51.3,
-        "pick_rate": 14.0
+        "win_rate": 51.1,
+        "pick_rate": 13.9
+      },
+      "Harbor": {
+        "win_rate": 50.3,
+        "pick_rate": 1.0
       },
       "Cypher": {
-        "win_rate": 50.5,
-        "pick_rate": 1.8
-      },
-      "Iso": {
         "win_rate": 50.2,
         "pick_rate": 1.8
       },
-      "Astra": {
+      "Iso": {
         "win_rate": 50.0,
+        "pick_rate": 1.8
+      },
+      "Astra": {
+        "win_rate": 49.8,
         "pick_rate": 2.9
       },
       "Waylay": {
-        "win_rate": 49.6,
+        "win_rate": 49.5,
         "pick_rate": 4.8
-      },
-      "Omen": {
-        "win_rate": 49.6,
-        "pick_rate": 2.3
       },
       "Yoru": {
         "win_rate": 48.7,
         "pick_rate": 3.7
       },
-      "Reyna": {
+      "Omen": {
         "win_rate": 48.7,
+        "pick_rate": 2.3
+      },
+      "Reyna": {
+        "win_rate": 48.6,
         "pick_rate": 5.5
       },
       "Neon": {
-        "win_rate": 48.4,
+        "win_rate": 48.6,
         "pick_rate": 3.6
       },
       "Hush": {
-        "win_rate": 47.8,
+        "win_rate": 47.5,
         "pick_rate": 8.8
       },
       "Phoenix": {
-        "win_rate": 45.2,
+        "win_rate": 45.6,
         "pick_rate": 1.4
       },
       "Miks": {
@@ -216,82 +220,78 @@
         "pick_rate": 0.1
       },
       "Deadlock": {
-        "win_rate": 51.9,
+        "win_rate": 51.2,
         "pick_rate": 0.4
       },
-      "Harbor": {
-        "win_rate": 51.1,
-        "pick_rate": 1.0
-      },
       "Veto": {
+        "win_rate": 50.6,
+        "pick_rate": 0.4
+      },
+      "Breach": {
         "win_rate": 50.0,
-        "pick_rate": 0.5
+        "pick_rate": 0.2
       },
       "Raze": {
         "win_rate": 49.3,
         "pick_rate": 0.4
       },
-      "Breach": {
-        "win_rate": 48.8,
-        "pick_rate": 0.2
-      },
       "Gekko": {
-        "win_rate": 46.9,
+        "win_rate": 47.1,
         "pick_rate": 0.3
       },
-      "Viper": {
-        "win_rate": 44.4,
-        "pick_rate": 0.1
-      },
-      "Sage": {
-        "win_rate": 44.1,
-        "pick_rate": 0.9
+      "Skye": {
+        "win_rate": 44.7,
+        "pick_rate": 0.4
       },
       "Tejo": {
         "win_rate": 43.5,
         "pick_rate": 0.3
       },
-      "Skye": {
-        "win_rate": 43.1,
-        "pick_rate": 0.4
+      "Sage": {
+        "win_rate": 43.5,
+        "pick_rate": 0.9
       },
       "KAY/O": {
-        "win_rate": 41.1,
+        "win_rate": 41.3,
         "pick_rate": 0.4
       },
-      "Fade": {
-        "win_rate": 40.0,
-        "pick_rate": 0.6
-      },
       "Brimstone": {
-        "win_rate": 38.6,
+        "win_rate": 40.0,
         "pick_rate": 0.2
+      },
+      "Viper": {
+        "win_rate": 40.0,
+        "pick_rate": 0.1
+      },
+      "Fade": {
+        "win_rate": 39.6,
+        "pick_rate": 0.6
       }
     },
     "Lotus": {
       "Cypher": {
-        "win_rate": 54.5,
-        "pick_rate": 1.2
-      },
-      "Waylay": {
-        "win_rate": 52.6,
-        "pick_rate": 1.9
+        "win_rate": 54.6,
+        "pick_rate": 1.3
       },
       "Clove": {
         "win_rate": 52.5,
         "pick_rate": 14.7
       },
+      "Waylay": {
+        "win_rate": 52.3,
+        "pick_rate": 1.9
+      },
       "Raze": {
-        "win_rate": 51.6,
+        "win_rate": 51.9,
         "pick_rate": 5.3
       },
-      "Neon": {
-        "win_rate": 51.2,
-        "pick_rate": 8.5
-      },
       "Fade": {
-        "win_rate": 51.2,
+        "win_rate": 51.4,
         "pick_rate": 14.3
+      },
+      "Neon": {
+        "win_rate": 51.3,
+        "pick_rate": 8.6
       },
       "Skye": {
         "win_rate": 50.8,
@@ -303,58 +303,58 @@
       },
       "Reyna": {
         "win_rate": 49.7,
-        "pick_rate": 5.1
+        "pick_rate": 5.0
       },
       "Hush": {
         "win_rate": 49.5,
         "pick_rate": 9.2
       },
-      "Vyse": {
-        "win_rate": 49.3,
-        "pick_rate": 2.5
-      },
       "Iso": {
-        "win_rate": 49.0,
+        "win_rate": 49.2,
         "pick_rate": 1.4
       },
+      "Vyse": {
+        "win_rate": 49.1,
+        "pick_rate": 2.5
+      },
       "Jett": {
-        "win_rate": 47.8,
+        "win_rate": 48.0,
         "pick_rate": 7.6
       },
       "Yoru": {
-        "win_rate": 46.1,
+        "win_rate": 46.6,
         "pick_rate": 1.7
       },
       "Phoenix": {
-        "win_rate": 46.1,
+        "win_rate": 46.6,
         "pick_rate": 1.8
       },
       "Omen": {
-        "win_rate": 44.3,
-        "pick_rate": 3.6
+        "win_rate": 44.2,
+        "pick_rate": 3.5
       },
       "Astra": {
         "win_rate": 60.0,
         "pick_rate": 0.2
       },
-      "Deadlock": {
-        "win_rate": 55.4,
-        "pick_rate": 0.4
-      },
       "Viper": {
         "win_rate": 54.9,
-        "pick_rate": 0.9
+        "pick_rate": 0.8
       },
-      "Sova": {
+      "Deadlock": {
         "win_rate": 54.5,
-        "pick_rate": 0.7
+        "pick_rate": 0.4
       },
       "Sage": {
-        "win_rate": 54.1,
+        "win_rate": 53.8,
         "pick_rate": 1.0
       },
+      "Sova": {
+        "win_rate": 53.6,
+        "pick_rate": 0.7
+      },
       "Killjoy": {
-        "win_rate": 52.5,
+        "win_rate": 52.9,
         "pick_rate": 0.6
       },
       "Brimstone": {
@@ -370,12 +370,16 @@
         "pick_rate": 0.6
       },
       "Miks": {
-        "win_rate": 47.7,
+        "win_rate": 48.3,
         "pick_rate": 0.5
       },
       "Gekko": {
-        "win_rate": 46.7,
+        "win_rate": 45.9,
         "pick_rate": 0.3
+      },
+      "Tejo": {
+        "win_rate": 44.1,
+        "pick_rate": 0.4
       },
       "KAY/O": {
         "win_rate": 44.0,
@@ -384,128 +388,124 @@
       "Veto": {
         "win_rate": 43.3,
         "pick_rate": 0.3
-      },
-      "Tejo": {
-        "win_rate": 43.3,
-        "pick_rate": 0.4
       }
     },
     "Sunset": {
       "Cypher": {
-        "win_rate": 54.1,
+        "win_rate": 54.4,
         "pick_rate": 4.4
       },
       "Neon": {
         "win_rate": 53.5,
-        "pick_rate": 9.7
+        "pick_rate": 9.6
       },
       "Clove": {
         "win_rate": 52.2,
         "pick_rate": 15.4
       },
       "Sova": {
-        "win_rate": 51.9,
+        "win_rate": 52.0,
         "pick_rate": 13.2
       },
       "Phoenix": {
-        "win_rate": 51.7,
-        "pick_rate": 4.5
+        "win_rate": 51.4,
+        "pick_rate": 4.6
       },
       "Jett": {
-        "win_rate": 51.6,
+        "win_rate": 51.4,
         "pick_rate": 7.7
       },
       "Yoru": {
         "win_rate": 50.9,
-        "pick_rate": 1.9
+        "pick_rate": 1.8
       },
       "Sage": {
-        "win_rate": 50.5,
+        "win_rate": 50.3,
         "pick_rate": 1.8
       },
       "Raze": {
-        "win_rate": 50.1,
+        "win_rate": 49.9,
         "pick_rate": 2.2
-      },
-      "Fade": {
-        "win_rate": 49.7,
-        "pick_rate": 2.9
       },
       "Hush": {
         "win_rate": 49.4,
-        "pick_rate": 8.1
+        "pick_rate": 8.0
+      },
+      "Fade": {
+        "win_rate": 49.3,
+        "pick_rate": 2.9
       },
       "Chamber": {
-        "win_rate": 49.1,
-        "pick_rate": 12.0
+        "win_rate": 49.0,
+        "pick_rate": 12.1
       },
       "Reyna": {
-        "win_rate": 48.3,
+        "win_rate": 48.8,
         "pick_rate": 5.2
       },
       "Omen": {
-        "win_rate": 47.2,
+        "win_rate": 47.7,
         "pick_rate": 3.0
       },
       "Waylay": {
-        "win_rate": 45.6,
+        "win_rate": 46.3,
         "pick_rate": 1.6
       },
       "Veto": {
-        "win_rate": 59.4,
+        "win_rate": 58.0,
         "pick_rate": 0.4
       },
       "Vyse": {
-        "win_rate": 55.6,
+        "win_rate": 56.3,
         "pick_rate": 1.0
       },
       "Iso": {
-        "win_rate": 54.5,
+        "win_rate": 55.3,
         "pick_rate": 0.9
       },
-      "Viper": {
-        "win_rate": 50.0,
-        "pick_rate": 0.1
-      },
-      "Brimstone": {
-        "win_rate": 48.4,
-        "pick_rate": 0.4
-      },
-      "Skye": {
-        "win_rate": 48.4,
-        "pick_rate": 0.7
-      },
       "Deadlock": {
-        "win_rate": 47.8,
+        "win_rate": 48.9,
         "pick_rate": 0.5
       },
       "KAY/O": {
-        "win_rate": 47.6,
+        "win_rate": 48.5,
         "pick_rate": 0.4
       },
+      "Skye": {
+        "win_rate": 48.0,
+        "pick_rate": 0.7
+      },
+      "Brimstone": {
+        "win_rate": 47.6,
+        "pick_rate": 0.3
+      },
       "Gekko": {
-        "win_rate": 46.5,
+        "win_rate": 47.3,
         "pick_rate": 0.4
+      },
+      "Viper": {
+        "win_rate": 47.1,
+        "pick_rate": 0.1
       },
       "Tejo": {
         "win_rate": 45.5,
         "pick_rate": 0.3
       },
-      "Breach": {
-        "win_rate": 44.9,
-        "pick_rate": 0.4
-      },
       "Harbor": {
-        "win_rate": 44.4,
+        "win_rate": 45.0,
         "pick_rate": 0.1
       },
-      "Killjoy": {
-        "win_rate": 42.9,
-        "pick_rate": 0.2
+      "Breach": {
+        "win_rate": 43.8,
+        "pick_rate": 0.4
       },
       "Miks": {
-        "win_rate": 41.7,
+        "win_rate": 41.9,
         "pick_rate": 0.6
+      },
+      "Killjoy": {
+        "win_rate": 41.4,
+        "pick_rate": 0.2
       },
       "Astra": {
         "win_rate": 40.0,
@@ -514,36 +514,36 @@
     },
     "Summit": {
       "Cypher": {
-        "win_rate": 57.9,
+        "win_rate": 58.0,
         "pick_rate": 3.9
       },
       "Phoenix": {
-        "win_rate": 53.0,
+        "win_rate": 52.9,
         "pick_rate": 4.3
       },
       "Neon": {
-        "win_rate": 52.0,
+        "win_rate": 52.1,
         "pick_rate": 8.1
       },
       "Clove": {
-        "win_rate": 51.4,
+        "win_rate": 51.2,
         "pick_rate": 15.3
       },
-      "Yoru": {
-        "win_rate": 50.7,
-        "pick_rate": 1.9
-      },
-      "Sova": {
-        "win_rate": 50.7,
-        "pick_rate": 1.9
+      "Waylay": {
+        "win_rate": 51.0,
+        "pick_rate": 2.5
       },
       "Jett": {
-        "win_rate": 50.7,
-        "pick_rate": 8.6
+        "win_rate": 50.8,
+        "pick_rate": 8.5
       },
-      "Waylay": {
-        "win_rate": 50.5,
-        "pick_rate": 2.5
+      "Sova": {
+        "win_rate": 50.6,
+        "pick_rate": 1.9
+      },
+      "Yoru": {
+        "win_rate": 50.4,
+        "pick_rate": 1.9
       },
       "Sage": {
         "win_rate": 49.7,
@@ -554,15 +554,15 @@
         "pick_rate": 13.6
       },
       "Chamber": {
-        "win_rate": 48.4,
-        "pick_rate": 12.4
+        "win_rate": 48.6,
+        "pick_rate": 12.5
       },
       "Hush": {
-        "win_rate": 47.8,
-        "pick_rate": 8.8
+        "win_rate": 48.0,
+        "pick_rate": 8.7
       },
       "Reyna": {
-        "win_rate": 45.7,
+        "win_rate": 45.8,
         "pick_rate": 5.5
       },
       "Omen": {
@@ -570,11 +570,11 @@
         "pick_rate": 2.2
       },
       "Raze": {
-        "win_rate": 55.1,
+        "win_rate": 55.0,
         "pick_rate": 0.7
       },
       "Brimstone": {
-        "win_rate": 52.3,
+        "win_rate": 52.7,
         "pick_rate": 0.5
       },
       "Veto": {
@@ -586,7 +586,7 @@
         "pick_rate": 0.8
       },
       "Deadlock": {
-        "win_rate": 50.6,
+        "win_rate": 50.0,
         "pick_rate": 0.5
       },
       "Viper": {
@@ -594,153 +594,153 @@
         "pick_rate": 0.1
       },
       "Miks": {
-        "win_rate": 48.9,
+        "win_rate": 49.5,
         "pick_rate": 0.5
       },
       "Harbor": {
-        "win_rate": 46.7,
+        "win_rate": 47.2,
         "pick_rate": 0.7
-      },
-      "Vyse": {
-        "win_rate": 46.3,
-        "pick_rate": 0.8
       },
       "Breach": {
         "win_rate": 45.9,
         "pick_rate": 0.2
       },
+      "Vyse": {
+        "win_rate": 45.7,
+        "pick_rate": 0.8
+      },
       "Killjoy": {
-        "win_rate": 45.6,
+        "win_rate": 44.1,
         "pick_rate": 0.3
       },
       "Skye": {
-        "win_rate": 43.6,
+        "win_rate": 43.8,
         "pick_rate": 0.8
       },
       "Tejo": {
-        "win_rate": 41.8,
+        "win_rate": 42.0,
         "pick_rate": 0.4
       },
       "Astra": {
-        "win_rate": 40.8,
+        "win_rate": 40.0,
         "pick_rate": 0.4
       },
       "Gekko": {
         "win_rate": 40.0,
-        "pick_rate": 0.3
+        "pick_rate": 0.2
       },
       "KAY/O": {
-        "win_rate": 38.0,
+        "win_rate": 37.5,
         "pick_rate": 0.4
       }
     },
     "Corrode": {
       "Neon": {
-        "win_rate": 55.2,
-        "pick_rate": 6.7
+        "win_rate": 55.1,
+        "pick_rate": 6.8
       },
       "Vyse": {
-        "win_rate": 52.8,
+        "win_rate": 52.4,
         "pick_rate": 3.6
       },
       "Clove": {
-        "win_rate": 51.8,
-        "pick_rate": 15.5
-      },
-      "Sage": {
-        "win_rate": 51.6,
-        "pick_rate": 1.8
+        "win_rate": 51.9,
+        "pick_rate": 15.4
       },
       "Fade": {
         "win_rate": 51.2,
-        "pick_rate": 14.4
+        "pick_rate": 14.5
       },
-      "Waylay": {
-        "win_rate": 50.5,
-        "pick_rate": 5.5
+      "Sage": {
+        "win_rate": 51.1,
+        "pick_rate": 1.8
       },
       "Yoru": {
-        "win_rate": 50.4,
+        "win_rate": 50.8,
         "pick_rate": 2.7
+      },
+      "Waylay": {
+        "win_rate": 50.6,
+        "pick_rate": 5.5
       },
       "Hush": {
         "win_rate": 49.4,
-        "pick_rate": 9.1
+        "pick_rate": 9.0
       },
       "Phoenix": {
-        "win_rate": 49.0,
+        "win_rate": 49.3,
         "pick_rate": 3.2
       },
-      "Chamber": {
-        "win_rate": 48.8,
-        "pick_rate": 11.4
-      },
       "Reyna": {
-        "win_rate": 48.7,
+        "win_rate": 49.0,
         "pick_rate": 5.8
       },
+      "Chamber": {
+        "win_rate": 48.6,
+        "pick_rate": 11.4
+      },
+      "Cypher": {
+        "win_rate": 48.0,
+        "pick_rate": 1.5
+      },
       "Sova": {
-        "win_rate": 48.2,
+        "win_rate": 47.9,
         "pick_rate": 1.4
       },
       "Jett": {
         "win_rate": 47.7,
-        "pick_rate": 7.4
-      },
-      "Cypher": {
-        "win_rate": 47.5,
-        "pick_rate": 1.5
+        "pick_rate": 7.5
       },
       "Omen": {
         "win_rate": 45.1,
         "pick_rate": 3.0
       },
       "Deadlock": {
-        "win_rate": 50.0,
+        "win_rate": 51.3,
         "pick_rate": 0.9
       },
       "Tejo": {
         "win_rate": 50.0,
         "pick_rate": 0.3
       },
+      "Veto": {
+        "win_rate": 49.0,
+        "pick_rate": 0.6
+      },
       "Astra": {
         "win_rate": 48.8,
         "pick_rate": 0.2
       },
-      "Brimstone": {
-        "win_rate": 48.1,
-        "pick_rate": 0.4
-      },
-      "Veto": {
-        "win_rate": 48.0,
-        "pick_rate": 0.6
-      },
-      "Iso": {
-        "win_rate": 48.0,
-        "pick_rate": 0.8
-      },
       "Raze": {
-        "win_rate": 47.2,
+        "win_rate": 47.7,
         "pick_rate": 0.6
       },
       "Miks": {
-        "win_rate": 46.3,
+        "win_rate": 47.6,
         "pick_rate": 0.4
       },
-      "Skye": {
-        "win_rate": 45.9,
-        "pick_rate": 0.6
+      "Brimstone": {
+        "win_rate": 47.6,
+        "pick_rate": 0.4
+      },
+      "Iso": {
+        "win_rate": 47.4,
+        "pick_rate": 0.8
       },
       "Gekko": {
         "win_rate": 45.2,
         "pick_rate": 0.2
       },
+      "Skye": {
+        "win_rate": 43.9,
+        "pick_rate": 0.6
+      },
       "Viper": {
-        "win_rate": 43.4,
+        "win_rate": 43.0,
         "pick_rate": 0.8
       },
       "KAY/O": {
-        "win_rate": 41.7,
+        "win_rate": 41.1,
         "pick_rate": 0.4
       },
       "Killjoy": {
@@ -752,41 +752,41 @@
         "pick_rate": 0.2
       },
       "Breach": {
-        "win_rate": 34.3,
+        "win_rate": 33.3,
         "pick_rate": 0.2
       }
     },
     "Haven": {
       "Waylay": {
-        "win_rate": 55.3,
+        "win_rate": 54.9,
         "pick_rate": 1.1
       },
-      "Yoru": {
+      "Killjoy": {
         "win_rate": 53.6,
+        "pick_rate": 1.8
+      },
+      "Yoru": {
+        "win_rate": 53.5,
         "pick_rate": 2.0
       },
       "Cypher": {
-        "win_rate": 53.0,
+        "win_rate": 53.1,
         "pick_rate": 5.8
       },
-      "Killjoy": {
-        "win_rate": 52.8,
-        "pick_rate": 1.7
-      },
-      "Jett": {
-        "win_rate": 51.5,
-        "pick_rate": 12.3
-      },
-      "Sova": {
-        "win_rate": 51.4,
-        "pick_rate": 15.7
-      },
       "Neon": {
-        "win_rate": 51.2,
+        "win_rate": 51.4,
         "pick_rate": 7.5
       },
-      "Phoenix": {
+      "Sova": {
+        "win_rate": 51.3,
+        "pick_rate": 15.7
+      },
+      "Jett": {
         "win_rate": 51.1,
+        "pick_rate": 12.4
+      },
+      "Phoenix": {
+        "win_rate": 50.9,
         "pick_rate": 6.4
       },
       "Clove": {
@@ -794,15 +794,15 @@
         "pick_rate": 15.6
       },
       "Chamber": {
-        "win_rate": 50.7,
+        "win_rate": 50.8,
         "pick_rate": 9.4
       },
       "Hush": {
-        "win_rate": 50.3,
+        "win_rate": 50.2,
         "pick_rate": 7.2
       },
       "Reyna": {
-        "win_rate": 49.6,
+        "win_rate": 49.5,
         "pick_rate": 5.3
       },
       "Omen": {
@@ -810,32 +810,36 @@
         "pick_rate": 3.7
       },
       "Viper": {
-        "win_rate": 63.0,
+        "win_rate": 64.3,
         "pick_rate": 0.2
       },
       "Tejo": {
-        "win_rate": 59.4,
+        "win_rate": 58.8,
         "pick_rate": 0.2
       },
       "Breach": {
-        "win_rate": 58.5,
+        "win_rate": 58.1,
         "pick_rate": 0.2
       },
-      "Astra": {
-        "win_rate": 53.6,
+      "Vyse": {
+        "win_rate": 55.6,
         "pick_rate": 0.2
       },
       "Iso": {
-        "win_rate": 53.5,
+        "win_rate": 54.2,
         "pick_rate": 0.7
       },
-      "Vyse": {
-        "win_rate": 52.9,
+      "Astra": {
+        "win_rate": 53.3,
         "pick_rate": 0.2
       },
       "Gekko": {
         "win_rate": 51.7,
         "pick_rate": 0.2
+      },
+      "Sage": {
+        "win_rate": 50.3,
+        "pick_rate": 0.9
       },
       "Deadlock": {
         "win_rate": 50.0,
@@ -845,24 +849,20 @@
         "win_rate": 49.2,
         "pick_rate": 0.4
       },
-      "Sage": {
-        "win_rate": 49.1,
-        "pick_rate": 0.9
-      },
       "Fade": {
-        "win_rate": 49.0,
-        "pick_rate": 0.6
-      },
-      "Raze": {
-        "win_rate": 46.5,
+        "win_rate": 48.5,
         "pick_rate": 0.6
       },
       "Skye": {
-        "win_rate": 45.8,
+        "win_rate": 46.3,
+        "pick_rate": 0.6
+      },
+      "Raze": {
+        "win_rate": 45.7,
         "pick_rate": 0.6
       },
       "Veto": {
-        "win_rate": 43.5,
+        "win_rate": 44.9,
         "pick_rate": 0.3
       },
       "Harbor": {
@@ -870,7 +870,7 @@
         "pick_rate": 0.1
       },
       "Brimstone": {
-        "win_rate": 38.3,
+        "win_rate": 37.7,
         "pick_rate": 0.3
       },
       "Miks": {

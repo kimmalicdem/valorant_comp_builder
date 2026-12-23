@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "agents": [
   {
    "name": "Astra",
@@ -1340,7 +1340,7 @@
   }
  ],
  "meta": {
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "series": "MetaBot.GG · V26 Act 6 ranked (patch 13.11)",
   "note": "Win and pick rates from MetaBot.GG competitive matches. The map pool is detected automatically: maps outside the current rotation have no fresh stats.",
   "active_maps": [
@@ -1359,82 +1359,74 @@
     "tiers": {
      "S": [
       {
-       "name": "Gekko",
-       "win_rate": 61.7,
-       "pick_rate": 0.3,
-       "composite": 61.9,
-       "on_meta": true,
-       "meta_pick": true
-      },
-      {
        "name": "Clove",
-       "win_rate": 52.2,
+       "win_rate": 52.3,
        "pick_rate": 14.7,
-       "composite": 60.2,
+       "composite": 60.3,
        "on_meta": true,
        "meta_pick": true
       },
       {
-       "name": "Brimstone",
-       "win_rate": 54.3,
-       "pick_rate": 3.5,
-       "composite": 59.2,
+       "name": "Gekko",
+       "win_rate": 60.0,
+       "pick_rate": 0.3,
+       "composite": 60.2,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Yoru",
        "win_rate": 54.0,
-       "pick_rate": 3.8,
-       "composite": 59.1,
-       "on_meta": true,
-       "meta_pick": true
-      },
-      {
-       "name": "Raze",
-       "win_rate": 51.8,
-       "pick_rate": 7.8,
+       "pick_rate": 3.7,
        "composite": 59.0,
        "on_meta": true,
        "meta_pick": true
       },
       {
-       "name": "Neon",
-       "win_rate": 53.1,
-       "pick_rate": 4.0,
-       "composite": 58.3,
+       "name": "Raze",
+       "win_rate": 51.7,
+       "pick_rate": 7.8,
+       "composite": 58.9,
+       "on_meta": true,
+       "meta_pick": true
+      },
+      {
+       "name": "Brimstone",
+       "win_rate": 53.8,
+       "pick_rate": 3.5,
+       "composite": 58.7,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Cypher",
-       "win_rate": 52.9,
+       "win_rate": 53.3,
        "pick_rate": 3.2,
-       "composite": 57.6,
+       "composite": 58.0,
+       "on_meta": true,
+       "meta_pick": true
+      },
+      {
+       "name": "Neon",
+       "win_rate": 52.6,
+       "pick_rate": 4.0,
+       "composite": 57.8,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Skye",
-       "win_rate": 50.0,
+       "win_rate": 50.1,
        "pick_rate": 8.5,
-       "composite": 57.6,
+       "composite": 57.7,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Reyna",
-       "win_rate": 51.2,
+       "win_rate": 51.0,
        "pick_rate": 5.3,
-       "composite": 57.1,
-       "on_meta": true,
-       "meta_pick": true
-      },
-      {
-       "name": "Hush",
-       "win_rate": 48.6,
-       "pick_rate": 8.5,
-       "composite": 56.2,
+       "composite": 56.9,
        "on_meta": true,
        "meta_pick": true
       },
@@ -1447,9 +1439,17 @@
        "meta_pick": true
       },
       {
+       "name": "Hush",
+       "win_rate": 48.5,
+       "pick_rate": 8.5,
+       "composite": 56.1,
+       "on_meta": true,
+       "meta_pick": true
+      },
+      {
        "name": "Chamber",
-       "win_rate": 49.2,
-       "pick_rate": 12.5,
+       "win_rate": 49.3,
+       "pick_rate": 12.4,
        "composite": 56.0,
        "on_meta": true,
        "meta_pick": true
@@ -1457,26 +1457,26 @@
      ],
      "A": [
       {
-       "name": "Sage",
-       "win_rate": 52.3,
-       "pick_rate": 1.1,
-       "composite": 55.9,
+       "name": "Phoenix",
+       "win_rate": 51.4,
+       "pick_rate": 2.3,
+       "composite": 55.7,
        "on_meta": true,
        "meta_pick": true
       },
       {
-       "name": "Phoenix",
-       "win_rate": 51.2,
-       "pick_rate": 2.3,
-       "composite": 55.5,
+       "name": "Sage",
+       "win_rate": 52.0,
+       "pick_rate": 1.1,
+       "composite": 55.6,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Sova",
-       "win_rate": 50.6,
+       "win_rate": 50.3,
        "pick_rate": 0.9,
-       "composite": 54.1,
+       "composite": 53.8,
        "on_meta": true,
        "meta_pick": true
       },
@@ -1490,17 +1490,17 @@
       },
       {
        "name": "Waylay",
-       "win_rate": 51.2,
+       "win_rate": 51.5,
        "pick_rate": 2.8,
-       "composite": 52.7,
+       "composite": 53.0,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Jett",
-       "win_rate": 48.1,
-       "pick_rate": 7.6,
-       "composite": 52.2,
+       "win_rate": 47.9,
+       "pick_rate": 7.7,
+       "composite": 52.1,
        "on_meta": true,
        "meta_pick": true
       }
@@ -1508,33 +1508,33 @@
      "B": [
       {
        "name": "Deadlock",
-       "win_rate": 51.0,
+       "win_rate": 51.2,
        "pick_rate": 1.2,
-       "composite": 51.7,
+       "composite": 51.9,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "Viper",
-       "win_rate": 49.7,
+       "win_rate": 50.3,
        "pick_rate": 1.6,
-       "composite": 50.6,
-       "on_meta": false,
-       "meta_pick": false
-      },
-      {
-       "name": "Miks",
-       "win_rate": 49.0,
-       "pick_rate": 0.5,
-       "composite": 49.3,
+       "composite": 51.2,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "Vyse",
-       "win_rate": 48.9,
+       "win_rate": 50.0,
        "pick_rate": 0.3,
-       "composite": 49.1,
+       "composite": 50.2,
+       "on_meta": false,
+       "meta_pick": false
+      },
+      {
+       "name": "Miks",
+       "win_rate": 49.5,
+       "pick_rate": 0.5,
+       "composite": 49.8,
        "on_meta": false,
        "meta_pick": false
       }
@@ -1542,17 +1542,17 @@
      "C": [
       {
        "name": "Veto",
-       "win_rate": 48.1,
-       "pick_rate": 0.4,
-       "composite": 48.3,
+       "win_rate": 47.6,
+       "pick_rate": 0.5,
+       "composite": 47.9,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "Omen",
-       "win_rate": 43.4,
+       "win_rate": 43.6,
        "pick_rate": 0.6,
-       "composite": 46.7,
+       "composite": 46.9,
        "on_meta": false,
        "meta_pick": true
       },
@@ -1567,7 +1567,7 @@
       {
        "name": "Astra",
        "win_rate": 40.7,
-       "pick_rate": 0.2,
+       "pick_rate": 0.1,
        "composite": 43.8,
        "on_meta": false,
        "meta_pick": true
@@ -1582,17 +1582,17 @@
       },
       {
        "name": "Breach",
-       "win_rate": 38.5,
+       "win_rate": 39.0,
        "pick_rate": 0.2,
-       "composite": 41.6,
+       "composite": 42.1,
        "on_meta": false,
        "meta_pick": true
       },
       {
        "name": "Killjoy",
-       "win_rate": 37.7,
+       "win_rate": 38.9,
        "pick_rate": 0.3,
-       "composite": 40.9,
+       "composite": 42.1,
        "on_meta": false,
        "meta_pick": true
       },
@@ -1614,17 +1614,17 @@
      "S": [
       {
        "name": "Jett",
-       "win_rate": 51.7,
+       "win_rate": 51.6,
        "pick_rate": 13.5,
-       "composite": 61.6,
+       "composite": 61.5,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Chamber",
-       "win_rate": 51.3,
-       "pick_rate": 14.0,
-       "composite": 61.5,
+       "win_rate": 51.1,
+       "pick_rate": 13.9,
+       "composite": 61.2,
        "on_meta": true,
        "meta_pick": true
       },
@@ -1638,9 +1638,9 @@
       },
       {
        "name": "Sova",
-       "win_rate": 52.3,
+       "win_rate": 52.4,
        "pick_rate": 15.6,
-       "composite": 60.3,
+       "composite": 60.4,
        "on_meta": true,
        "meta_pick": true
       },
@@ -1654,51 +1654,51 @@
       },
       {
        "name": "Vyse",
-       "win_rate": 52.5,
+       "win_rate": 52.7,
        "pick_rate": 1.2,
-       "composite": 56.1,
+       "composite": 56.3,
        "on_meta": true,
        "meta_pick": true
       }
      ],
      "A": [
       {
-       "name": "Hush",
-       "win_rate": 47.8,
-       "pick_rate": 8.8,
-       "composite": 55.3,
+       "name": "Waylay",
+       "win_rate": 49.5,
+       "pick_rate": 4.8,
+       "composite": 55.0,
        "on_meta": true,
        "meta_pick": true
       },
       {
-       "name": "Waylay",
-       "win_rate": 49.6,
-       "pick_rate": 4.8,
-       "composite": 55.1,
+       "name": "Hush",
+       "win_rate": 47.5,
+       "pick_rate": 8.8,
+       "composite": 55.0,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Deadlock",
-       "win_rate": 51.9,
+       "win_rate": 51.2,
        "pick_rate": 0.4,
-       "composite": 55.1,
-       "on_meta": true,
-       "meta_pick": true
-      },
-      {
-       "name": "Omen",
-       "win_rate": 49.6,
-       "pick_rate": 2.3,
-       "composite": 53.8,
+       "composite": 54.4,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Veto",
-       "win_rate": 50.0,
-       "pick_rate": 0.5,
-       "composite": 53.3,
+       "win_rate": 50.6,
+       "pick_rate": 0.4,
+       "composite": 53.8,
+       "on_meta": true,
+       "meta_pick": true
+      },
+      {
+       "name": "Omen",
+       "win_rate": 48.7,
+       "pick_rate": 2.3,
+       "composite": 52.9,
        "on_meta": true,
        "meta_pick": true
       },
@@ -1713,42 +1713,42 @@
      ],
      "B": [
       {
-       "name": "Harbor",
-       "win_rate": 51.1,
-       "pick_rate": 1.0,
-       "composite": 51.6,
-       "on_meta": false,
-       "meta_pick": false
-      },
-      {
-       "name": "Astra",
-       "win_rate": 50.0,
-       "pick_rate": 2.9,
-       "composite": 51.5,
-       "on_meta": false,
-       "meta_pick": false
-      },
-      {
        "name": "Reyna",
-       "win_rate": 48.7,
+       "win_rate": 48.6,
        "pick_rate": 5.5,
-       "composite": 51.5,
-       "on_meta": false,
-       "meta_pick": false
-      },
-      {
-       "name": "Cypher",
-       "win_rate": 50.5,
-       "pick_rate": 1.8,
        "composite": 51.4,
        "on_meta": false,
        "meta_pick": false
       },
       {
-       "name": "Iso",
+       "name": "Astra",
+       "win_rate": 49.8,
+       "pick_rate": 2.9,
+       "composite": 51.3,
+       "on_meta": false,
+       "meta_pick": false
+      },
+      {
+       "name": "Cypher",
        "win_rate": 50.2,
        "pick_rate": 1.8,
        "composite": 51.1,
+       "on_meta": false,
+       "meta_pick": false
+      },
+      {
+       "name": "Iso",
+       "win_rate": 50.0,
+       "pick_rate": 1.8,
+       "composite": 50.9,
+       "on_meta": false,
+       "meta_pick": false
+      },
+      {
+       "name": "Harbor",
+       "win_rate": 50.3,
+       "pick_rate": 1.0,
+       "composite": 50.8,
        "on_meta": false,
        "meta_pick": false
       },
@@ -1762,9 +1762,17 @@
       },
       {
        "name": "Neon",
-       "win_rate": 48.4,
+       "win_rate": 48.6,
        "pick_rate": 3.6,
-       "composite": 50.2,
+       "composite": 50.4,
+       "on_meta": false,
+       "meta_pick": false
+      },
+      {
+       "name": "Breach",
+       "win_rate": 50.0,
+       "pick_rate": 0.2,
+       "composite": 50.1,
        "on_meta": false,
        "meta_pick": false
       },
@@ -1779,26 +1787,10 @@
      ],
      "C": [
       {
-       "name": "Breach",
-       "win_rate": 48.8,
-       "pick_rate": 0.2,
-       "composite": 48.9,
-       "on_meta": false,
-       "meta_pick": false
-      },
-      {
-       "name": "Viper",
-       "win_rate": 44.4,
-       "pick_rate": 0.1,
-       "composite": 47.5,
-       "on_meta": false,
-       "meta_pick": true
-      },
-      {
        "name": "Gekko",
-       "win_rate": 46.9,
+       "win_rate": 47.1,
        "pick_rate": 0.3,
-       "composite": 47.1,
+       "composite": 47.3,
        "on_meta": false,
        "meta_pick": false
       },
@@ -1812,49 +1804,57 @@
       },
       {
        "name": "Phoenix",
-       "win_rate": 45.2,
+       "win_rate": 45.6,
        "pick_rate": 1.4,
-       "composite": 45.9,
-       "on_meta": false,
-       "meta_pick": false
-      },
-      {
-       "name": "Sage",
-       "win_rate": 44.1,
-       "pick_rate": 0.9,
-       "composite": 44.6,
+       "composite": 46.3,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "Skye",
-       "win_rate": 43.1,
+       "win_rate": 44.7,
        "pick_rate": 0.4,
-       "composite": 43.3,
+       "composite": 44.9,
        "on_meta": false,
        "meta_pick": false
       },
       {
-       "name": "Fade",
+       "name": "Sage",
+       "win_rate": 43.5,
+       "pick_rate": 0.9,
+       "composite": 44.0,
+       "on_meta": false,
+       "meta_pick": false
+      },
+      {
+       "name": "Viper",
        "win_rate": 40.0,
+       "pick_rate": 0.1,
+       "composite": 43.1,
+       "on_meta": false,
+       "meta_pick": true
+      },
+      {
+       "name": "Fade",
+       "win_rate": 39.6,
        "pick_rate": 0.6,
-       "composite": 43.3,
+       "composite": 42.9,
        "on_meta": false,
        "meta_pick": true
       },
       {
        "name": "KAY/O",
-       "win_rate": 41.1,
+       "win_rate": 41.3,
        "pick_rate": 0.4,
-       "composite": 41.3,
+       "composite": 41.5,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "Brimstone",
-       "win_rate": 38.6,
+       "win_rate": 40.0,
        "pick_rate": 0.2,
-       "composite": 38.7,
+       "composite": 40.1,
        "on_meta": false,
        "meta_pick": false
       }
@@ -1884,9 +1884,9 @@
       },
       {
        "name": "Fade",
-       "win_rate": 51.2,
+       "win_rate": 51.4,
        "pick_rate": 14.3,
-       "composite": 62.0,
+       "composite": 62.2,
        "on_meta": true,
        "meta_pick": true
       },
@@ -1899,68 +1899,68 @@
        "meta_pick": true
       },
       {
-       "name": "Deadlock",
-       "win_rate": 55.4,
-       "pick_rate": 0.4,
-       "composite": 58.6,
+       "name": "Cypher",
+       "win_rate": 54.6,
+       "pick_rate": 1.3,
+       "composite": 58.3,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Viper",
        "win_rate": 54.9,
-       "pick_rate": 0.9,
-       "composite": 58.4,
+       "pick_rate": 0.8,
+       "composite": 58.3,
        "on_meta": true,
        "meta_pick": true
       },
       {
-       "name": "Cypher",
+       "name": "Deadlock",
        "win_rate": 54.5,
-       "pick_rate": 1.2,
-       "composite": 58.2,
-       "on_meta": true,
-       "meta_pick": true
-      },
-      {
-       "name": "Sova",
-       "win_rate": 54.5,
-       "pick_rate": 0.7,
-       "composite": 57.9,
+       "pick_rate": 0.4,
+       "composite": 57.7,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Sage",
-       "win_rate": 54.1,
+       "win_rate": 53.8,
        "pick_rate": 1.0,
-       "composite": 57.6,
+       "composite": 57.3,
+       "on_meta": true,
+       "meta_pick": true
+      },
+      {
+       "name": "Sova",
+       "win_rate": 53.6,
+       "pick_rate": 0.7,
+       "composite": 57.0,
+       "on_meta": true,
+       "meta_pick": true
+      },
+      {
+       "name": "Killjoy",
+       "win_rate": 52.9,
+       "pick_rate": 0.6,
+       "composite": 56.2,
+       "on_meta": true,
+       "meta_pick": true
+      },
+      {
+       "name": "Neon",
+       "win_rate": 51.3,
+       "pick_rate": 8.6,
+       "composite": 56.0,
        "on_meta": true,
        "meta_pick": true
       }
      ],
      "A": [
       {
-       "name": "Neon",
-       "win_rate": 51.2,
-       "pick_rate": 8.5,
-       "composite": 55.8,
-       "on_meta": true,
-       "meta_pick": true
-      },
-      {
-       "name": "Killjoy",
-       "win_rate": 52.5,
-       "pick_rate": 0.6,
-       "composite": 55.8,
-       "on_meta": true,
-       "meta_pick": true
-      },
-      {
        "name": "Raze",
-       "win_rate": 51.6,
+       "win_rate": 51.9,
        "pick_rate": 5.3,
-       "composite": 54.5,
+       "composite": 54.8,
        "on_meta": true,
        "meta_pick": true
       },
@@ -1982,17 +1982,17 @@
       },
       {
        "name": "Vyse",
-       "win_rate": 49.3,
+       "win_rate": 49.1,
        "pick_rate": 2.5,
-       "composite": 53.7,
+       "composite": 53.5,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Waylay",
-       "win_rate": 52.6,
+       "win_rate": 52.3,
        "pick_rate": 1.9,
-       "composite": 53.6,
+       "composite": 53.3,
        "on_meta": true,
        "meta_pick": true
       },
@@ -2007,8 +2007,8 @@
       {
        "name": "Reyna",
        "win_rate": 49.7,
-       "pick_rate": 5.1,
-       "composite": 52.5,
+       "pick_rate": 5.0,
+       "composite": 52.4,
        "on_meta": true,
        "meta_pick": true
       },
@@ -2027,38 +2027,38 @@
        "composite": 52.2,
        "on_meta": true,
        "meta_pick": true
+      },
+      {
+       "name": "Jett",
+       "win_rate": 48.0,
+       "pick_rate": 7.6,
+       "composite": 52.1,
+       "on_meta": true,
+       "meta_pick": true
       }
      ],
      "B": [
       {
-       "name": "Jett",
-       "win_rate": 47.8,
-       "pick_rate": 7.6,
-       "composite": 51.9,
-       "on_meta": false,
-       "meta_pick": false
-      },
-      {
-       "name": "Gekko",
-       "win_rate": 46.7,
-       "pick_rate": 0.3,
-       "composite": 49.9,
-       "on_meta": false,
-       "meta_pick": true
-      },
-      {
        "name": "Iso",
-       "win_rate": 49.0,
+       "win_rate": 49.2,
        "pick_rate": 1.4,
-       "composite": 49.8,
+       "composite": 50.0,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "Omen",
-       "win_rate": 44.3,
-       "pick_rate": 3.6,
-       "composite": 49.3,
+       "win_rate": 44.2,
+       "pick_rate": 3.5,
+       "composite": 49.1,
+       "on_meta": false,
+       "meta_pick": true
+      },
+      {
+       "name": "Gekko",
+       "win_rate": 45.9,
+       "pick_rate": 0.3,
+       "composite": 49.1,
        "on_meta": false,
        "meta_pick": true
       }
@@ -2066,40 +2066,40 @@
      "C": [
       {
        "name": "Miks",
-       "win_rate": 47.7,
+       "win_rate": 48.3,
        "pick_rate": 0.5,
-       "composite": 48.0,
+       "composite": 48.6,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "Phoenix",
-       "win_rate": 46.1,
+       "win_rate": 46.6,
        "pick_rate": 1.8,
-       "composite": 47.1,
+       "composite": 47.6,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "Yoru",
-       "win_rate": 46.1,
+       "win_rate": 46.6,
        "pick_rate": 1.7,
-       "composite": 47.0,
+       "composite": 47.5,
        "on_meta": false,
        "meta_pick": false
+      },
+      {
+       "name": "Tejo",
+       "win_rate": 44.1,
+       "pick_rate": 0.4,
+       "composite": 47.3,
+       "on_meta": false,
+       "meta_pick": true
       },
       {
        "name": "Veto",
        "win_rate": 43.3,
        "pick_rate": 0.3,
-       "composite": 46.5,
-       "on_meta": false,
-       "meta_pick": true
-      },
-      {
-       "name": "Tejo",
-       "win_rate": 43.3,
-       "pick_rate": 0.4,
        "composite": 46.5,
        "on_meta": false,
        "meta_pick": true
@@ -2131,56 +2131,56 @@
       {
        "name": "Neon",
        "win_rate": 53.5,
-       "pick_rate": 9.7,
+       "pick_rate": 9.6,
        "composite": 61.5,
        "on_meta": true,
        "meta_pick": true
       },
       {
-       "name": "Veto",
-       "win_rate": 59.4,
-       "pick_rate": 0.4,
-       "composite": 59.6,
-       "on_meta": true,
-       "meta_pick": true
-      },
-      {
        "name": "Cypher",
-       "win_rate": 54.1,
+       "win_rate": 54.4,
        "pick_rate": 4.4,
-       "composite": 59.4,
+       "composite": 59.7,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Sova",
-       "win_rate": 51.9,
+       "win_rate": 52.0,
        "pick_rate": 13.2,
+       "composite": 58.9,
+       "on_meta": true,
+       "meta_pick": true
+      },
+      {
+       "name": "Iso",
+       "win_rate": 55.3,
+       "pick_rate": 0.9,
        "composite": 58.8,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Jett",
-       "win_rate": 51.6,
+       "win_rate": 51.4,
        "pick_rate": 7.7,
-       "composite": 58.6,
+       "composite": 58.4,
        "on_meta": true,
        "meta_pick": true
       },
       {
-       "name": "Iso",
-       "win_rate": 54.5,
-       "pick_rate": 0.9,
-       "composite": 58.0,
+       "name": "Veto",
+       "win_rate": 58.0,
+       "pick_rate": 0.4,
+       "composite": 58.2,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Vyse",
-       "win_rate": 55.6,
+       "win_rate": 56.3,
        "pick_rate": 1.0,
-       "composite": 56.1,
+       "composite": 56.8,
        "on_meta": true,
        "meta_pick": true
       }
@@ -2188,49 +2188,57 @@
      "A": [
       {
        "name": "Chamber",
-       "win_rate": 49.1,
-       "pick_rate": 12.0,
+       "win_rate": 49.0,
+       "pick_rate": 12.1,
        "composite": 55.3,
        "on_meta": true,
        "meta_pick": true
       },
       {
-       "name": "Raze",
-       "win_rate": 50.1,
-       "pick_rate": 2.2,
-       "composite": 54.2,
+       "name": "Reyna",
+       "win_rate": 48.8,
+       "pick_rate": 5.2,
+       "composite": 54.5,
        "on_meta": true,
        "meta_pick": true
       },
       {
-       "name": "Fade",
-       "win_rate": 49.7,
-       "pick_rate": 2.9,
-       "composite": 54.2,
+       "name": "Raze",
+       "win_rate": 49.9,
+       "pick_rate": 2.2,
+       "composite": 54.0,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Phoenix",
-       "win_rate": 51.7,
-       "pick_rate": 4.5,
-       "composite": 54.0,
+       "win_rate": 51.4,
+       "pick_rate": 4.6,
+       "composite": 53.8,
        "on_meta": true,
        "meta_pick": true
       },
       {
-       "name": "Reyna",
-       "win_rate": 48.3,
-       "pick_rate": 5.2,
-       "composite": 54.0,
+       "name": "Fade",
+       "win_rate": 49.3,
+       "pick_rate": 2.9,
+       "composite": 53.8,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Hush",
        "win_rate": 49.4,
-       "pick_rate": 8.1,
+       "pick_rate": 8.0,
        "composite": 53.6,
+       "on_meta": true,
+       "meta_pick": true
+      },
+      {
+       "name": "Omen",
+       "win_rate": 47.7,
+       "pick_rate": 3.0,
+       "composite": 52.3,
        "on_meta": true,
        "meta_pick": true
       }
@@ -2239,98 +2247,82 @@
       {
        "name": "Yoru",
        "win_rate": 50.9,
-       "pick_rate": 1.9,
-       "composite": 51.9,
+       "pick_rate": 1.8,
+       "composite": 51.8,
        "on_meta": false,
        "meta_pick": false
       },
       {
-       "name": "Omen",
-       "win_rate": 47.2,
-       "pick_rate": 3.0,
-       "composite": 51.8,
-       "on_meta": false,
-       "meta_pick": true
-      },
-      {
        "name": "Skye",
-       "win_rate": 48.4,
+       "win_rate": 48.0,
        "pick_rate": 0.7,
-       "composite": 51.8,
-       "on_meta": false,
-       "meta_pick": true
-      },
-      {
-       "name": "Brimstone",
-       "win_rate": 48.4,
-       "pick_rate": 0.4,
-       "composite": 51.6,
+       "composite": 51.4,
        "on_meta": false,
        "meta_pick": true
       },
       {
        "name": "Sage",
-       "win_rate": 50.5,
+       "win_rate": 50.3,
        "pick_rate": 1.8,
-       "composite": 51.4,
+       "composite": 51.2,
+       "on_meta": false,
+       "meta_pick": false
+      },
+      {
+       "name": "Brimstone",
+       "win_rate": 47.6,
+       "pick_rate": 0.3,
+       "composite": 50.8,
+       "on_meta": false,
+       "meta_pick": true
+      },
+      {
+       "name": "Gekko",
+       "win_rate": 47.3,
+       "pick_rate": 0.4,
+       "composite": 50.5,
+       "on_meta": false,
+       "meta_pick": true
+      },
+      {
+       "name": "Deadlock",
+       "win_rate": 48.9,
+       "pick_rate": 0.5,
+       "composite": 49.2,
+       "on_meta": false,
+       "meta_pick": false
+      }
+     ],
+     "C": [
+      {
+       "name": "KAY/O",
+       "win_rate": 48.5,
+       "pick_rate": 0.4,
+       "composite": 48.7,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "Viper",
-       "win_rate": 50.0,
+       "win_rate": 47.1,
        "pick_rate": 0.1,
-       "composite": 50.1,
-       "on_meta": false,
-       "meta_pick": false
-      },
-      {
-       "name": "Gekko",
-       "win_rate": 46.5,
-       "pick_rate": 0.4,
-       "composite": 49.7,
-       "on_meta": false,
-       "meta_pick": true
-      }
-     ],
-     "C": [
-      {
-       "name": "Deadlock",
-       "win_rate": 47.8,
-       "pick_rate": 0.5,
-       "composite": 48.1,
-       "on_meta": false,
-       "meta_pick": false
-      },
-      {
-       "name": "Breach",
-       "win_rate": 44.9,
-       "pick_rate": 0.4,
-       "composite": 48.1,
-       "on_meta": false,
-       "meta_pick": true
-      },
-      {
-       "name": "KAY/O",
-       "win_rate": 47.6,
-       "pick_rate": 0.4,
-       "composite": 47.8,
+       "composite": 47.2,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "Waylay",
-       "win_rate": 45.6,
+       "win_rate": 46.3,
        "pick_rate": 1.6,
-       "composite": 46.4,
+       "composite": 47.1,
        "on_meta": false,
        "meta_pick": false
       },
       {
-       "name": "Killjoy",
-       "win_rate": 42.9,
-       "pick_rate": 0.2,
-       "composite": 46.0,
+       "name": "Breach",
+       "win_rate": 43.8,
+       "pick_rate": 0.4,
+       "composite": 47.0,
        "on_meta": false,
        "meta_pick": true
       },
@@ -2344,11 +2336,19 @@
       },
       {
        "name": "Harbor",
-       "win_rate": 44.4,
+       "win_rate": 45.0,
        "pick_rate": 0.1,
-       "composite": 44.5,
+       "composite": 45.1,
        "on_meta": false,
        "meta_pick": false
+      },
+      {
+       "name": "Killjoy",
+       "win_rate": 41.4,
+       "pick_rate": 0.2,
+       "composite": 44.5,
+       "on_meta": false,
+       "meta_pick": true
       },
       {
        "name": "Astra",
@@ -2360,9 +2360,9 @@
       },
       {
        "name": "Miks",
-       "win_rate": 41.7,
+       "win_rate": 41.9,
        "pick_rate": 0.6,
-       "composite": 42.0,
+       "composite": 42.2,
        "on_meta": false,
        "meta_pick": false
       }
@@ -2376,25 +2376,25 @@
      "S": [
       {
        "name": "Cypher",
-       "win_rate": 57.9,
+       "win_rate": 58.0,
        "pick_rate": 3.9,
-       "composite": 59.9,
+       "composite": 60.0,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Clove",
-       "win_rate": 51.4,
+       "win_rate": 51.2,
        "pick_rate": 15.3,
-       "composite": 59.4,
+       "composite": 59.2,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Neon",
-       "win_rate": 52.0,
+       "win_rate": 52.1,
        "pick_rate": 8.1,
-       "composite": 56.2,
+       "composite": 56.3,
        "on_meta": true,
        "meta_pick": true
       },
@@ -2410,33 +2410,33 @@
      "A": [
       {
        "name": "Raze",
-       "win_rate": 55.1,
+       "win_rate": 55.0,
        "pick_rate": 0.7,
-       "composite": 55.5,
-       "on_meta": true,
-       "meta_pick": true
-      },
-      {
-       "name": "Phoenix",
-       "win_rate": 53.0,
-       "pick_rate": 4.3,
-       "composite": 55.2,
+       "composite": 55.4,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Jett",
-       "win_rate": 50.7,
-       "pick_rate": 8.6,
+       "win_rate": 50.8,
+       "pick_rate": 8.5,
        "composite": 55.2,
        "on_meta": true,
        "meta_pick": true
       },
       {
+       "name": "Phoenix",
+       "win_rate": 52.9,
+       "pick_rate": 4.3,
+       "composite": 55.1,
+       "on_meta": true,
+       "meta_pick": true
+      },
+      {
        "name": "Chamber",
-       "win_rate": 48.4,
-       "pick_rate": 12.4,
-       "composite": 54.9,
+       "win_rate": 48.6,
+       "pick_rate": 12.5,
+       "composite": 55.1,
        "on_meta": true,
        "meta_pick": true
       },
@@ -2450,43 +2450,35 @@
       },
       {
        "name": "Brimstone",
-       "win_rate": 52.3,
+       "win_rate": 52.7,
        "pick_rate": 0.5,
-       "composite": 52.6,
+       "composite": 53.0,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Hush",
-       "win_rate": 47.8,
-       "pick_rate": 8.8,
-       "composite": 52.4,
+       "win_rate": 48.0,
+       "pick_rate": 8.7,
+       "composite": 52.5,
+       "on_meta": true,
+       "meta_pick": true
+      },
+      {
+       "name": "Waylay",
+       "win_rate": 51.0,
+       "pick_rate": 2.5,
+       "composite": 52.3,
        "on_meta": true,
        "meta_pick": true
       }
      ],
      "B": [
       {
-       "name": "Waylay",
-       "win_rate": 50.5,
-       "pick_rate": 2.5,
-       "composite": 51.8,
-       "on_meta": false,
-       "meta_pick": false
-      },
-      {
-       "name": "Yoru",
-       "win_rate": 50.7,
-       "pick_rate": 1.9,
-       "composite": 51.7,
-       "on_meta": false,
-       "meta_pick": false
-      },
-      {
        "name": "Sova",
-       "win_rate": 50.7,
+       "win_rate": 50.6,
        "pick_rate": 1.9,
-       "composite": 51.7,
+       "composite": 51.6,
        "on_meta": false,
        "meta_pick": false
       },
@@ -2495,6 +2487,14 @@
        "win_rate": 49.7,
        "pick_rate": 3.4,
        "composite": 51.5,
+       "on_meta": false,
+       "meta_pick": false
+      },
+      {
+       "name": "Yoru",
+       "win_rate": 50.4,
+       "pick_rate": 1.9,
+       "composite": 51.4,
        "on_meta": false,
        "meta_pick": false
       },
@@ -2508,9 +2508,9 @@
       },
       {
        "name": "Deadlock",
-       "win_rate": 50.6,
+       "win_rate": 50.0,
        "pick_rate": 0.5,
-       "composite": 50.9,
+       "composite": 50.3,
        "on_meta": false,
        "meta_pick": false
       },
@@ -2524,9 +2524,9 @@
       },
       {
        "name": "Miks",
-       "win_rate": 48.9,
+       "win_rate": 49.5,
        "pick_rate": 0.5,
-       "composite": 49.2,
+       "composite": 49.8,
        "on_meta": false,
        "meta_pick": false
       }
@@ -2534,25 +2534,25 @@
      "C": [
       {
        "name": "Reyna",
-       "win_rate": 45.7,
+       "win_rate": 45.8,
        "pick_rate": 5.5,
-       "composite": 48.6,
+       "composite": 48.7,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "Harbor",
-       "win_rate": 46.7,
+       "win_rate": 47.2,
        "pick_rate": 0.7,
-       "composite": 47.1,
+       "composite": 47.6,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "Vyse",
-       "win_rate": 46.3,
+       "win_rate": 45.7,
        "pick_rate": 0.8,
-       "composite": 46.7,
+       "composite": 46.1,
        "on_meta": false,
        "meta_pick": false
       },
@@ -2574,49 +2574,49 @@
       },
       {
        "name": "Killjoy",
-       "win_rate": 45.6,
+       "win_rate": 44.1,
        "pick_rate": 0.3,
-       "composite": 45.8,
+       "composite": 44.3,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "Skye",
-       "win_rate": 43.6,
+       "win_rate": 43.8,
        "pick_rate": 0.8,
-       "composite": 44.0,
+       "composite": 44.2,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "Tejo",
-       "win_rate": 41.8,
+       "win_rate": 42.0,
        "pick_rate": 0.4,
-       "composite": 42.0,
+       "composite": 42.2,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "Astra",
-       "win_rate": 40.8,
+       "win_rate": 40.0,
        "pick_rate": 0.4,
-       "composite": 41.0,
+       "composite": 40.2,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "Gekko",
        "win_rate": 40.0,
-       "pick_rate": 0.3,
-       "composite": 40.2,
+       "pick_rate": 0.2,
+       "composite": 40.1,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "KAY/O",
-       "win_rate": 38.0,
+       "win_rate": 37.5,
        "pick_rate": 0.4,
-       "composite": 38.2,
+       "composite": 37.7,
        "on_meta": false,
        "meta_pick": false
       }
@@ -2630,24 +2630,24 @@
      "S": [
       {
        "name": "Clove",
-       "win_rate": 51.8,
-       "pick_rate": 15.5,
-       "composite": 59.8,
-       "on_meta": true,
-       "meta_pick": true
-      },
-      {
-       "name": "Neon",
-       "win_rate": 55.2,
-       "pick_rate": 6.7,
-       "composite": 58.7,
+       "win_rate": 51.9,
+       "pick_rate": 15.4,
+       "composite": 59.9,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Fade",
        "win_rate": 51.2,
-       "pick_rate": 14.4,
+       "pick_rate": 14.5,
+       "composite": 58.7,
+       "on_meta": true,
+       "meta_pick": true
+      },
+      {
+       "name": "Neon",
+       "win_rate": 55.1,
+       "pick_rate": 6.8,
        "composite": 58.6,
        "on_meta": true,
        "meta_pick": true
@@ -2655,86 +2655,94 @@
      ],
      "A": [
       {
-       "name": "Vyse",
-       "win_rate": 52.8,
-       "pick_rate": 3.6,
-       "composite": 54.7,
+       "name": "Chamber",
+       "win_rate": 48.6,
+       "pick_rate": 11.4,
+       "composite": 54.5,
        "on_meta": true,
        "meta_pick": true
       },
       {
-       "name": "Chamber",
-       "win_rate": 48.8,
-       "pick_rate": 11.4,
-       "composite": 54.7,
+       "name": "Vyse",
+       "win_rate": 52.4,
+       "pick_rate": 3.6,
+       "composite": 54.3,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Hush",
        "win_rate": 49.4,
-       "pick_rate": 9.1,
+       "pick_rate": 9.0,
        "composite": 54.1,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Waylay",
-       "win_rate": 50.5,
+       "win_rate": 50.6,
        "pick_rate": 5.5,
-       "composite": 53.3,
+       "composite": 53.5,
+       "on_meta": true,
+       "meta_pick": true
+      },
+      {
+       "name": "Yoru",
+       "win_rate": 50.8,
+       "pick_rate": 2.7,
+       "composite": 52.2,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Sage",
-       "win_rate": 51.6,
+       "win_rate": 51.1,
        "pick_rate": 1.8,
-       "composite": 52.5,
+       "composite": 52.0,
+       "on_meta": true,
+       "meta_pick": true
+      },
+      {
+       "name": "Reyna",
+       "win_rate": 49.0,
+       "pick_rate": 5.8,
+       "composite": 52.0,
        "on_meta": true,
        "meta_pick": true
       }
      ],
      "B": [
       {
-       "name": "Yoru",
-       "win_rate": 50.4,
-       "pick_rate": 2.7,
+       "name": "Deadlock",
+       "win_rate": 51.3,
+       "pick_rate": 0.9,
        "composite": 51.8,
-       "on_meta": false,
-       "meta_pick": false
-      },
-      {
-       "name": "Reyna",
-       "win_rate": 48.7,
-       "pick_rate": 5.8,
-       "composite": 51.7,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "Jett",
        "win_rate": 47.7,
-       "pick_rate": 7.4,
-       "composite": 51.5,
+       "pick_rate": 7.5,
+       "composite": 51.6,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "Phoenix",
-       "win_rate": 49.0,
+       "win_rate": 49.3,
        "pick_rate": 3.2,
-       "composite": 50.7,
+       "composite": 51.0,
        "on_meta": false,
        "meta_pick": false
       },
       {
-       "name": "Deadlock",
-       "win_rate": 50.0,
-       "pick_rate": 0.9,
-       "composite": 50.5,
+       "name": "Miks",
+       "win_rate": 47.6,
+       "pick_rate": 0.4,
+       "composite": 50.8,
        "on_meta": false,
-       "meta_pick": false
+       "meta_pick": true
       },
       {
        "name": "Tejo",
@@ -2745,23 +2753,15 @@
        "meta_pick": false
       },
       {
-       "name": "Miks",
-       "win_rate": 46.3,
-       "pick_rate": 0.4,
-       "composite": 49.5,
+       "name": "Veto",
+       "win_rate": 49.0,
+       "pick_rate": 0.6,
+       "composite": 49.3,
        "on_meta": false,
-       "meta_pick": true
+       "meta_pick": false
       }
      ],
      "C": [
-      {
-       "name": "Sova",
-       "win_rate": 48.2,
-       "pick_rate": 1.4,
-       "composite": 48.9,
-       "on_meta": false,
-       "meta_pick": false
-      },
       {
        "name": "Astra",
        "win_rate": 48.8,
@@ -2771,42 +2771,42 @@
        "meta_pick": false
       },
       {
-       "name": "Iso",
-       "win_rate": 48.0,
-       "pick_rate": 0.8,
-       "composite": 48.4,
-       "on_meta": false,
-       "meta_pick": false
-      },
-      {
        "name": "Cypher",
-       "win_rate": 47.5,
-       "pick_rate": 1.5,
-       "composite": 48.3,
-       "on_meta": false,
-       "meta_pick": false
-      },
-      {
-       "name": "Brimstone",
-       "win_rate": 48.1,
-       "pick_rate": 0.4,
-       "composite": 48.3,
-       "on_meta": false,
-       "meta_pick": false
-      },
-      {
-       "name": "Veto",
        "win_rate": 48.0,
-       "pick_rate": 0.6,
-       "composite": 48.3,
+       "pick_rate": 1.5,
+       "composite": 48.8,
+       "on_meta": false,
+       "meta_pick": false
+      },
+      {
+       "name": "Sova",
+       "win_rate": 47.9,
+       "pick_rate": 1.4,
+       "composite": 48.6,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "Raze",
-       "win_rate": 47.2,
+       "win_rate": 47.7,
        "pick_rate": 0.6,
-       "composite": 47.5,
+       "composite": 48.0,
+       "on_meta": false,
+       "meta_pick": false
+      },
+      {
+       "name": "Brimstone",
+       "win_rate": 47.6,
+       "pick_rate": 0.4,
+       "composite": 47.8,
+       "on_meta": false,
+       "meta_pick": false
+      },
+      {
+       "name": "Iso",
+       "win_rate": 47.4,
+       "pick_rate": 0.8,
+       "composite": 47.8,
        "on_meta": false,
        "meta_pick": false
       },
@@ -2814,15 +2814,7 @@
        "name": "Omen",
        "win_rate": 45.1,
        "pick_rate": 3.0,
-       "composite": 46.6,
-       "on_meta": false,
-       "meta_pick": false
-      },
-      {
-       "name": "Skye",
-       "win_rate": 45.9,
-       "pick_rate": 0.6,
-       "composite": 46.2,
+       "composite": 46.7,
        "on_meta": false,
        "meta_pick": false
       },
@@ -2835,18 +2827,26 @@
        "meta_pick": false
       },
       {
+       "name": "Skye",
+       "win_rate": 43.9,
+       "pick_rate": 0.6,
+       "composite": 44.2,
+       "on_meta": false,
+       "meta_pick": false
+      },
+      {
        "name": "Viper",
-       "win_rate": 43.4,
+       "win_rate": 43.0,
        "pick_rate": 0.8,
-       "composite": 43.8,
+       "composite": 43.4,
        "on_meta": false,
        "meta_pick": false
       },
       {
        "name": "KAY/O",
-       "win_rate": 41.7,
+       "win_rate": 41.1,
        "pick_rate": 0.4,
-       "composite": 41.9,
+       "composite": 41.3,
        "on_meta": false,
        "meta_pick": false
       },
@@ -2868,9 +2868,9 @@
       },
       {
        "name": "Breach",
-       "win_rate": 34.3,
+       "win_rate": 33.3,
        "pick_rate": 0.2,
-       "composite": 34.4,
+       "composite": 33.4,
        "on_meta": false,
        "meta_pick": false
       }
@@ -2884,25 +2884,25 @@
      "S": [
       {
        "name": "Viper",
-       "win_rate": 63.0,
+       "win_rate": 64.3,
        "pick_rate": 0.2,
-       "composite": 66.1,
-       "on_meta": true,
-       "meta_pick": true
-      },
-      {
-       "name": "Tejo",
-       "win_rate": 59.4,
-       "pick_rate": 0.2,
-       "composite": 62.5,
+       "composite": 67.4,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Sova",
-       "win_rate": 51.4,
+       "win_rate": 51.3,
        "pick_rate": 15.7,
-       "composite": 62.4,
+       "composite": 62.3,
+       "on_meta": true,
+       "meta_pick": true
+      },
+      {
+       "name": "Tejo",
+       "win_rate": 58.8,
+       "pick_rate": 0.2,
+       "composite": 61.9,
        "on_meta": true,
        "meta_pick": true
       },
@@ -2916,105 +2916,105 @@
       },
       {
        "name": "Breach",
-       "win_rate": 58.5,
+       "win_rate": 58.1,
        "pick_rate": 0.2,
-       "composite": 61.6,
+       "composite": 61.2,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Jett",
-       "win_rate": 51.5,
-       "pick_rate": 12.3,
-       "composite": 60.8,
+       "win_rate": 51.1,
+       "pick_rate": 12.4,
+       "composite": 60.4,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Cypher",
-       "win_rate": 53.0,
+       "win_rate": 53.1,
        "pick_rate": 5.8,
-       "composite": 59.0,
+       "composite": 59.1,
        "on_meta": true,
        "meta_pick": true
       },
       {
-       "name": "Waylay",
-       "win_rate": 55.3,
-       "pick_rate": 1.1,
-       "composite": 58.9,
+       "name": "Vyse",
+       "win_rate": 55.6,
+       "pick_rate": 0.2,
+       "composite": 58.7,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Chamber",
-       "win_rate": 50.7,
+       "win_rate": 50.8,
        "pick_rate": 9.4,
+       "composite": 58.6,
+       "on_meta": true,
+       "meta_pick": true
+      },
+      {
+       "name": "Waylay",
+       "win_rate": 54.9,
+       "pick_rate": 1.1,
        "composite": 58.5,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Neon",
-       "win_rate": 51.2,
+       "win_rate": 51.4,
        "pick_rate": 7.5,
-       "composite": 58.0,
-       "on_meta": true,
-       "meta_pick": true
-      },
-      {
-       "name": "Yoru",
-       "win_rate": 53.6,
-       "pick_rate": 2.0,
-       "composite": 57.6,
-       "on_meta": true,
-       "meta_pick": true
-      },
-      {
-       "name": "Phoenix",
-       "win_rate": 51.1,
-       "pick_rate": 6.4,
-       "composite": 57.4,
-       "on_meta": true,
-       "meta_pick": true
-      },
-      {
-       "name": "Hush",
-       "win_rate": 50.3,
-       "pick_rate": 7.2,
-       "composite": 57.0,
+       "composite": 58.2,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Iso",
-       "win_rate": 53.5,
+       "win_rate": 54.2,
        "pick_rate": 0.7,
-       "composite": 56.9,
+       "composite": 57.6,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Killjoy",
-       "win_rate": 52.8,
-       "pick_rate": 1.7,
-       "composite": 56.7,
+       "win_rate": 53.6,
+       "pick_rate": 1.8,
+       "composite": 57.5,
+       "on_meta": true,
+       "meta_pick": true
+      },
+      {
+       "name": "Yoru",
+       "win_rate": 53.5,
+       "pick_rate": 2.0,
+       "composite": 57.5,
+       "on_meta": true,
+       "meta_pick": true
+      },
+      {
+       "name": "Phoenix",
+       "win_rate": 50.9,
+       "pick_rate": 6.4,
+       "composite": 57.2,
+       "on_meta": true,
+       "meta_pick": true
+      },
+      {
+       "name": "Hush",
+       "win_rate": 50.2,
+       "pick_rate": 7.2,
+       "composite": 56.9,
        "on_meta": true,
        "meta_pick": true
       },
       {
        "name": "Astra",
-       "win_rate": 53.6,
+       "win_rate": 53.3,
        "pick_rate": 0.2,
-       "composite": 56.7,
-       "on_meta": true,
-       "meta_pick": true
-      },
-      {
-       "name": "Vyse",
-       "win_rate": 52.9,
-       "pick_rate": 0.2,
-       "composite": 56.0,
+       "composite": 56.4,
        "on_meta": true,
        "meta_pick": true
       }
@@ -3022,9 +3022,9 @@
      "A": [
       {
        "name": "Reyna",
-       "win_rate": 49.6,
+       "win_rate": 49.5,
        "pick_rate": 5.3,
-       "composite": 55.3,
+       "composite": 55.2,
        "on_meta": true,
        "meta_pick": true
       },
@@ -3037,18 +3037,18 @@
        "meta_pick": true
       },
       {
-       "name": "Deadlock",
-       "win_rate": 50.0,
-       "pick_rate": 0.2,
-       "composite": 53.1,
+       "name": "Sage",
+       "win_rate": 50.3,
+       "pick_rate": 0.9,
+       "composite": 53.8,
        "on_meta": true,
        "meta_pick": true
       },
       {
-       "name": "Sage",
-       "win_rate": 49.1,
-       "pick_rate": 0.9,
-       "composite": 52.6,
+       "name": "Deadlock",
+       "win_rate": 50.0,
+       "pick_rate": 0.2,
+       "composite": 53.1,
        "on_meta": true,
        "meta_pick": true
       },
@@ -3059,30 +3059,30 @@
        "composite": 52.4,
        "on_meta": true,
        "meta_pick": true
-      },
-      {
-       "name": "Fade",
-       "win_rate": 49.0,
-       "pick_rate": 0.6,
-       "composite": 52.3,
-       "on_meta": true,
-       "meta_pick": true
       }
      ],
      "B": [
       {
-       "name": "Raze",
-       "win_rate": 46.5,
+       "name": "Fade",
+       "win_rate": 48.5,
        "pick_rate": 0.6,
-       "composite": 49.8,
+       "composite": 51.8,
        "on_meta": false,
        "meta_pick": true
       },
       {
        "name": "Skye",
-       "win_rate": 45.8,
+       "win_rate": 46.3,
        "pick_rate": 0.6,
-       "composite": 49.1,
+       "composite": 49.6,
+       "on_meta": false,
+       "meta_pick": true
+      },
+      {
+       "name": "Raze",
+       "win_rate": 45.7,
+       "pick_rate": 0.6,
+       "composite": 49.0,
        "on_meta": false,
        "meta_pick": true
       }
@@ -3098,9 +3098,9 @@
       },
       {
        "name": "Veto",
-       "win_rate": 43.5,
+       "win_rate": 44.9,
        "pick_rate": 0.3,
-       "composite": 46.7,
+       "composite": 48.1,
        "on_meta": false,
        "meta_pick": true
       },
@@ -3114,9 +3114,9 @@
       },
       {
        "name": "Brimstone",
-       "win_rate": 38.3,
+       "win_rate": 37.7,
        "pick_rate": 0.3,
-       "composite": 41.5,
+       "composite": 40.9,
        "on_meta": false,
        "meta_pick": true
       },
@@ -3135,21 +3135,21 @@
   }
  },
  "presets": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "series": "MetaBot.GG · V26 Act 6 ranked (patch 13.11)",
   "presets": {
    "Bind": [
     {
      "name": "Meta Standard",
      "agents": [
-      "Brimstone",
       "Clove",
       "Cypher",
       "Gekko",
+      "Raze",
       "Yoru"
      ],
-     "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Gekko (61.7% WR on Bind).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Clove (52.3% WR on Bind).",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 100,
      "grade": "S"
     },
@@ -3162,23 +3162,9 @@
       "Skye",
       "Yoru"
      ],
-     "description": "Info-heavy executes — two initiators clear space before the duelist commits. Led by Gekko (61.7% WR on Bind).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "description": "Info-heavy executes — two initiators clear space before the duelist commits. Led by Clove (52.3% WR on Bind).",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 94,
-     "grade": "S"
-    },
-    {
-     "name": "Double Duelist Aggression",
-     "agents": [
-      "Clove",
-      "Cypher",
-      "Gekko",
-      "Raze",
-      "Yoru"
-     ],
-     "description": "Two opening threats for fast map control and snowball rounds. Led by Gekko (61.7% WR on Bind).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
-     "score": 100,
      "grade": "S"
     },
     {
@@ -3190,9 +3176,23 @@
       "Gekko",
       "Yoru"
      ],
-     "description": "Lockdown defense — double sentinel anchors sites and punishes flanks. Led by Gekko (61.7% WR on Bind).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "description": "Lockdown defense — double sentinel anchors sites and punishes flanks. Led by Clove (52.3% WR on Bind).",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 94,
+     "grade": "S"
+    },
+    {
+     "name": "Slow Default",
+     "agents": [
+      "Brimstone",
+      "Clove",
+      "Cypher",
+      "Gekko",
+      "Yoru"
+     ],
+     "description": "Utility-rich double controller comp for methodical, late-round executes. Led by Clove (52.3% WR on Bind).",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
+     "score": 100,
      "grade": "S"
     }
    ],
@@ -3206,8 +3206,8 @@
       "Miks",
       "Sova"
      ],
-     "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Jett (51.7% WR on Abyss).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Jett (51.6% WR on Abyss).",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 81,
      "grade": "A"
     },
@@ -3216,14 +3216,14 @@
      "agents": [
       "Chamber",
       "Clove",
-      "Hush",
       "Jett",
-      "Sova"
+      "Sova",
+      "Waylay"
      ],
-     "description": "Two opening threats for fast map control and snowball rounds. Led by Jett (51.7% WR on Abyss).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
-     "score": 88,
-     "grade": "S"
+     "description": "Two opening threats for fast map control and snowball rounds. Led by Jett (51.6% WR on Abyss).",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
+     "score": 75,
+     "grade": "A"
     },
     {
      "name": "Double Sentinel Fortress",
@@ -3234,8 +3234,8 @@
       "Sova",
       "Vyse"
      ],
-     "description": "Lockdown defense — double sentinel anchors sites and punishes flanks. Led by Jett (51.7% WR on Abyss).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "description": "Lockdown defense — double sentinel anchors sites and punishes flanks. Led by Jett (51.6% WR on Abyss).",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 87,
      "grade": "S"
     }
@@ -3251,7 +3251,7 @@
       "Neon"
      ],
      "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Clove (52.5% WR on Lotus).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 75,
      "grade": "A"
     },
@@ -3265,7 +3265,7 @@
       "Sova"
      ],
      "description": "Info-heavy executes — two initiators clear space before the duelist commits. Led by Clove (52.5% WR on Lotus).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 81,
      "grade": "A"
     },
@@ -3279,7 +3279,7 @@
       "Raze"
      ],
      "description": "Two opening threats for fast map control and snowball rounds. Led by Clove (52.5% WR on Lotus).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 81,
      "grade": "A"
     },
@@ -3288,12 +3288,12 @@
      "agents": [
       "Chamber",
       "Clove",
-      "Deadlock",
+      "Cypher",
       "Fade",
       "Neon"
      ],
      "description": "Lockdown defense — double sentinel anchors sites and punishes flanks. Led by Clove (52.5% WR on Lotus).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 81,
      "grade": "A"
     }
@@ -3304,12 +3304,12 @@
      "agents": [
       "Clove",
       "Cypher",
+      "Iso",
       "Neon",
-      "Sova",
-      "Veto"
+      "Sova"
      ],
      "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Clove (52.2% WR on Sunset).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 87,
      "grade": "S"
     },
@@ -3317,28 +3317,42 @@
      "name": "Double Initiator",
      "agents": [
       "Clove",
+      "Cypher",
       "Fade",
       "Neon",
-      "Sova",
-      "Veto"
+      "Sova"
      ],
      "description": "Info-heavy executes — two initiators clear space before the duelist commits. Led by Clove (52.2% WR on Sunset).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 87,
      "grade": "S"
     },
     {
-     "name": "Double Duelist Aggression",
+     "name": "Double Sentinel Fortress",
      "agents": [
       "Clove",
-      "Jett",
+      "Cypher",
       "Neon",
       "Sova",
       "Veto"
      ],
-     "description": "Two opening threats for fast map control and snowball rounds. Led by Clove (52.2% WR on Sunset).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "description": "Lockdown defense — double sentinel anchors sites and punishes flanks. Led by Clove (52.2% WR on Sunset).",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 87,
+     "grade": "S"
+    },
+    {
+     "name": "Slow Default",
+     "agents": [
+      "Clove",
+      "Cypher",
+      "Neon",
+      "Omen",
+      "Sova"
+     ],
+     "description": "Utility-rich double controller comp for methodical, late-round executes. Led by Clove (52.2% WR on Sunset).",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
+     "score": 100,
      "grade": "S"
     }
    ],
@@ -3352,8 +3366,8 @@
       "Neon",
       "Raze"
      ],
-     "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Cypher (57.9% WR on Summit).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Cypher (58.0% WR on Summit).",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 87,
      "grade": "S"
     },
@@ -3366,8 +3380,8 @@
       "Fade",
       "Neon"
      ],
-     "description": "Lockdown defense — double sentinel anchors sites and punishes flanks. Led by Cypher (57.9% WR on Summit).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "description": "Lockdown defense — double sentinel anchors sites and punishes flanks. Led by Cypher (58.0% WR on Summit).",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 81,
      "grade": "A"
     },
@@ -3380,8 +3394,8 @@
       "Fade",
       "Neon"
      ],
-     "description": "Utility-rich double controller comp for methodical, late-round executes. Led by Cypher (57.9% WR on Summit).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "description": "Utility-rich double controller comp for methodical, late-round executes. Led by Cypher (58.0% WR on Summit).",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 87,
      "grade": "S"
     }
@@ -3396,23 +3410,23 @@
       "Neon",
       "Vyse"
      ],
-     "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Clove (51.8% WR on Corrode).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Clove (51.9% WR on Corrode).",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 87,
      "grade": "S"
     },
     {
      "name": "Double Duelist Aggression",
      "agents": [
+      "Chamber",
       "Clove",
       "Fade",
       "Hush",
-      "Neon",
-      "Vyse"
+      "Neon"
      ],
-     "description": "Two opening threats for fast map control and snowball rounds. Led by Clove (51.8% WR on Corrode).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
-     "score": 93,
+     "description": "Two opening threats for fast map control and snowball rounds. Led by Clove (51.9% WR on Corrode).",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
+     "score": 88,
      "grade": "S"
     }
    ],
@@ -3426,8 +3440,8 @@
       "Tejo",
       "Viper"
      ],
-     "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Viper (63.0% WR on Haven).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "description": "Highest composite-score pick in every role, plus the best remaining agent. Led by Viper (64.3% WR on Haven).",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 87,
      "grade": "S"
     },
@@ -3436,26 +3450,26 @@
      "agents": [
       "Cypher",
       "Jett",
-      "Tejo",
+      "Sova",
       "Viper",
       "Waylay"
      ],
-     "description": "Two opening threats for fast map control and snowball rounds. Led by Viper (63.0% WR on Haven).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "description": "Two opening threats for fast map control and snowball rounds. Led by Viper (64.3% WR on Haven).",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 87,
      "grade": "S"
     },
     {
      "name": "Double Sentinel Fortress",
      "agents": [
-      "Chamber",
       "Cypher",
       "Jett",
-      "Tejo",
-      "Viper"
+      "Sova",
+      "Viper",
+      "Vyse"
      ],
-     "description": "Lockdown defense — double sentinel anchors sites and punishes flanks. Led by Viper (63.0% WR on Haven).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "description": "Lockdown defense — double sentinel anchors sites and punishes flanks. Led by Viper (64.3% WR on Haven).",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 87,
      "grade": "S"
     },
@@ -3465,11 +3479,11 @@
       "Clove",
       "Cypher",
       "Jett",
-      "Tejo",
+      "Sova",
       "Viper"
      ],
-     "description": "Utility-rich double controller comp for methodical, late-round executes. Led by Viper (63.0% WR on Haven).",
-     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-22",
+     "description": "Utility-rich double controller comp for methodical, late-round executes. Led by Viper (64.3% WR on Haven).",
+     "source": "Derived from MetaBot.GG · V26 Act 6 ranked (patch 13.11) · updated 2026-12-23",
      "score": 87,
      "grade": "S"
     }
@@ -3477,7 +3491,7 @@
   }
  },
  "team_comps": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "event_window": "SEN City Classic 2026 (Dec 18–Dec 20), Red Bull Home Ground 2026 (Dec 10–Dec 13), Radiant International Invitational 2026 (Dec 6–Dec 12), Project Blender 2026 (Oct 21–Dec 20) + 7 earlier",
   "window_days": 120,
   "patch": "13.04–13.11",
