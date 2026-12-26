@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "event_window": "SEN City Classic 2026 (Dec 18–Dec 20), Red Bull Home Ground 2026 (Dec 10–Dec 13), Radiant International Invitational 2026 (Dec 6–Dec 12), Project Blender 2026 (Oct 21–Dec 20) + 7 earlier",
   "window_days": 120,
   "patch": "13.04–13.11",
-  "note": "Best-winrate five-agent comps per map from 399 maps played by VCT teams in the last 120 days (vlr.gg), across VCT and major offseason events. W–L merges identical agent sets run by the same team at the same event. VOD links jump to the start of that map. Refreshed automatically.",
+  "note": "Best-winrate five-agent comps per map from 390 maps played by VCT teams in the last 120 days (vlr.gg), across VCT and major offseason events. W–L merges identical agent sets run by the same team at the same event. VOD links jump to the start of that map. Refreshed automatically.",
   "comps": {
     "Abyss": [
       {
